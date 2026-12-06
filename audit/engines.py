@@ -32,7 +32,7 @@ try:
             page.click('#navdem');page.locator('#tabs button').nth(1).focus();page.keyboard.press('Enter')
             assert page.locator('#tabs [aria-pressed=true]').evaluate('e=>document.activeElement===e')
             page.click('#navstreets');page.fill('#streetsearch','Stadtmuhlgasse');assert page.locator('.streetrow').count()==1
-            page.click('.mapjump');assert 'Pivovarská' in page.inner_text('#mapdetail')
+            page.click('.streetrow summary');page.click('.mapjump');assert 'Pivovarská' in page.inner_text('#mapdetail')
             page.click('#navborder');page.select_option('#border-town','14626410');assert 'Oppach' in page.inner_text('#border-summary')
             page.click('#navabout');page.fill('#issue-text','Doplnění / Hinweis')
             with page.expect_download() as save:page.click('#issue-save')

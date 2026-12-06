@@ -81,6 +81,7 @@ with sync_playwright() as pw:
         assert not p.locator('#map-part-layer').is_visible()
         p.fill('#streetsearch','Stadtmuhlgasse')
         assert p.locator('.streetrow').count()==1
+        p.locator('.streetrow summary').click()
         p.locator('.mapjump').click()
         assert p.locator('#mapselect').input_value()==street['id']
         assert p.evaluate('document.documentElement.scrollWidth <= innerWidth')
