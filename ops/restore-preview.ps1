@@ -11,6 +11,7 @@ foreach ($f in $files) {
 }
 if (!(Test-Path "$path/_worker.js") -or !(Test-Path "$path/_routes.json")) {throw 'Missing private preview gate'}
 $env:CLOUDFLARE_ACCOUNT_ID = '1ab4beb6048a196c22bbe9f4efe1bf06'
+$env:XDG_CONFIG_HOME = Join-Path $env:APPDATA 'xdg.config'
 Push-Location $root
 try {
     npx.cmd --yes wrangler@4.171.0 pages deploy $path --no-bundle --project-name sluknovpodlupou --branch staging --commit-hash $Commit

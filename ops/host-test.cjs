@@ -1,14 +1,15 @@
 const {chromium}=require('playwright-core');
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
+const dist=process.env.ATLAS_DIST || 'dist';
 (async()=>{
  const origin=new URL(process.env.ATLAS_PREVIEW_URL).origin;
  for(const path of ['/','/?lang=de','/index.html','/404.html','/media/view-dc3ec9dbeaf1b5cd.webp','/missing']){
    const r=await fetch(origin+path);assert.equal(r.status,401);assert.equal((await r.arrayBuffer()).byteLength,0);
  }
  const auth={Authorization:'Basic '+Buffer.from('atlas:'+process.env.ATLAS_PREVIEW_PASSWORD).toString('base64')};
- for(const path of ['index.html',...fs.readdirSync('../repo/dist/media').map(n=>'media/'+n)]){
-   const r=await fetch(origin+'/'+path,{headers:auth});assert.equal(r.status,200);assert.deepEqual(Buffer.from(await r.arrayBuffer()),fs.readFileSync('../repo/dist/'+path));
+ for(const path of ['index.html',...fs.readdirSync(dist+'/media').map(n=>'media/'+n)]){
+   const r=await fetch(origin+'/'+path,{headers:auth});assert.equal(r.status,200);assert.deepEqual(Buffer.from(await r.arrayBuffer()),fs.readFileSync(dist+'/'+path));
  }
  assert.equal((await fetch(origin+'/missing',{headers:auth})).status,404);
  console.log('Anonymous 401 across six paths; authorized HTML and all seven WebP byte-identical to dist; missing path 404.');
