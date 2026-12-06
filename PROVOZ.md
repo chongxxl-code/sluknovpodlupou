@@ -21,3 +21,7 @@ Před přepnutím používané větve ověřte nový build na oddělené privát
 ## Návrat
 
 Pro okamžitou kontrolu otevřete neměnný odkaz na poslední funkční deployment. Pro obnovu stabilní adresy staging spusťte na pracovním počítači `& "$env:LOCALAPPDATA\SluknovAtlas\restore-preview.ps1" -Commit 2d73e7c7925577ebc060fc75655a0155f1e2eac2` s přihlášeným Wranglerem. Skript ověří SHA-256 a úplnost souborů zálohy, poté znovu nasadí tentýž šifrovaný obsah pouze do staging. Po obnově zopakujte anonymní a přihlášený test. U dalších schválených vydání uložte celý šifrovaný adresář do %LOCALAPPDATA%/SluknovAtlas/releases/COMMIT/encrypted spolu s novým sha256.json podle existující zálohy. Pokud počítač není dostupný, obnovte projekt z Git tagu a sestavte vlastní nově chráněný náhled. Pro návrat sledovaných dat v gitu použijte samostatný revert commit přes PR.
+
+### Statické jazykové verze
+
+Produkční sestavení `python tools/build_pages.py` vytváří české HTML v kořeni, německé v `/de/`, sitemap.xml a robots.txt. Při sestavení používá stejné datové soubory a vykreslovací funkce jako interaktivní atlas. Vyžaduje Chromium pro Playwright z requirements-test.txt (stávající testovací prostředí), případně jeho cestu v CHROMIUM_PATH. Prohlížeč během této fáze nepřistupuje na síť. Obě stránky sdílejí obrázky a mapový podklad. Test tools/test_release.py kontroluje také text, navigaci mezi jazyky, zdroje a rejstřík při vypnutém JavaScriptu.

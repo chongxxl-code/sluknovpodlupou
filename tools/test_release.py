@@ -27,6 +27,27 @@ def main():
     try:
         with sync_playwright() as pw:
             browser=pw.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH'),args=['--no-sandbox'])
+            from xml.etree import ElementTree as ET
+            base='https://sluknovpodlupou.pages.dev'
+            assert {e.text for e in ET.parse(dist/'sitemap.xml').findall('.//{*}loc')} == {base+'/',base+'/de/'}
+            assert 'Sitemap: '+base+'/sitemap.xml' in (dist/'robots.txt').read_text()
+            names={r['name'] for r in json.loads((root/'data/streets.json').read_text())['streets']}
+            for code,path in [('cs','/'),('de','/de/')]:
+                page=browser.new_page(java_script_enabled=False)
+                page.goto('http://127.0.0.1:'+str(server.server_port)+path)
+                assert page.locator('html').get_attribute('lang')==code
+                assert page.locator('link[rel=canonical]').get_attribute('href')==base+path
+                for other,target in [('cs','/'),('de','/de/')]:
+                    assert page.locator(f'link[hreflang="{other}"]').get_attribute('href')==base+target
+                    assert page.locator('#'+other).get_attribute('href')==target
+                assert set(page.locator('.streetrow summary strong').all_text_contents())==names
+                assert page.locator('#sources a[href^="https://"]').count()>0
+                assert all(page.locator('#'+i).inner_text().strip() for i in
+                           'cover-title headline primary cx-value eco-content border-summary about-purpose'.split())
+                assert page.locator('#cover-image').evaluate('img=>img.complete && img.naturalWidth>0')
+                page.locator('.streetrow summary').first.click()
+                assert page.locator('.streetstory').first.is_visible()
+                page.close()
             for hosted in [True,False]:
                 url='http://127.0.0.1:'+str(server.server_port)+'/' if hosted else (root/'public/index.html').as_uri()
                 for width in [320,390,1280]:
@@ -41,7 +62,7 @@ def main():
                     page.keyboard.press('Enter');assert page.url.endswith('#chapters')
                     for lang in ['de','cs']:
                         page.click('#'+lang)
-                        if hosted:assert 'lang='+lang in page.url
+                        if hosted:assert page.url.split('#')[0]==url+('de/' if lang=='de' else '')
                         assert page.locator('h1').count()==1
                         assert page.locator('#cover-image').evaluate('async e=>{await e.decode();return e.naturalWidth}')==1505
                         page.click('#cover-zoom');assert page.locator('#mem-dialog').is_visible()

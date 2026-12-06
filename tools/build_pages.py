@@ -32,6 +32,9 @@ for record in json.loads((root/'data/memory.json').read_text())['records']:
     (assets/filename).write_bytes(raw)
     html=html.replace(uri,'media/'+filename)
 if 'data:image/webp;base64,' in html: raise ValueError('Unreviewed inline image')
+from static_pages import publish
+publish(html,out)
+html=(out/'index.html').read_text(encoding='utf-8')
 # Only the emitted executable script may run. Dataset script tags contain JSON.
 scripts=re.findall(r'<script>(.*?)</script>',html,re.S)
 if len(scripts)!=1: raise ValueError('Review hosted script policy')
@@ -47,9 +50,4 @@ policy=(f"default-src 'self'; script-src 'sha256-{digest}'; "
 (out/'404.html').write_text('<!doctype html><html lang="cs"><meta charset="utf-8">'
     '<meta name="viewport" content="width=device-width,initial-scale=1">'
     '<title>404 · Šluknov</title><h1>Stránka nenalezena / <span lang="de">Seite nicht gefunden</span></h1>'
-    '<p><a href="/">Šluknov pod lupou</a> · <a lang="de" href="/?lang=de">Schluckenau unter der Lupe</a></p></html>')
-with NamedTemporaryFile('w',encoding='utf-8',dir=out,delete=False) as tmp:
-    tmp.write(html)
-Path(tmp.name).chmod(0o644)
-Path(tmp.name).replace(out/'index.html')
-print('Built dist/index.html and content-addressed WebP files')
+    '<p><a href="/">Šluknov pod lupou</a> · <a lang="de" href="/de/">Schluckenau unter der Lupe</a></p></html>')
