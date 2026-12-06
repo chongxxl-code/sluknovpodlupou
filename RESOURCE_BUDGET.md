@@ -1,0 +1,26 @@
+# ZERO COST / SHARED RESOURCE BUDGET
+6. prosince 2026. Atlas používá pouze prokazatelný přebytek po rezervaci kapacity pro Lindovskou Intelligence, Meteo Hraběcí, Tiny Hraběcí a další služby. Při neznámém zůstatku se obnova zastaví. Náhled dál čte poslední schválený snímek.
+
+## Změřeno
+| Rozsah | Měření | Co lze z výsledku vyvodit |
+|---|---|---|
+| GitHub, přihlášený uživatel a příslušný REST limit | 5 000 požadavků za hodinu, v okamžiku odečtu použito 55, zbývalo 4 945 | Sdílený průběžný limit dané autentizace; neudává minuty Actions ani limity pracovních tokenů jednotlivých repo. |
+| GitHub, dostupné vlastní repo, 1.–6. 12. | Meteo 737 běhů, atlas 4 | Počet běhů není účtovaný čas. U dalších projektů nebyla jejich spotřeba připsána atlasu ani předpokládána jako nulová. |
+| Atlas, dva CI joby a jeden import RÚIAN | 155 a 158 s CI, 205 s import včetně testů | Rozpočtovat přibližně 3 min na CI a 4 min na tento typ kandidáta. Import jiného modulu může trvat déle. |
+| Atlas, GitHub úložiště | 1 artefakt 7 066 083 B, cache Actions 0 B / 0 položek | Současný projektový stav; starý artefakt má původní sedmidenní expiraci. |
+| Cloudflare, účet | 2 projekty Pages, 0 samostatných Workers skriptů v seznamu; analytika Pages Functions za 1.–6. 12. udává 133 požadavků, stejných 133 v dosavadní části 6. 12. | Agregát analytiky účtu. Není samostatným měřidlem atlasu ani kompletní fakturou všech produktů. |
+| Cloudflare, atlas | Direct Upload, produkční větev bez atlasu. Na hosting se nepřenáší nový build automaticky z GitHubu. | CI sestavení nečerpá současně kvótu hostovaných buildů Pages. Výdej soukromého náhledu volá Function. |
+
+## Odhad za měsíc
+- Při výchozím STOP a bez změn zdrojového kódu: 0 plánovaných jobů, 0 minut obnovy, 0 dotazů importérů, 0 nových artefaktů a 0 hostovaných sestavení. Stávající úložiště a návštěvy se počítají dál.
+- Model schváleného měsíce: jeden změněný kandidát RÚIAN a dvě relevantní CI spuštění dávají asi 4 + 2 × 3 = 10 runner-minut. Jeden import RÚIAN má šest požadavků ČÚZK (počet a geometrie tří vrstev). Srovnatelný artefakt při jednodenní retenci představuje přibližně 6,74 MiB-den, v 30denním měsíci průměrně 0,225 MiB. Vydání kandidáta je samostatné rozhodnutí; automatických deployů 0.
+- Příklad soukromého čtení: 100 návštěv po jednom HTML a sedmi obrázcích znamená 800 požadavků Function za měsíc před opakováním, autentizačními výzvami či dalšími cestami. Sto ručních obnovení živé mapy znamená navíc přibližně 300 přímých dotazů z prohlížečů na ČÚZK. Nejde o předpověď návštěvnosti.
+- Horní limit jednoho obnovovacího jobu byl snížen ze 120 na 30 min. Bez potvrzené změny nové edice se job nespouští. Aktuální zveřejněný snímek slouží jako lokální základ pro srovnání. Importuje se pouze zvolený modul. U shodných zdrojových dat se přeskočí build, instalace prohlížeče, regrese i nový artefakt. Samotné datum stažení a přebalení ZIPu nezakládají změnu obsahu. Přenos zdrojových souborů při schváleném ověření stále probíhá; trvalou sdílenou síťovou cache jsme nezřídili.
+- Ekonomiku obnovit při nové publikaci konkrétní sledované řady, klima a demografii při nové roční edici, přeshraniční srovnání při vydání odpovídajících národních podkladů. RÚIAN při doložené územní změně nebo při přípravě vydání; návštěvník má průběžně k dispozici živou mapu.
+
+## Neznámé údaje a pravidlo rezervy
+GitHub billing usage i usage/summary odpověděly 404, tarif uživatele nebyl v odpovědi /user přístupný. Cloudflare subscriptions odpovědělo 403. Zůstává neověřená skutečná výše zahrnutých runner-minut, účtovaných minut všech projektů, objem úložiště ostatních repo, samostatný podíl atlasu ve Functions, tarif Workers a spotřeba mimo sledovaný účet. Podmíněné referenční hodnoty: osobní GitHub Free má 2 000 minut Actions/měsíc a 500 MB úložiště artefaktů, Workers Free 100 000 požadavků/den za účet. Tyto hodnoty nejsou potvrzením tarifů uživatele. [GitHub](https://docs.github.com/en/billing/reference/product-usage-included) · [Cloudflare](https://developers.cloudflare.com/workers/platform/limits/)
+
+Pro každý relevantní účet a každé období samostatně: zbývající kvóta po očekávané práci všech projektů a po maximální ceně zamýšleného běhu musí být alespoň 50 % celého bezplatného limitu. Například při ověřených 2 000 minutách musí po běhu zůstat alespoň 1 000 minut. U artefaktů předem rezervovat alespoň 10 MiB na kandidáta, u většího vstupu odpovídající vyšší mez. Nikdy nezapočítávat volné denní kvóty jako převoditelné do dalších dní.
+
+Výchozí stav ATLAS_REFRESH=0 a žádný cron. Až vlastník ověří aktuální plán a spotřebu v GitHub Settings → Billing & licensing → Usage a Cloudflare Workers & Pages → Usage, smí pro jednu změněnou edici povolit ATLAS_REFRESH=1 a při ručním spuštění potvrdit budget_checked. Po zadání jobu vrátit na 0. Při chybějící či příliš malé rezervě neaktivovat. Kontrola zůstatku je ruční, neexistuje spolehlivá automatická telemetrie fakturace. CI při změně aplikace zůstává samostatnou spotřebou: před zahájením změny ji zahrnout do téhož rozpočtu. Veřejné požadavky návštěvníků na chráněný staging tato pojistka neomezuje. Obnova nikdy nezapisuje do hlavní větve ani automaticky nenasazuje. Žádné nové časovače ani AI úlohy.

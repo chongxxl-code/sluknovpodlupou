@@ -6,8 +6,11 @@ on:
         type: choice
         required: true
         options: [ruian, economy, climate, demography, border]
-  schedule:
-    - cron: '17 4 5 * *'
+      budget_checked:
+        type: boolean
+        description: 'Current account meters verified; headroom above 50% exceeds 30 runner minutes and 10 MiB. Source edition changed.'
+        required: true
+        default: false
 permissions:
   contents: read
 concurrency:
@@ -15,9 +18,9 @@ concurrency:
   cancel-in-progress: false
 jobs:
   prepare:
-    if: github.event_name == 'workflow_dispatch' || vars.ATLAS_REFRESH == '1'
+    if: inputs.budget_checked && vars.ATLAS_REFRESH == '1'
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -27,29 +30,26 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y poppler-utils gdal-bin
           pip install -r requirements-test.txt
-          python -m playwright install --with-deps chromium
+
       - name: Stage and validate candidate
         env:
           REQUESTED_MODULE: ${{ inputs.module }}
         run: |
           set -eu
-          modules="${REQUESTED_MODULE:-ruian economy}"
-          if [ -z "$REQUESTED_MODULE" ] && [ "$(date -u +%m)" = 07 ]; then
-            modules="$modules climate demography border"
-          fi
-          base="$GITHUB_WORKSPACE"
-          for module in $modules; do
-            target="$RUNNER_TEMP/candidate-$module"
-            python "$base/tools/update.py" "$target" --only "$module"
-            base="$target"
-          done
-          cd "$base"
+          target="$RUNNER_TEMP/candidate"
+          python tools/update.py "$target" --only "$REQUESTED_MODULE" --changed-only
+          if [ ! -d "$target" ]; then exit 0; fi
+          cd "$target"
+          python -m playwright install --with-deps chromium
           python tools/build_pages.py
           for test in tools/test_*.py; do python "$test"; done
           tar -czf "$RUNNER_TEMP/atlas-candidate.tar.gz" data public/index.html
-      - uses: actions/upload-artifact@v4
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+        id: candidate
+      - if: steps.candidate.outputs.changed == 'true'
+        uses: actions/upload-artifact@v4
         with:
           name: atlas-data-candidate
           path: ${{ runner.temp }}/atlas-candidate.tar.gz
-          retention-days: 7
+          retention-days: 1
           if-no-files-found: error

@@ -8,9 +8,9 @@ Na připojeném počítači Windows spusťte v PowerShellu soubor `& "$env:LOCAL
 
 ## Obsah a obnova dat
 
-Atlas checks po push, pull requestu nebo ručním vyvolání kontroluje sestavení, shodu sledovaných dat a celé testovací sady. Prepare data update stahuje data v oddělené kopii, sestaví atlas, spustí regrese a teprve poté uloží sedmidenní artefakt. Oba workflow mají oprávnění contents: read. Neúspěšný pokus nemůže změnit poslední Git commit ani Pages deployment. Ani úspěšný kandidát se nepřebírá automaticky. Stáhněte artefakt konkrétního běhu, rozbalte jej v nové větvi, zkontrolujte rozdíly, zdrojový ročník a výsledky CI a přijměte jej přes PR.
+Atlas checks po push, pull requestu nebo ručním vyvolání kontroluje sestavení, shodu sledovaných dat a celé testovací sady. Prepare data update stahuje data v oddělené kopii, sestaví atlas, spustí regrese a teprve poté uloží jednodenní artefakt. Oba workflow mají oprávnění contents: read. Neúspěšný pokus nemůže změnit poslední Git commit ani Pages deployment. Ani úspěšný kandidát se nepřebírá automaticky. Stáhněte artefakt konkrétního běhu, rozbalte jej v nové větvi, zkontrolujte rozdíly, zdrojový ročník a výsledky CI a přijměte jej přes PR.
 
-Plán ovládá proměnná repozitáře ATLAS_REFRESH (1 = aktivní). Měsíční běh připravuje ČÚZK a ekonomiku pátý den ve 04:17 UTC; v červenci přibývá klima, demografie a přeshraniční srovnání. Ruční běh umožňuje vybrat jeden modul. Pro zastavení plánované obnovy změňte hodnotu na 0. Náklady závisí na sdílených kvótách GitHub Actions a Workers. Toto nasazení nepotřebuje databázi ani vlastní doménu. Každý požadavek na soukromý náhled vyvolá Pages Function. Při větším provozu zkontrolujte obě kvóty.
+Aktuální pravidla obnovy a rezervy obsahuje [RESOURCE_BUDGET.md](RESOURCE_BUDGET.md). Kalendářní obnova je vypnutá. Pro ručně vybranou novou edici jsou potřeba ověřená rezerva účtu a výslovné povolení obnovy.
 
 ## Soukromé nasazení
 

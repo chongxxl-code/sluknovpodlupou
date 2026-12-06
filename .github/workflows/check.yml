@@ -1,5 +1,11 @@
 name: Atlas checks
-on: [push, pull_request, workflow_dispatch]
+on:
+  push:
+    branches: [main]
+    paths: ['data/**', 'tools/**', 'public/**', 'requirements-test.txt', '.github/workflows/check.yml']
+  pull_request:
+    paths: ['data/**', 'tools/**', 'public/**', 'requirements-test.txt', '.github/workflows/check.yml']
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:

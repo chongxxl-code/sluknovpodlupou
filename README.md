@@ -35,7 +35,7 @@ Příkaz `python tools/update.py ../candidate --only ruian` vytvoří kandidáta
 | ČSÚ demografie, ČHMÚ, srovnání CZ/DE | Ročně v červenci, každý modul také na vyžádání | Bilanční rovnice, úplnost měření, územní klíče, zdrojové ročníky a přerušení řad |
 | Historické dokumenty, projektové výsledky, licence a jízdní řády | Při změně pramene a před vydáním | Bibliografická shoda, doklad výsledku, platnost jízdního řádu, autor a práva |
 
-Workflow **Prepare data update** běží na GitHubu ručně pro vybraný modul. Plánované běhy zapíná proměnná repozitáře `ATLAS_REFRESH=1`. Pátého dne měsíce v 04:17 UTC připraví na oddělené kopii aktualizaci. Všechny testy musí projít před vytvořením dočasného sedmidenního artefaktu. Zkontrolujte rozdíly v datech a zdrojích, přijměte vhodné změny přes PR, znovu sestavte obě vydání. Při selhání se vrací chyba a vydaná data zůstávají dostupná. Některé původní regrese jsou připnuté k jednotlivým rokům a ulicím; při skutečné změně hodnot vyžadují kontrolu primárního pramene a věcnou revizi před přijetím. GitHub účtuje případné minuty dle tarifu repozitáře; plán lze vypnout uvedenou proměnnou.
+Aktuální pravidla obnovy a rezervy obsahuje [RESOURCE_BUDGET.md](RESOURCE_BUDGET.md). Kalendářní obnova je vypnutá. Pro ručně vybranou novou edici jsou potřeba ověřená rezerva účtu a výslovné povolení obnovy.
 
 Níže pokračuje dokumentace datových modulů v pořadí vydání.
 
