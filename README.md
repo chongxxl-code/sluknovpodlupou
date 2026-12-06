@@ -1,3 +1,5 @@
+**Veřejný zdrojový projekt.** Platné provozní podmínky jsou v [PROVOZ.md](PROVOZ.md) a [RESOURCE_BUDGET.md](RESOURCE_BUDGET.md). Podmínky užití dat a fotografií jsou evidovány u jednotlivých zdrojů v AUDIT.md a data/. Dvě reprodukce CC BY-SA 4.0 jsou převody do WebP se zachovanou licencí. Zveřejněním repozitáře se neuděluje jednotná otevřená licence ke všem souborům.
+
 # Šluknov pod lupou / Schluckenau unter der Lupe · 1.0-RC
 
 Nezávislý audit z 6. prosince 2026 je v RELEASE_AUDIT.md. Aktuální výsledek testů je na začátku TESTY.md. Verze 0.95 zůstává samostatnou zálohou.

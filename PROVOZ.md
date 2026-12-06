@@ -4,7 +4,7 @@
 
 Na připojeném počítači Windows spusťte v PowerShellu soubor `& "$env:LOCALAPPDATA\SluknovAtlas\open-preview.ps1"`. Prohlížeč otevře [staging](https://staging.sluknovpodlupou.pages.dev). Uživatelské jméno je **atlas**, heslo je ve schránce. Po přihlášení schránku vymažte. Pokud místní politika blokuje skripty, lze jednotlivé příkazy z ops/open-preview.ps1 spustit přímo v PowerShellu. Přístupový údaj je uložen pod aktuálním uživatelem Windows s ochranou DPAPI. Pro přístup na dalším zařízení použijte soukromé sdílení prostřednictvím správce hesel.
 
-[Repozitář](https://github.com/chongxxl-code/sluknovpodlupou) je soukromý. Tag audited-1.0-RC označuje přesný zdroj původního auditu. Nasazený commit 2d73e7c7925577ebc060fc75655a0155f1e2eac2 přidává ochranu náhledu. [První neměnný náhled](https://c12a4f1f.sluknovpodlupou.pages.dev) zůstává chráněný. V Pages je rezervovaná produkční větev production. Používáme Direct Upload pouze do staging. Push na GitHub atlas nezveřejňuje.
+[Repozitář](https://github.com/chongxxl-code/sluknovpodlupou) je veřejný; hostovaný staging vyžaduje přihlášení. Tag audited-1.0-RC označuje přesný zdroj původního auditu. Nasazený commit 2d73e7c7925577ebc060fc75655a0155f1e2eac2 přidává ochranu náhledu. [První neměnný náhled](https://c12a4f1f.sluknovpodlupou.pages.dev) zůstává chráněný. V Pages je rezervovaná produkční větev production. Používáme Direct Upload pouze do staging. Push na GitHub atlas nezveřejňuje.
 
 ## Obsah a obnova dat
 

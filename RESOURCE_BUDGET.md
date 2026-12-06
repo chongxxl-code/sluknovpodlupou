@@ -1,6 +1,10 @@
 # ZERO COST / SHARED RESOURCE BUDGET
 6. prosince 2026. Atlas používá pouze prokazatelný přebytek po rezervaci kapacity pro Lindovskou Intelligence, Meteo Hraběcí, Tiny Hraběcí a další služby. Při neznámém zůstatku se obnova zastaví. Náhled dál čte poslední schválený snímek.
 
+## Veřejný repozitář od 6. prosince 2026
+
+Výpočty a odečty níže zachycují původní soukromý režim. U veřejného repozitáře GitHub poskytuje výpočetní čas standardních GitHub-hosted runnerů zdarma. Používáme výhradně ubuntu-latest. Doby běhu dále evidujeme jako spotřebu prostředků; při rozhodování o novém běhu se soukromé minutové kvóty jiných repo těmito joby nezatěžují. Úložiště, síťové limity a Cloudflare nadále posuzujeme odděleně podle skutečných účtových údajů. Nepovolujeme větší placené runnery, nepřidáváme cache ani nové plány. Obnova zůstává standardně vypnutá a vždy vyžaduje kontrolu změny zdroje a sdílené rezervy. Na objednaném tarifu Cloudflare se nic nemění. Zveřejnění kódu nezpůsobí nasazení Pages; samostatný plný HTML soubor v public/index.html je však od této chvíle dostupný každému. [GitHub Actions billing](https://docs.github.com/en/billing/concepts/product-billing/github-actions)
+
 ## Změřeno
 | Rozsah | Měření | Co lze z výsledku vyvodit |
 |---|---|---|
