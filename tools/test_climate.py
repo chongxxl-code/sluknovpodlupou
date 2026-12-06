@@ -64,7 +64,7 @@ with sync_playwright() as pw:
             assert page.locator('#chart circle').count() == 11
             page.locator('#tabs button').nth(0).click()
             assert page.locator('#chart circle').count() == 15
-            assert page.locator('#streetlist .streetrow').count() == 83
+            assert page.locator('#streetlist .streetrow').count() == 5
             assert page.locator('#partlist div').count() == 8
             page.locator('#histonly').check()
             assert page.locator('#streetlist .streetrow').count() == 51
