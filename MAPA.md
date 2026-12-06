@@ -1,0 +1,5 @@
+# Město na mapě
+
+Podklad je místní výřez otevřených dat Zeměměřického úřadu [Data50](https://ags.cuzk.gov.cz/arcgis/rest/services/DATA50/MapServer) a [RÚIAN](https://ags.cuzk.gov.cz/arcgis/rest/services/RUIAN/MapServer), použitý s uvedením původu podle [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Data50 jsou generalizována pro měřítko 1 : 50 000. Podrobnější obrysy staveb z vrstvy 3 RÚIAN pokrývají centrum, mimo něj se podrobnost zástavby snižuje. Historické názvy odkazují na současné linie ulic.
+
+Souřadnice výřezu, čísla vrstev, ořez a zjednodušení geometrie obsahuje tools/map_context.py. Redakční obnova: s Pythonem a balíčkem Shapely spusťte `python tools/map_context.py`, zkontrolujte rozdíl v data/map-context.json a poté spusťte běžné sestavení. Import používá dávky nejvýše 300 prvků. Publikovaná mapa, hledání, náhledy i změny měřítka využívají lokální data. Ruční obnova v rozbalovacím detailu ověřuje tři vrstvy RÚIAN a při neúplné odpovědi zachová předchozí geometrii.

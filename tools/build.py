@@ -56,6 +56,9 @@ for module in ('map', 'climate', 'memory', 'economy', 'border'):
         html = html.replace(marker, (p/f'tools/{module}.{ext}').read_text(encoding='utf-8'))
 for asset in ('cover.css','cover.html','about.html','cover.js'):
     html = html.replace('__'+asset.upper().replace('.','_')+'__',(p/'tools'/asset).read_text(encoding='utf-8'))
+from map_art import sheet,uri
+art,places=sheet(p)
+html=html.replace('__MAP_SHEET__',uri(art)).replace('__MAP_PLACES__',json.dumps(places))
 climate = read_snapshot()
 for key in ('census','lex','annual','age','jan','balance'):
     catalog[key]['retrieved']=evidence['retrieved']

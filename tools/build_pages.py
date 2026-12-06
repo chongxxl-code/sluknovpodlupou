@@ -14,6 +14,12 @@ out=root/'dist'
 assets=out/'media'
 assets.mkdir(parents=True,exist_ok=True)
 html=(root/'public/index.html').read_text(encoding='utf-8')
+from map_art import sheet,uri
+art,_=sheet(root)
+filename='context-'+hashlib.sha256(art).hexdigest()[:16]+'.svg'
+assert html.count(uri(art))==1
+(assets/filename).write_bytes(art)
+html=html.replace(uri(art),'media/'+filename)
 for record in json.loads((root/'data/memory.json').read_text())['records']:
     image=record['image']
     if not image: continue

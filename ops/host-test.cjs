@@ -24,7 +24,7 @@ const dist=process.env.ATLAS_DIST || 'dist';
  await p.click('#navdem');await p.locator('#tabs button').nth(1).click();
  assert.equal(await p.locator('#tabs [aria-pressed=true]').count(),1);
  await p.selectOption('#cx-station','Varnsdorf');await p.selectOption('#border-town','14626410');assert.match(await p.innerText('#border-summary'),/Oppach/);
- await p.click('#cs');await p.click('#mapload');await p.waitForFunction(()=>!document.querySelector('#mapload').disabled,{},{timeout:40000});
+ await p.click('#cs');await p.click('#map-info-title');await p.click('#mapload');await p.waitForFunction(()=>!document.querySelector('#mapload').disabled,{},{timeout:40000});
  const status=await p.innerText('#mapstatus');assert.match(status,/Živá data/);assert.equal(await p.locator('[data-street]').count(),83);
  await p.route('**/MapServer/*/query?**',route=>route.abort());await p.click('#mapload');await p.waitForFunction(()=>!document.querySelector('#mapload').disabled);
  assert.match(await p.innerText('#mapstatus'),/Obnova se nezdařila/);assert.equal(await p.locator('[data-street]').count(),83);

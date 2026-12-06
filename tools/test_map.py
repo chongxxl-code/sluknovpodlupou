@@ -30,6 +30,7 @@ with sync_playwright() as pw:
             assert p.locator('[data-mappoint]').count()==len(atlas['parts'])
             assert p.locator('#mapfeatures > path:not([data-street])').count()==1
         verify_layers()
+        p.locator('#map-info-title').click()
         if args.live:
             p.locator('#mapload').click()
             p.wait_for_function("!document.querySelector('#mapload').disabled",timeout=35000)
@@ -58,7 +59,11 @@ with sync_playwright() as pw:
         p.locator('#maphistoric').click()
         assert p.locator('[data-street][stroke="#bc452e"]').count()==len([r for r in atlas['streets'] if r['history']])
         street=next(r for r in atlas['streets'] if r['name']=='Pivovarská')
-        p.locator('#mapselect').select_option(street['id'])
+        p.fill('#mapselect','Stadtmuhlgasse')
+        p.keyboard.press('ArrowDown')
+        assert p.locator('#mapselect').get_attribute('aria-activedescendant')=='map-choice-'+street['id']
+        p.keyboard.press('Enter')
+        p.wait_for_timeout(350)
         assert 'Stadtmühlgasse' in p.inner_text('#mapdetail')
         old=p.locator('#atlasmap').get_attribute('viewBox')
         p.locator('#mapplus').click()
@@ -75,15 +80,16 @@ with sync_playwright() as pw:
         assert svg.get_attribute('viewBox')!=start
         p.locator('#mapreset').click()
         p.locator('#de').click()
+        p.locator('#mapdetail summary').click()
         assert 'unterer Ausschnitt' in p.inner_text('#mapdetail')
-        assert p.locator('#mapselect').input_value()==street['id']
+        assert p.locator('#mapselect').input_value()==street['name']
         p.locator('#mapparts').uncheck()
         assert not p.locator('#map-part-layer').is_visible()
         p.fill('#streetsearch','Stadtmuhlgasse')
         assert p.locator('.streetrow').count()==1
         p.locator('.streetrow summary').click()
         p.locator('.mapjump').click()
-        assert p.locator('#mapselect').input_value()==street['id']
+        assert p.locator('#mapselect').input_value()==street['name']
         assert p.evaluate('document.documentElement.scrollWidth <= innerWidth')
         assert not errors,errors
         p.close()

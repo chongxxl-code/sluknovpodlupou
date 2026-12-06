@@ -48,18 +48,19 @@ with sync_playwright() as pw:
             mode('stories')
             assert page.locator('.mem-story').count()==2
             page.locator('.mem-story').first.locator('.mem-actions button').first.click()
-            assert page.locator('#mapselect').input_value()=='94781'
+            assert page.locator('#mapselect').get_attribute('data-selected')=='94781'
             page.locator('.mem-linked button').first.click()
             assert page.locator('#mem-dialog').is_visible()
             page.locator('#mem-close').click()
-            page.select_option('#mapselect','94790')
+            page.click('#mapselect')
+            page.click('#map-choice-94790')
             page.locator('.mem-linked [data-story="fountain-journey"]').click()
             assert page.locator('#mem-story-fountain-journey').evaluate('e=>e===document.activeElement')
             mode('pair')
             assert page.locator('.mem-pair b').all_text_contents()==['1916','2014']
             assert page.locator('.mem-pair img').count()==2
             page.locator('#mem-body > .mem-link').click()
-            assert page.locator('#mapselect').input_value()=='94498'
+            assert page.locator('#mapselect').get_attribute('data-selected')=='94498'
             fit()
         assert not errors,errors
         assert not network,network
