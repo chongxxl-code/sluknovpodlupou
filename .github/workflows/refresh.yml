@@ -1,0 +1,55 @@
+name: Prepare data update
+on:
+  workflow_dispatch:
+    inputs:
+      module:
+        type: choice
+        required: true
+        options: [ruian, economy, climate, demography, border]
+  schedule:
+    - cron: '17 4 5 * *'
+permissions:
+  contents: read
+concurrency:
+  group: atlas-data-candidates
+  cancel-in-progress: false
+jobs:
+  prepare:
+    if: github.event_name == 'workflow_dispatch' || vars.ATLAS_REFRESH == '1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y poppler-utils gdal-bin
+          pip install -r requirements-test.txt
+          python -m playwright install --with-deps chromium
+      - name: Stage and validate candidate
+        env:
+          REQUESTED_MODULE: ${{ inputs.module }}
+        run: |
+          set -eu
+          modules="${REQUESTED_MODULE:-ruian economy}"
+          if [ -z "$REQUESTED_MODULE" ] && [ "$(date -u +%m)" = 07 ]; then
+            modules="$modules climate demography border"
+          fi
+          base="$GITHUB_WORKSPACE"
+          for module in $modules; do
+            target="$RUNNER_TEMP/candidate-$module"
+            python "$base/tools/update.py" "$target" --only "$module"
+            base="$target"
+          done
+          cd "$base"
+          python tools/build_pages.py
+          for test in tools/test_*.py; do python "$test"; done
+          tar -czf "$RUNNER_TEMP/atlas-candidate.tar.gz" data public/index.html
+      - uses: actions/upload-artifact@v4
+        with:
+          name: atlas-data-candidate
+          path: ${{ runner.temp }}/atlas-candidate.tar.gz
+          retention-days: 7
+          if-no-files-found: error

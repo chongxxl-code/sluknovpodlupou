@@ -1,0 +1,129 @@
+{
+  "provider": "Wikimedia Commons · MediaWiki imageinfo",
+  "retrieved": "2026-12-06",
+  "images": {
+    "view": {
+      "catalog": "https://commons.wikimedia.org/wiki/File:09473-Schluckenau-1908-Blick_auf_Schluckenau-Br%C3%BCck_%26_Sohn_Kunstverlag.jpg",
+      "source_sha1": "b9438ac38c2bfa4f915fdd69fe73e62f5a73349f",
+      "original_width": 1505,
+      "original_height": 1000,
+      "catalog_fields": {
+        "ObjectName": "09473-Schluckenau-1908-Blick auf Schluckenau-Brück & Sohn Kunstverlag",
+        "DateTimeOriginal": "1908",
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:Br%C3%BCck_%26_Sohn_Kunstverlag_Mei%C3%9Fen\" title=\"User:Brück &amp; Sohn Kunstverlag Meißen\">Brück &amp; Sohn Kunstverlag Meißen</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "License": "cc0",
+        "LicenseShortName": "CC0",
+        "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+        "LicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "AttributionRequired": "false",
+        "Copyrighted": "True"
+      }
+    },
+    "square": {
+      "catalog": "https://commons.wikimedia.org/wiki/File:Sluknov_1895.jpg",
+      "source_sha1": "4deb39a3c11a48b3db1f8730604291b2d49cc574",
+      "original_width": 828,
+      "original_height": 533,
+      "catalog_fields": {
+        "ObjectName": "Sluknov 1895",
+        "DateTimeOriginal": "1895",
+        "Artist": "<span lang=\"en\">Anonymous</span><span style=\"display:none\">Unknown author</span>",
+        "Credit": "<a rel=\"nofollow\" class=\"external free\" href=\"http://fotohistorie.cz/Ustecky/Decin/Sluknov/Default.aspx\">http://fotohistorie.cz/Ustecky/Decin/Sluknov/Default.aspx</a>",
+        "License": "pd",
+        "LicenseShortName": "Public domain",
+        "UsageTerms": "Public domain",
+        "AttributionRequired": "false",
+        "Copyrighted": "False"
+      }
+    },
+    "map": {
+      "catalog": "https://commons.wikimedia.org/wiki/File:Schluckenau-Karte.jpg",
+      "source_sha1": "be88262ea3f82f14b38acf0a8ac5a59c55ddde15",
+      "original_width": 1834,
+      "original_height": 1292,
+      "catalog_fields": {
+        "ObjectName": "Schluckenau-Karte",
+        "DateTimeOriginal": "2019-05-06 10:53:35",
+        "Artist": "Josef Fiedler",
+        "Credit": "Heimatskunde des politischen Bezirkes Schluckenau",
+        "License": "cc-by-sa-4.0",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "AttributionRequired": "true",
+        "Copyrighted": "True"
+      }
+    },
+    "hill": {
+      "catalog": "https://commons.wikimedia.org/wiki/File:07171-Kaiserswalde-1906-Gru%C3%9F_vom_Fliegelberg-Br%C3%BCck_%26_Sohn_Kunstverlag.jpg",
+      "source_sha1": "357adc49a64d8cc6d6209e3773a1ab0f2773eec7",
+      "original_width": 1519,
+      "original_height": 1000,
+      "catalog_fields": {
+        "ObjectName": "07171-Kaiserswalde-1906-Gruß vom Fliegelberg-Brück & Sohn Kunstverlag",
+        "DateTimeOriginal": "1906",
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:Br%C3%BCck_%26_Sohn_Kunstverlag_Mei%C3%9Fen\" title=\"User:Brück &amp; Sohn Kunstverlag Meißen\">Brück &amp; Sohn Kunstverlag Meißen</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "License": "cc0",
+        "LicenseShortName": "CC0",
+        "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+        "LicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "AttributionRequired": "false",
+        "Copyrighted": "True"
+      }
+    },
+    "station": {
+      "catalog": "https://commons.wikimedia.org/wiki/File:Schluckenau_(CZ),_Tschechien_-_Bahnhofstra%C3%9Fe_(Zeno_Ansichtskarten).jpg",
+      "source_sha1": "0c393161661ddb0cb30e3d92277026e60bef2b88",
+      "original_width": 2172,
+      "original_height": 1410,
+      "catalog_fields": {
+        "ObjectName": "Schluckenau (CZ), Tschechien - Bahnhofstraße (Zeno Ansichtskarten)",
+        "DateTimeOriginal": "1906<div style=\"display: none;\">date QS:P571,+1906-00-00T00:00:00Z/9</div>",
+        "Artist": "<div class=\"fn value\">\nJos. Lüschen, Schluckenau</div>",
+        "Credit": "<p><a rel=\"nofollow\" class=\"external text\" href=\"http://www.zeno.org/Ansichtskarten.images/I/AK08554a.jpg\">Image</a><br>\n</p>\n<a href=\"https://en.wikipedia.org/wiki/Zeno.org\" class=\"extiw\" title=\"en:Zeno.org\">Zeno.org</a>, ID number <a rel=\"nofollow\" class=\"external text\" href=\"http://www.zeno.org/nid/20000662542\">20000662542</a>",
+        "License": "pd",
+        "LicenseShortName": "Public domain",
+        "UsageTerms": "Public domain",
+        "AttributionRequired": "false",
+        "Copyrighted": "False"
+      }
+    },
+    "church": {
+      "catalog": "https://commons.wikimedia.org/wiki/File:Sluknov_Vaclav_1916.jpg",
+      "source_sha1": "958e26670e6f129eb05835fcfcf6810614234e8c",
+      "original_width": 872,
+      "original_height": 551,
+      "catalog_fields": {
+        "ObjectName": "Sluknov Vaclav 1916",
+        "DateTimeOriginal": "1916",
+        "Artist": "<span lang=\"en\">Anonymous</span><span style=\"display:none\">Unknown author</span>",
+        "Credit": "<a rel=\"nofollow\" class=\"external free\" href=\"http://fotohistorie.cz/FullFoto.aspx?photoID=14040\">http://fotohistorie.cz/FullFoto.aspx?photoID=14040</a>",
+        "License": "pd",
+        "LicenseShortName": "Public domain",
+        "UsageTerms": "Public domain",
+        "AttributionRequired": "false",
+        "Copyrighted": "False"
+      }
+    },
+    "recent": {
+      "catalog": "https://commons.wikimedia.org/wiki/File:%C5%A0luknov_-_kostel_sv._V%C3%A1clava_od_severu.JPG",
+      "source_sha1": "cf7c54c3eb8216e4f29842271d1be63369a7e28d",
+      "original_width": 2736,
+      "original_height": 3648,
+      "catalog_fields": {
+        "ObjectName": "Šluknov - kostel sv. Václava od severu",
+        "DateTimeOriginal": "2014-09-10 12:05:06",
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:MartinVeselka\" title=\"User:MartinVeselka\">MartinVeselka</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "License": "cc-by-sa-4.0",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "AttributionRequired": "true",
+        "Copyrighted": "True"
+      }
+    }
+  }
+}

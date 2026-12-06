@@ -1,0 +1,381 @@
+{
+  "94447": {
+    "de_1945": "Neubaugasse",
+    "cs_1945": "Ul. Bož. Němcové",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "B. Němcové",
+    "panel": "lower",
+    "row": 1,
+    "note": [
+      "V dolním výřezu je u stejného českého názvu také Wildemanngasse (ř. 34).",
+      "Im unteren Ausschnitt steht auch Wildemanngasse beim gleichen tschechischen Namen (Z. 34)."
+    ]
+  },
+  "94439": {
+    "de_1945": "Bautznerstrasse",
+    "cs_1945": "Budišínská",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "Budišínská",
+    "panel": "upper",
+    "row": 7
+  },
+  "94463": {
+    "de_1945": "Dresdnerstrasse bis Brunnen",
+    "cs_1945": "Ul. Dr. Ed. Beneše",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "Dr. Edvarda Beneše",
+    "panel": "upper",
+    "row": 13,
+    "note": [
+      "„bis Brunnen“ omezuje zápis na úsek. Následující řádek uvádí Dresdnerstrasse samostatně.",
+      "„bis Brunnen“ bezeichnet einen Abschnitt. Die nächste Zeile führt Dresdnerstrasse gesondert auf."
+    ]
+  },
+  "94498": {
+    "de_1945": "Kirchsteig",
+    "cs_1945": "Farní",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "Farní",
+    "panel": "upper",
+    "row": 40
+  },
+  "94528": {
+    "de_1945": "Franzosenweg",
+    "cs_1945": "Francouz[…]ká",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "Francouzská",
+    "panel": "upper",
+    "row": 17,
+    "note": [
+      "V českém strojopisu je přepisovaný znak. Dnešní pravopis pochází z RÚIAN.",
+      "Im tschechischen Typoskript ist ein Buchstabe überschrieben. Die heutige Schreibweise stammt aus RÚIAN."
+    ]
+  },
+  "94552": {
+    "de_1945": "Th. Körnerstrasse",
+    "cs_1945": "Hálkova",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "Hálkova",
+    "panel": "lower",
+    "row": 20
+  },
+  "94587": {
+    "de_1945": "Friedhofgasse",
+    "cs_1945": "Hřbitovní",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "Hřbitovní",
+    "panel": "upper",
+    "row": 18
+  },
+  "94595": {
+    "de_1945": "Wagnergasse",
+    "cs_1945": "Husova",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "Husova",
+    "panel": "lower",
+    "row": 25
+  },
+  "94633": {
+    "de_1945": "Jordangasse",
+    "cs_1945": "Ul. J. K. Tyla",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "J. K. Tyla",
+    "panel": "upper",
+    "row": 33
+  },
+  "94617": {
+    "de_1945": "Kreuzbergsiedlung",
+    "cs_1945": "Ul. Jiřího z Poděbrad",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "Jiřího z Poděbrad",
+    "panel": "upper",
+    "row": 46,
+    "note": [
+      "Kreuzbergsiedlung je v předloze dvakrát, pokaždé s jiným českým názvem.",
+      "Kreuzbergsiedlung steht zweimal in der Vorlage, jeweils mit anderem tschechischen Namen."
+    ]
+  },
+  "94625": {
+    "de_1945": "Sommerweg",
+    "cs_1945": "Jungmannova",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "Jungmannova",
+    "panel": "lower",
+    "row": 16
+  },
+  "94714": {
+    "de_1945": "Fünfhausgasse",
+    "cs_1945": "Ul. K. H. Borovského",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "K. H. Borovského",
+    "panel": "upper",
+    "row": 22
+  },
+  "94722": {
+    "de_1945": "Kreuzbergsiedlung",
+    "cs_1945": "Ul. K. H. Máchy",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "K. H. Máchy",
+    "panel": "upper",
+    "row": 45,
+    "note": [
+      "Kreuzbergsiedlung je v předloze dvakrát, pokaždé s jiným českým názvem.",
+      "Kreuzbergsiedlung steht zweimal in der Vorlage, jeweils mit anderem tschechischen Namen."
+    ]
+  },
+  "94676": {
+    "de_1945": "Gerbergasse",
+    "cs_1945": "Koželužská",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "Koželužská",
+    "panel": "upper",
+    "row": 24,
+    "note": [
+      "Tentýž český název se vyskytuje i u Johannisgasse (horní výřez, ř. 32).",
+      "Derselbe tschechische Name erscheint auch bei Johannisgasse (oben, Z. 32)."
+    ]
+  },
+  "94692": {
+    "de_1945": "Waldhausergasse",
+    "cs_1945": "Krokova",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "Krokova",
+    "panel": "lower",
+    "row": 26
+  },
+  "94749": {
+    "de_1945": "Wiesengasse",
+    "cs_1945": "Luční",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "Luční",
+    "panel": "lower",
+    "row": 33
+  },
+  "94765": {
+    "de_1945": "Schlossmühlgasse",
+    "cs_1945": "Mlýnská",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "Mlýnská",
+    "panel": "lower",
+    "row": 12
+  },
+  "94803": {
+    "de_1945": "Augasse - Auplatz",
+    "cs_1945": "Na hrázi",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "Na Hrázi",
+    "panel": "upper",
+    "row": 4
+  },
+  "94811": {
+    "de_1945": "Brückengasse",
+    "cs_1945": "Na můstku",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "Na Můstku",
+    "panel": "upper",
+    "row": 8
+  },
+  "94820": {
+    "de_1945": "Am Graben",
+    "cs_1945": "Na příkopě",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "Na Příkopě",
+    "panel": "upper",
+    "row": 3
+  },
+  "94790": {
+    "de_1945": "Platz der Befreiung",
+    "cs_1945": "Nám. Republiky",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "nám. Republiky",
+    "panel": "lower",
+    "row": 5
+  },
+  "94838": {
+    "de_1945": "Henkegasse",
+    "cs_1945": "Nerudova",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "Nerudova",
+    "panel": "upper",
+    "row": 28
+  },
+  "94846": {
+    "de_1945": "Kordongasse",
+    "cs_1945": "Obecní",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "Obecní",
+    "panel": "upper",
+    "row": 43
+  },
+  "94854": {
+    "de_1945": "Inselgasse",
+    "cs_1945": "Ostrovní",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "Ostrovní",
+    "panel": "upper",
+    "row": 30
+  },
+  "94862": {
+    "de_1945": "Schillergasse",
+    "cs_1945": "Ul. Dr. Fr. Palackého",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "Palackého",
+    "panel": "lower",
+    "row": 11
+  },
+  "94871": {
+    "de_1945": "Stadtmühlgasse",
+    "cs_1945": "Pivovarská",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "Pivovarská",
+    "panel": "lower",
+    "row": 18
+  },
+  "94889": {
+    "de_1945": "Ufergasse",
+    "cs_1945": "Potoční",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "Potoční",
+    "panel": "lower",
+    "row": 22,
+    "note": [
+      "Další řádek uvádí Wassergasse se škrtnutým českým názvem Potoční.",
+      "In der Folgezeile steht Wassergasse mit gestrichenem tschechischem Namen Potoční."
+    ]
+  },
+  "94901": {
+    "de_1945": "Dammgasse",
+    "cs_1945": "Přemyslova",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "Přemyslova",
+    "panel": "upper",
+    "row": 10
+  },
+  "94960": {
+    "de_1945": "Rumburgerstrasse",
+    "cs_1945": "Rumburská",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "Rumburská",
+    "panel": "lower",
+    "row": 9
+  },
+  "94994": {
+    "de_1945": "Waisenhausgasse",
+    "cs_1945": "Smetanova",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "Smetanova",
+    "panel": "lower",
+    "row": 24
+  },
+  "95001": {
+    "de_1945": "Fr. L. Jahngasse",
+    "cs_1945": "Sokolská",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "Sokolská",
+    "panel": "upper",
+    "row": 20
+  },
+  "95010": {
+    "de_1945": "Silberberggasse",
+    "cs_1945": "Stříbrohorská",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "Stříbrohorská",
+    "panel": "lower",
+    "row": 15
+  },
+  "95028": {
+    "de_1945": "Brunnengasse",
+    "cs_1945": "Studniční",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "Studniční",
+    "panel": "upper",
+    "row": 9
+  },
+  "95109": {
+    "de_1945": "Webergasse",
+    "cs_1945": "Tkalcovská",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "Tkalcovská",
+    "panel": "lower",
+    "row": 30
+  },
+  "95125": {
+    "de_1945": "Schulsteingasse",
+    "cs_1945": "Tyršova",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "Tyršova",
+    "panel": "lower",
+    "row": 13
+  },
+  "95150": {
+    "de_1945": "Löwengasse",
+    "cs_1945": "Zahradní",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "Zahradní",
+    "panel": "upper",
+    "row": 49
+  },
+  "95168": {
+    "de_1945": "Hofegang",
+    "cs_1945": "Zámecká",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "Zámecká",
+    "panel": "upper",
+    "row": 29
+  },
+  "95176": {
+    "de_1945": "Kaschelgasse",
+    "cs_1945": "Ul. Julia Zeyera",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "Zeyerova",
+    "panel": "upper",
+    "row": 38
+  },
+  "95184": {
+    "de_1945": "Judenberg",
+    "cs_1945": "Židovská",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "Židovská",
+    "panel": "upper",
+    "row": 34
+  }
+}

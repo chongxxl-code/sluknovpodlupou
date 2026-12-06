@@ -1,0 +1,2216 @@
+{
+  "dictionary": {
+    "040310": {
+      "kodukaz": "040310",
+      "metodika ": "Počet žáků mateřských škol je počet dětí zapsaných do evidence mateřských škol.",
+      "mj": "osoba",
+      "nazev": "Počet žáků mateřských škol",
+      "okruh": "04",
+      "platido": "9999",
+      "platiod": "1991",
+      "verifikace_csu": "ano",
+      "zdroj": "MŠMT ČR"
+    },
+    "070700": {
+      "kodukaz": "070700",
+      "metodika ": "Samostatná ordinace praktického lékaře pro dospělé zajišťuje základní léčebnou, diagnostickou a preventivní péči v oboru praktického lékařství. Samostatné ordinace jsou zřizovány převážně fyzickou osobou.",
+      "mj": "počet",
+      "nazev": "Samostatná ordinace praktického lékaře pro dospělé",
+      "okruh": "07",
+      "platido": "9999",
+      "platiod": "1991",
+      "verifikace_csu": "ano",
+      "zdroj": "ÚZIS"
+    },
+    "071000": {
+      "kodukaz": "071000",
+      "metodika ": "Zařízení lékárenské péče jsou určena pro zajištění nemocných léky a zdravotnickými potřebami. Zajišťují přípravu, výdej, kontrolu a dispenzaci léčiv vč. veterinárních a zdravotnických potřeb. Tato zařízení zahrnují lékárny, výdejny léčiv, výdejny prostředků zdravotnické techniky a výdejny léčivých rostlin.",
+      "mj": "počet",
+      "nazev": "Zařízení lékárenské péče (lékárny)",
+      "okruh": "07",
+      "platido": "9999",
+      "platiod": "1991",
+      "verifikace_csu": "ano",
+      "zdroj": "ÚZIS"
+    },
+    "121800": {
+      "kodukaz": "121800",
+      "metodika ": "Byty dokončené jsou byty v nových budovách, kterým bylo přiděleno číslo popisné/evidenční nebo nově dokončené byty ve stávajících budovách. Jedná se o byty v rodinných domech, bytových domech, nástavbách, přístavbách či stavebních úpravách rodinného nebo bytového domu, stavbu nového domu s pečovatelskou službou a domova - penziónu, nové byty ve stávající nebytové stavbě a nové byty získané stavební úpravou nebytového prostoru.",
+      "mj": "počet",
+      "nazev": "Počet dokončených bytů",
+      "okruh": "12",
+      "platido": "9999",
+      "platiod": "1997",
+      "verifikace_csu": "",
+      "zdroj": "ČSÚ"
+    },
+    "150160": {
+      "kodukaz": "150160",
+      "metodika ": "Domovy pro seniory poskytují dlouhodobé pobytové služby osobám, které mají sníženou soběstačnost zejména z důvodu věku, jejichž situace vyžaduje pravidelnou pomoc jiné osoby. Služba se poskytuje za úhradu.",
+      "mj": "počet",
+      "nazev": "Počet míst v domovech pro seniory",
+      "okruh": "15",
+      "platido": "9999",
+      "platiod": "2007",
+      "verifikace_csu": "ano",
+      "zdroj": "MPSV ČR"
+    },
+    "160100": {
+      "kodukaz": "160100",
+      "metodika ": "Počet subjektů se sídlem na příslušném území, které jsou zapsány v Registru ekonomických subjektů (včetně subjektů v likvidaci).",
+      "mj": "počet",
+      "nazev": "Počet podnikatelských subjektů celkem",
+      "okruh": "16",
+      "platido": "9999",
+      "platiod": "1993",
+      "verifikace_csu": "",
+      "zdroj": "ČSÚ"
+    },
+    "160510": {
+      "kodukaz": "160510",
+      "metodika ": "Počet subjektů se sídlem na příslušném území, které jsou zapsány v Registru ekonomických subjektů (včetně subjektů v likvidaci). Do odvětví podle klasifikace CZ-NACE jsou subjekty zařazeny podle své hlavní (převažující) činnosti.",
+      "mj": "počet",
+      "nazev": "B-E Průmysl celkem",
+      "okruh": "16",
+      "platido": "9999",
+      "platiod": "2010",
+      "verifikace_csu": "",
+      "zdroj": "ČSÚ"
+    },
+    "160560": {
+      "kodukaz": "160560",
+      "metodika ": "Počet subjektů se sídlem na příslušném území, které jsou zapsány v Registru ekonomických subjektů (včetně subjektů v likvidaci). Do odvětví podle klasifikace CZ-NACE jsou subjekty zařazeny podle své hlavní (převažující) činnosti.",
+      "mj": "počet",
+      "nazev": "F Stavebnictví",
+      "okruh": "16",
+      "platido": "9999",
+      "platiod": "2010",
+      "verifikace_csu": "",
+      "zdroj": "ČSÚ"
+    },
+    "160570": {
+      "kodukaz": "160570",
+      "metodika ": "Počet subjektů se sídlem na příslušném území, které jsou zapsány v Registru ekonomických subjektů (včetně subjektů v likvidaci). Do odvětví podle klasifikace CZ-NACE jsou subjekty zařazeny podle své hlavní (převažující) činnosti.",
+      "mj": "počet",
+      "nazev": "G Velkoobchod a maloobchod; opravy a údržba motorových vozidel",
+      "okruh": "16",
+      "platido": "9999",
+      "platiod": "2010",
+      "verifikace_csu": "",
+      "zdroj": "ČSÚ"
+    },
+    "160590": {
+      "kodukaz": "160590",
+      "metodika ": "Počet subjektů se sídlem na příslušném území, které jsou zapsány v Registru ekonomických subjektů (včetně subjektů v likvidaci). Do odvětví podle klasifikace CZ-NACE jsou subjekty zařazeny podle své hlavní (převažující) činnosti.",
+      "mj": "počet",
+      "nazev": "I Ubytování; stravování a pohostinství",
+      "okruh": "16",
+      "platido": "9999",
+      "platiod": "2010",
+      "verifikace_csu": "",
+      "zdroj": "ČSÚ"
+    },
+    "200402": {
+      "kodukaz": "200402",
+      "metodika ": "Příjmy rozpočtů obcí po opravě (konsolidaci) představují celkové příjmy obcí po očištění od prostředků, to je po úpravě, odstraňující duplicity a položky, které nejsou přímou součástí hospodaření obce.",
+      "mj": "tis. Kč",
+      "nazev": "Příjmy celkem po opravě",
+      "okruh": "20",
+      "platido": "9999",
+      "platiod": "2003",
+      "verifikace_csu": "",
+      "zdroj": "MFIN ČR"
+    },
+    "200602": {
+      "kodukaz": "200602",
+      "metodika ": "Do kapitálových (investičních) výdajů rozpočtů obcí náleží investiční nákupy a související výdaje, nákup akcií a majetkových podílů, investiční fransfery podnikatelským subjektům, investiční dotace fyzickým osobám, neziskovým a podobným organizacím, investiční dotace příspěvkovým organizacím.",
+      "mj": "tis. Kč",
+      "nazev": "Kapitálové výdaje celkem",
+      "okruh": "20",
+      "platido": "9999",
+      "platiod": "2003",
+      "verifikace_csu": "",
+      "zdroj": "MFIN ČR"
+    },
+    "200702": {
+      "kodukaz": "200702",
+      "metodika ": "Celkové výdaje rozpočtů obcí zahrnují běžné a kapitálové výdaje.",
+      "mj": "tis. Kč",
+      "nazev": "Výdaje celkem",
+      "okruh": "20",
+      "platido": "9999",
+      "platiod": "2003",
+      "verifikace_csu": "",
+      "zdroj": "MFIN ČR"
+    },
+    "200802": {
+      "kodukaz": "200802",
+      "metodika ": "Saldo příjmů a výdajů rozpočtů obcí je rozdílem mezi příjmy a výdaji v příslušném účetním roce. Saldo je uváděno po konsolidaci, to je po úpravě, odstraňující duplicity a položky, které nejsou přímou součástí hospodaření obce.",
+      "mj": "tis. Kč",
+      "nazev": "Saldo příjmů a výdajů",
+      "okruh": "20",
+      "platido": "9999",
+      "platiod": "2003",
+      "verifikace_csu": "",
+      "zdroj": "MFIN ČR"
+    },
+    "410402": {
+      "kodukaz": "410402",
+      "metodika ": "Zaměstnaní jsou všechny osoby obvykle bydlící na příslušném území ve věku 15 a více let, které v rozhodný okamžik sčítání měly formální vazbu k zaměstnání nebo pracovaly alespoň 1 h týdně za mzdu, plat, nebo jiný druh odměny. Zahrnuti jsou rovněž pracující důchodci, pracující žáci a studenti a osoby na mateřské dovolené (28 resp. 37 týdnů).",
+      "mj": "osoba",
+      "nazev": "Obyvatelstvo - ekonomická aktivita: zaměstnaní - celkem",
+      "okruh": "41",
+      "platido": "9999",
+      "platiod": "2011",
+      "verifikace_csu": "",
+      "zdroj": "ČSÚ, SLDB k 26. 3. 2011"
+    },
+    "410701": {
+      "kodukaz": "410701",
+      "metodika ": "Byt je uzavřený soubor místností, popřípadě jedna místnost, které splňují požadavky na bydlení a jsou k bydlení určeny.",
+      "mj": "počet",
+      "nazev": "Byty celkem",
+      "okruh": "41",
+      "platido": "9999",
+      "platiod": "2011",
+      "verifikace_csu": "",
+      "zdroj": "ČSÚ, SLDB k 26. 3. 2011"
+    },
+    "410702": {
+      "kodukaz": "410702",
+      "metodika ": "Obydlený byt je byt, ve kterém obvykle bydlí alespoň 1 osoba.",
+      "mj": "počet",
+      "nazev": "Obydlené  byty v domech celkem",
+      "okruh": "41",
+      "platido": "9999",
+      "platiod": "2011",
+      "verifikace_csu": "",
+      "zdroj": "ČSÚ, SLDB k 26. 3. 2011"
+    },
+    "410709": {
+      "kodukaz": "410709",
+      "metodika ": "Byt nájemní je byt užívaný na základě nájemní smlouvy. Jako nájemní označila byt i osoba obvykle bydlící v podnájmu nebo v pronajatém bytě.",
+      "mj": "počet",
+      "nazev": "Obydlené byty v domech celkem - právní důvod užívání: nájemní",
+      "okruh": "41",
+      "platido": "9999",
+      "platiod": "2011",
+      "verifikace_csu": "",
+      "zdroj": "ČSÚ, SLDB k 26. 3. 2011"
+    },
+    "410713": {
+      "kodukaz": "410713",
+      "metodika ": "Neobydlený byt je byt, ve kterém nebyla žádná osoba s obvyklým pobytem.",
+      "mj": "počet",
+      "nazev": "Neobydlené byty celkem",
+      "okruh": "41",
+      "platido": "9999",
+      "platiod": "2011",
+      "verifikace_csu": "",
+      "zdroj": "ČSÚ, SLDB k 26. 3. 2011"
+    },
+    "420402": {
+      "kodukaz": "420402",
+      "metodika ": "Zaměstnaní jsou osoby ve věku 15 a více let, které v rozhodný okamžik sčítání měly formální vazbu k zaměstnání nebo pracovaly alespoň 1 hod. týdně za mzdu, plat, nebo jiný druh odměny. Zahrnuti jsou rovněž pracující důchodci, pracující žáci a studenti a o",
+      "mj": "",
+      "nazev": "Obyvatelstvo podle ekonomické aktivity: pracovní síla - zaměstnaní",
+      "okruh": "42",
+      "platido": "9999",
+      "platiod": "2021",
+      "verifikace_csu": "",
+      "zdroj": "ČSÚ, SLDB k 26. 3. 2021"
+    },
+    "420701": {
+      "kodukaz": "420701",
+      "metodika ": "Byt je uzavřený soubor místností, popřípadě jedna místnost, které splňují požadavky na bydlení a jsou k bydlení určeny.",
+      "mj": "",
+      "nazev": "Byty celkem",
+      "okruh": "42",
+      "platido": "9999",
+      "platiod": "2021",
+      "verifikace_csu": "",
+      "zdroj": "ČSÚ, SLDB k 26. 3. 2021"
+    },
+    "420702": {
+      "kodukaz": "420702",
+      "metodika ": "Obydlený byt je byt, ve kterém má alespoň jedna osoba obvyklý pobyt.",
+      "mj": "",
+      "nazev": "Obydlené  byty v domech celkem",
+      "okruh": "42",
+      "platido": "9999",
+      "platiod": "2021",
+      "verifikace_csu": "",
+      "zdroj": "ČSÚ, SLDB k 26. 3. 2021"
+    },
+    "420709": {
+      "kodukaz": "420709",
+      "metodika ": "Byt nájemní/pronajatý je užíván na základě nájemní smlouvy; zahrnuje i případy osob bydlících v podnájmu v pronajatém bytě.",
+      "mj": "",
+      "nazev": "Obydlené byty v domech celkem - právní důvod užívání: nájemní/pronajatý",
+      "okruh": "42",
+      "platido": "9999",
+      "platiod": "2021",
+      "verifikace_csu": "",
+      "zdroj": "ČSÚ, SLDB k 26. 3. 2021"
+    },
+    "420713": {
+      "kodukaz": "420713",
+      "metodika ": "Neobydlený byt je byt, ve kterém nemá žádná osoba obvyklý pobyt.",
+      "mj": "",
+      "nazev": "Neobydlené byty celkem",
+      "okruh": "42",
+      "platido": "9999",
+      "platiod": "2021",
+      "verifikace_csu": "",
+      "zdroj": "ČSÚ, SLDB k 26. 3. 2021"
+    },
+    "500020": {
+      "kodukaz": "500020",
+      "metodika ": "Vyjadřuje podíl dosažitelných uchazečů o zaměstnání v evidenci úřadu práce ve věku 15-64 let ze všech obyvatel ve stejném věku. ",
+      "mj": "%",
+      "nazev": "Podíl nezaměstnaných osob z dosažitelných uchazečů",
+      "okruh": "50",
+      "platido": "9999",
+      "platiod": "2014",
+      "verifikace_csu": "ano",
+      "zdroj": "GŘ Úřadu práce ČR (stav k 31. 12.)"
+    },
+    "501000": {
+      "kodukaz": "501000",
+      "metodika ": "Uchazeči o zaměstnání v evidenci úřadu práce jsou fyzické osoby, které osobně požádají o zprostředkování vhodného zaměstnání krajskou pobočku úřadu práce, v jejímž obvodu mají bydliště, a při splnění zákonem stanovených podmínek jsou krajskou pobočkou úřadu práce zařazeny do evidence uchazečů o zaměstnání. Nejsou v pracovním nebo obdobném vztahu, ani nevykonávají samostatnou výdělečnou činnost ani se nepřipravují soustavně pro povolání.",
+      "mj": "počet",
+      "nazev": "Počet uchazečů celkem",
+      "okruh": "50",
+      "platido": "9999",
+      "platiod": "2000",
+      "verifikace_csu": "ano",
+      "zdroj": "GŘ Úřadu práce ČR (stav k 31. 12.)"
+    }
+  },
+  "fin": {
+    "2024": {
+      "4200": "211276337.72",
+      "4220": "56515372.98",
+      "4430": "207735580.75",
+      "4440": "3540756.97"
+    },
+    "2025": {
+      "4200": "207546893.57",
+      "4220": "74618241.55",
+      "4430": "227346664.64",
+      "4440": "-19799771.07"
+    }
+  },
+  "ico": "00261688",
+  "identity": {
+    "ico": "00261688",
+    "municipality": "562858",
+    "name": "Město Šluknov"
+  },
+  "labour_check": {
+    "dosazitelniUchazeci": 334,
+    "mesic": "12",
+    "obec": "Obec/562858",
+    "obyvatelstvo15_64": 3465,
+    "okres": "Okres/3502",
+    "podilNezamestnanychOsob": 9.639,
+    "rok": "2024",
+    "uchazeciOZamestnani": 373,
+    "volnaPracovnaMista": 21
+  },
+  "manifest": {
+    "2019-11-15_Cenova-mapa.xlsx": {
+      "sha256": "07e65a636fa5375a9fa02d5cc1995fad4fcd304d190513e72a6792bdbb7f975f",
+      "url": "https://mf.gov.cz/assets/attachments/2019-11-15_Cenova-mapa.xlsx"
+    },
+    "2020-11-15_Cenova-mapa.xlsx": {
+      "sha256": "50b808fa51cafe1e7920cbce8fa5fa5ca5589337341cba42c2b23db947667b1e",
+      "url": "https://mf.gov.cz/assets/attachments/2020-11-15_Cenova-mapa.xlsx"
+    },
+    "2021-11-15_Cenova-mapa.xlsx": {
+      "sha256": "b7d2245329f78f12aad38695b01bdfe4ef2f23a7f23a210bfaee641ac5613db4",
+      "url": "https://mf.gov.cz/assets/attachments/2021-11-15_Cenova-mapa.xlsx"
+    },
+    "2022-11-15_Cenova-mapa.xlsx": {
+      "sha256": "dad90faed9dcd6a4ac25592c3961865d72d13db9d1875c8667a8675f676fa2c6",
+      "url": "https://mf.gov.cz/assets/attachments/2022-11-15_Cenova-mapa.xlsx"
+    },
+    "2023-11-15_Cenova-mapa.xlsx": {
+      "sha256": "4e3aa30cc8716ca64cd87c32cad451084e9481d39b7c78400bdc010af7568f02",
+      "url": "https://mf.gov.cz/assets/attachments/2023-11-15_Cenova-mapa.xlsx"
+    },
+    "2024-11-15_Cenova-mapa.xlsx": {
+      "sha256": "fc84a9b9d2d1e704027dc7f4b3bc9a612ac06d4119cd5814d2dc0dd82869ef1c",
+      "url": "https://mf.gov.cz/assets/attachments/2024-11-15_Cenova-mapa.xlsx"
+    },
+    "2025-11-15_Cenova-mapa_v02.xlsx": {
+      "sha256": "2c86e9b0e4673f72c5861b0191d62d2eed7aaa1536b11e5a4976f4a66e4a9cec",
+      "url": "https://mf.gov.cz/assets/attachments/2025-11-15_Cenova-mapa_v02.xlsx"
+    },
+    "2026-11-15_Cenova-mapa.xlsx": {
+      "sha256": "ee82b325b13d4b0756d55d3ec25384ec33e642fea0d98d97c1449e2ccbd4bb8f",
+      "url": "https://mf.gov.cz/assets/attachments/2026-11-15_Cenova-mapa.xlsx"
+    },
+    "RES02QNACEOBCE": {
+      "sha256": "573b171351144a7ac137bea022dab0f552cd0e931a7e4eb63b33f4321355afa6",
+      "url": "https://data.csu.gov.cz/opendata/sady/RES02QNACEOBCE/distribuce/csv"
+    },
+    "RES03QOBCE": {
+      "sha256": "ba354e474706adfcd9e4e02f12065775b916b9705919e96f44a77039fcd94ac0",
+      "url": "https://data.csu.gov.cz/opendata/sady/RES03QOBCE/distribuce/csv"
+    },
+    "account24.pdf": {
+      "sha256": "fd97c6ad33333f186dcc2d165c76be410477c3cfbc774a333cf9b9d0a33f67ef",
+      "url": "https://www.mestosluknov.cz/gallery/clanky15445/zaverecny_ucet.pdf"
+    },
+    "account25.pdf": {
+      "sha256": "788ac6c61c4eda3e022544b5e22d1128d66363d59f0331d8ff3cd35fc213ff82",
+      "url": "https://www.mestosluknov.cz/gallery/clanky15941/zaverecny_ucet.pdf"
+    },
+    "ares.json": {
+      "sha256": "e05b9062fbe04045e255a1e0e4e692da5f87435d7485dc9733f25813c7ae86ee",
+      "url": "https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/00261688"
+    },
+    "duks": {
+      "sha256": "3f12d3dd4953930480a970c664156d8083014c308d20e99f73fe017b33a61759",
+      "url": "https://tabule.portabo.cz/api/v1-tabule/cis/GetStations"
+    },
+    "ind.csv": {
+      "sha256": "af13a862f48aeb419a131ae2235675df2c892167f7730aa816817528c99a3274",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_ukaz.csv"
+    },
+    "mon-2022.json": {
+      "sha256": "89aa55932acb07cce4a96a7f38580d8d310824de97d6f51e6990ad5886147091",
+      "url": "https://monitor.statnipokladna.gov.cz/api/ucetni-jednotka/00261688/monitoring?obdobi=2212"
+    },
+    "mon-2023.json": {
+      "sha256": "c308b752fbadebc4605d920730b281e1f5aa09448945912e2f2f1f62c1f97edf",
+      "url": "https://monitor.statnipokladna.gov.cz/api/ucetni-jednotka/00261688/monitoring?obdobi=2312"
+    },
+    "mon-2024.json": {
+      "sha256": "b39adfd1f3eb6335b7fac6f28a3c68127e29bced2384516442db1f99cc4d1e41",
+      "url": "https://monitor.statnipokladna.gov.cz/api/ucetni-jednotka/00261688/monitoring?obdobi=2412"
+    },
+    "mon-2025.json": {
+      "sha256": "dd283d4b135104be834280cdcfca30ae1aec363cc7ea9512ff160afcd51d4f75",
+      "url": "https://monitor.statnipokladna.gov.cz/api/ucetni-jednotka/00261688/monitoring?obdobi=2512"
+    },
+    "mos-page.html": {
+      "sha256": "6965686a73546ac6e3148ecdb3307e844ff036eab9a5c31fc7550fb8936a7789",
+      "url": "https://csu.gov.cz/produkty/databaze-mos-otevrena-data"
+    },
+    "mos_data_2000.csv": {
+      "sha256": "567ccc98b85885172601b5a250257e625b380022a169e7132e6122f86431aa89",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2000.csv"
+    },
+    "mos_data_2001.csv": {
+      "sha256": "69dc549bc9c3d387fba315e5f511af9b64a861cce9208779f46cba67e82dae19",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2001.csv"
+    },
+    "mos_data_2002.csv": {
+      "sha256": "c2a55741419fa464878d1b3558bbc926dcf986a5942afeaacf58e27112a0a19d",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2002.csv"
+    },
+    "mos_data_2003.csv": {
+      "sha256": "4b27c0e6f0cf91f30354f3a11004f71ebcd89466d477741285096d01c39e0f18",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2003.csv"
+    },
+    "mos_data_2004.csv": {
+      "sha256": "43f457606b5a6a4c3b5a345a1ed69f20985da3e90f496e7fd98526dcb5510ab2",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2004.csv"
+    },
+    "mos_data_2005.csv": {
+      "sha256": "38d737489f75af59cf347bdf643e31bc6b5cf4349a2c4a48858dc74edfd8d47f",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2005.csv"
+    },
+    "mos_data_2006.csv": {
+      "sha256": "6b5fbad718beec35b723946c8b93270c1b3ee3cca68c76cfe00e8f1c94bc5888",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2006.csv"
+    },
+    "mos_data_2007.csv": {
+      "sha256": "e089b1573eac73474b29bde0bfc72224f4c7d7e812d9262c230f15bd2d4180a7",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2007.csv"
+    },
+    "mos_data_2008.csv": {
+      "sha256": "07b4c8f8f56f0451d1c52344bb65cdbf6a1d54e2835f2f8a96e7f9f59ca42437",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2008.csv"
+    },
+    "mos_data_2009.csv": {
+      "sha256": "148c1132670a5d144e83d743642b1228bf791fb0add2e46b65a12dbe0909eaa8",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2009.csv"
+    },
+    "mos_data_2010.csv": {
+      "sha256": "6a126977827c313b4e55e7112ef333a7030a0b2f2fb62928c4eea3e3fe66db25",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2010.csv"
+    },
+    "mos_data_2011.csv": {
+      "sha256": "aa8d295e2858d7e215abec1e05dbc4337e631c5ec8365fde5b3f3f23e9e5d665",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2011.csv"
+    },
+    "mos_data_2012.csv": {
+      "sha256": "033c0855d0e698d11283723d09eaba16969ae38dac12c8a6b5bafbd75eb63693",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2012.csv"
+    },
+    "mos_data_2013.csv": {
+      "sha256": "2b54db7a15918fb2652a0fcc717b8422dc01726552da238a65b10a105c661319",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2013.csv"
+    },
+    "mos_data_2014.csv": {
+      "sha256": "e40f955889b4b295b0cad819677b79036c79488ff04e4557a90e05bebf9fbe41",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2014.csv"
+    },
+    "mos_data_2015.csv": {
+      "sha256": "5bd185416284098689c29fa26c9d31864a93125b8f214dd677acd7032193c781",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2015.csv"
+    },
+    "mos_data_2016.csv": {
+      "sha256": "8ecef3046644f90adc80f8a9a628b1844632179c0f421ee2c79b8e76dbe0d0bd",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2016.csv"
+    },
+    "mos_data_2017.csv": {
+      "sha256": "1fe76ceacd907a3c052299b1fbf33275aa24d3a0ef0a9d44450beb2c95217bbc",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2017.csv"
+    },
+    "mos_data_2018.csv": {
+      "sha256": "50ba659423bcae24827f638f7b0d8c2fc10018094dbb9a7fba81eba8fc3d0d76",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2018.csv"
+    },
+    "mos_data_2019.csv": {
+      "sha256": "1a445008c832996e305cd7181cf53d7977e4d5af8235133870a969484695b735",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2019.csv"
+    },
+    "mos_data_2020.csv": {
+      "sha256": "7a90c8507917ae7ebb0c507c5ffd65b5ea91b1a398d25b77546b0fbafea2ce46",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2020.csv"
+    },
+    "mos_data_2021.csv": {
+      "sha256": "abcacf7af5fab07415b3921c7c454519a5e0fd293fd94d856de49052a8b74888",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2021.csv"
+    },
+    "mos_data_2022.csv": {
+      "sha256": "cded9dac2ec499657c4c6a9e2cddf909abddaba193908f3d20b3e99461ad37f1",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2022.csv"
+    },
+    "mos_data_2023.csv": {
+      "sha256": "4d3ce4cf41781b9a4de74aaa5f2be9e0a6668373165b474a662c12af30d6a531",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2023.csv"
+    },
+    "mos_data_2024.csv": {
+      "sha256": "ac6cb67f22c45606675424c6dd6ee8dd61bad5d0d3b595593267184aad36f54e",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2024.csv"
+    },
+    "mos_data_2025.csv": {
+      "sha256": "7a3affa34717b7e19f6408b21a5c766070b9d4530778c1d6e1c9b2ae5da86258",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2025.csv"
+    },
+    "pno": {
+      "sha256": "af819d6e82fca2c4d4f314c8ea5461e281046b28e37064db491b8249dd112efe",
+      "url": "https://data.mpsv.cz/portal/api/reports/by-table/evid_pno_adresa_agr_frz_odata/data/csv?fileName=podil_nezamestnanych_osob_trvala_kontaktni_adresa_data&unbounded=true"
+    },
+    "pnometa": {
+      "sha256": "f3d3601ddb51eda8df7747221bc77ba80bda7d9a5b84a6c4099a1dc1775c6717",
+      "url": "https://data.mpsv.cz/portal/api/reports/by-table/evid_pno_adresa_agr_frz_odata/schema/csv?fileName=podil_nezamestnanych_osob_trvala_kontaktni_adresa_metadata"
+    },
+    "rent-page.html": {
+      "sha256": "0b09aa46c6f9ca5d13384d1f509570d2d945782c689b00bdc2fe66cdcb963e88",
+      "url": "https://mf.gov.cz/cs/rozpoctova-politika/podpora-projektoveho-rizeni/cenova-mapa/cenova-mapa-infografika"
+    },
+    "train.pdf": {
+      "sha256": "65bb1ef4dd797ac539309a789d4543e68d85c2ed03697b44fe086490bf9aca42",
+      "url": "https://jr.kr-ustecky.cz/PortalJR_DATA/928/20251214/U28Mn-251214-%282265_92%29z.pdf"
+    },
+    "year2014": {
+      "sha256": "0df5d0bca78ee895355ee7560c976a7ee0852f365fa12ed59da75c7d8208d098",
+      "url": "https://data.mpsv.cz/od/soubory/nezamestnanost-v-obcich/nezamestnanost-v-obcich-12-2024.json"
+    }
+  },
+  "monitor": {
+    "2022": {
+      "u16": 12626118.11,
+      "u22": 0.9,
+      "u6": 2434275.59
+    },
+    "2023": {
+      "u16": 8826178.11,
+      "u22": 5.24,
+      "u6": -758174.06
+    },
+    "2024": {
+      "u16": 6395605.11,
+      "u22": 3.49,
+      "u6": 3540756.97
+    },
+    "2025": {
+      "u16": 3954742.11,
+      "u22": 2.04,
+      "u6": -19799771.07
+    }
+  },
+  "monthly": {
+    "2025-01-31": {
+      "M": {
+        "pocet_obyvatel_vek_15_64": 1835,
+        "pocet_uchazeci_dosazitelni_trvala": 172,
+        "pocet_uchazeci_v_evidenci_trvala": 198
+      },
+      "Ž": {
+        "pocet_obyvatel_vek_15_64": 1630,
+        "pocet_uchazeci_dosazitelni_trvala": 162,
+        "pocet_uchazeci_v_evidenci_trvala": 181
+      }
+    },
+    "2025-02-28": {
+      "M": {
+        "pocet_obyvatel_vek_15_64": 1835,
+        "pocet_uchazeci_dosazitelni_trvala": 183,
+        "pocet_uchazeci_v_evidenci_trvala": 209
+      },
+      "Ž": {
+        "pocet_obyvatel_vek_15_64": 1630,
+        "pocet_uchazeci_dosazitelni_trvala": 165,
+        "pocet_uchazeci_v_evidenci_trvala": 185
+      }
+    },
+    "2025-03-31": {
+      "M": {
+        "pocet_obyvatel_vek_15_64": 1835,
+        "pocet_uchazeci_dosazitelni_trvala": 195,
+        "pocet_uchazeci_v_evidenci_trvala": 219
+      },
+      "Ž": {
+        "pocet_obyvatel_vek_15_64": 1630,
+        "pocet_uchazeci_dosazitelni_trvala": 167,
+        "pocet_uchazeci_v_evidenci_trvala": 190
+      }
+    },
+    "2025-04-30": {
+      "M": {
+        "pocet_obyvatel_vek_15_64": 1835,
+        "pocet_uchazeci_dosazitelni_trvala": 193,
+        "pocet_uchazeci_v_evidenci_trvala": 212
+      },
+      "Ž": {
+        "pocet_obyvatel_vek_15_64": 1630,
+        "pocet_uchazeci_dosazitelni_trvala": 176,
+        "pocet_uchazeci_v_evidenci_trvala": 194
+      }
+    },
+    "2025-05-31": {
+      "M": {
+        "pocet_obyvatel_vek_15_64": 1812,
+        "pocet_uchazeci_dosazitelni_trvala": 176,
+        "pocet_uchazeci_v_evidenci_trvala": 198
+      },
+      "Ž": {
+        "pocet_obyvatel_vek_15_64": 1618,
+        "pocet_uchazeci_dosazitelni_trvala": 180,
+        "pocet_uchazeci_v_evidenci_trvala": 196
+      }
+    },
+    "2025-06-30": {
+      "M": {
+        "pocet_obyvatel_vek_15_64": 1812,
+        "pocet_uchazeci_dosazitelni_trvala": 170,
+        "pocet_uchazeci_v_evidenci_trvala": 191
+      },
+      "Ž": {
+        "pocet_obyvatel_vek_15_64": 1618,
+        "pocet_uchazeci_dosazitelni_trvala": 182,
+        "pocet_uchazeci_v_evidenci_trvala": 197
+      }
+    },
+    "2025-07-31": {
+      "M": {
+        "pocet_obyvatel_vek_15_64": 1812,
+        "pocet_uchazeci_dosazitelni_trvala": 154,
+        "pocet_uchazeci_v_evidenci_trvala": 172
+      },
+      "Ž": {
+        "pocet_obyvatel_vek_15_64": 1618,
+        "pocet_uchazeci_dosazitelni_trvala": 185,
+        "pocet_uchazeci_v_evidenci_trvala": 203
+      }
+    },
+    "2025-08-31": {
+      "M": {
+        "pocet_obyvatel_vek_15_64": 1812,
+        "pocet_uchazeci_dosazitelni_trvala": 153,
+        "pocet_uchazeci_v_evidenci_trvala": 170
+      },
+      "Ž": {
+        "pocet_obyvatel_vek_15_64": 1618,
+        "pocet_uchazeci_dosazitelni_trvala": 195,
+        "pocet_uchazeci_v_evidenci_trvala": 211
+      }
+    },
+    "2025-09-30": {
+      "M": {
+        "pocet_obyvatel_vek_15_64": 1812,
+        "pocet_uchazeci_dosazitelni_trvala": 162,
+        "pocet_uchazeci_v_evidenci_trvala": 177
+      },
+      "Ž": {
+        "pocet_obyvatel_vek_15_64": 1618,
+        "pocet_uchazeci_dosazitelni_trvala": 192,
+        "pocet_uchazeci_v_evidenci_trvala": 211
+      }
+    },
+    "2025-10-31": {
+      "M": {
+        "pocet_obyvatel_vek_15_64": 1812,
+        "pocet_uchazeci_dosazitelni_trvala": 148,
+        "pocet_uchazeci_v_evidenci_trvala": 162
+      },
+      "Ž": {
+        "pocet_obyvatel_vek_15_64": 1618,
+        "pocet_uchazeci_dosazitelni_trvala": 203,
+        "pocet_uchazeci_v_evidenci_trvala": 213
+      }
+    },
+    "2025-11-30": {
+      "M": {
+        "pocet_obyvatel_vek_15_64": 1812,
+        "pocet_uchazeci_dosazitelni_trvala": 166,
+        "pocet_uchazeci_v_evidenci_trvala": 180
+      },
+      "Ž": {
+        "pocet_obyvatel_vek_15_64": 1618,
+        "pocet_uchazeci_dosazitelni_trvala": 193,
+        "pocet_uchazeci_v_evidenci_trvala": 206
+      }
+    },
+    "2025-12-31": {
+      "M": {
+        "pocet_obyvatel_vek_15_64": 1812,
+        "pocet_uchazeci_dosazitelni_trvala": 182,
+        "pocet_uchazeci_v_evidenci_trvala": 196
+      },
+      "Ž": {
+        "pocet_obyvatel_vek_15_64": 1618,
+        "pocet_uchazeci_dosazitelni_trvala": 200,
+        "pocet_uchazeci_v_evidenci_trvala": 212
+      }
+    },
+    "2026-01-31": {
+      "M": {
+        "pocet_obyvatel_vek_15_64": 1812,
+        "pocet_uchazeci_dosazitelni_trvala": 196,
+        "pocet_uchazeci_v_evidenci_trvala": 213
+      },
+      "Ž": {
+        "pocet_obyvatel_vek_15_64": 1618,
+        "pocet_uchazeci_dosazitelni_trvala": 204,
+        "pocet_uchazeci_v_evidenci_trvala": 216
+      }
+    },
+    "2026-02-28": {
+      "M": {
+        "pocet_obyvatel_vek_15_64": 1812,
+        "pocet_uchazeci_dosazitelni_trvala": 195,
+        "pocet_uchazeci_v_evidenci_trvala": 211
+      },
+      "Ž": {
+        "pocet_obyvatel_vek_15_64": 1618,
+        "pocet_uchazeci_dosazitelni_trvala": 214,
+        "pocet_uchazeci_v_evidenci_trvala": 224
+      }
+    },
+    "2026-03-31": {
+      "M": {
+        "pocet_obyvatel_vek_15_64": 1812,
+        "pocet_uchazeci_dosazitelni_trvala": 200,
+        "pocet_uchazeci_v_evidenci_trvala": 217
+      },
+      "Ž": {
+        "pocet_obyvatel_vek_15_64": 1618,
+        "pocet_uchazeci_dosazitelni_trvala": 209,
+        "pocet_uchazeci_v_evidenci_trvala": 219
+      }
+    },
+    "2026-04-30": {
+      "M": {
+        "pocet_obyvatel_vek_15_64": 1812,
+        "pocet_uchazeci_dosazitelni_trvala": 192,
+        "pocet_uchazeci_v_evidenci_trvala": 212
+      },
+      "Ž": {
+        "pocet_obyvatel_vek_15_64": 1618,
+        "pocet_uchazeci_dosazitelni_trvala": 205,
+        "pocet_uchazeci_v_evidenci_trvala": 215
+      }
+    },
+    "2026-05-31": {
+      "M": {
+        "pocet_obyvatel_vek_15_64": 1810,
+        "pocet_uchazeci_dosazitelni_trvala": 185,
+        "pocet_uchazeci_v_evidenci_trvala": 203
+      },
+      "Ž": {
+        "pocet_obyvatel_vek_15_64": 1622,
+        "pocet_uchazeci_dosazitelni_trvala": 198,
+        "pocet_uchazeci_v_evidenci_trvala": 209
+      }
+    },
+    "2026-06-30": {
+      "M": {
+        "pocet_obyvatel_vek_15_64": 1810,
+        "pocet_uchazeci_dosazitelni_trvala": 179,
+        "pocet_uchazeci_v_evidenci_trvala": 194
+      },
+      "Ž": {
+        "pocet_obyvatel_vek_15_64": 1622,
+        "pocet_uchazeci_dosazitelni_trvala": 199,
+        "pocet_uchazeci_v_evidenci_trvala": 209
+      }
+    },
+    "2026-07-31": {
+      "M": {
+        "pocet_obyvatel_vek_15_64": 1810,
+        "pocet_uchazeci_dosazitelni_trvala": 182,
+        "pocet_uchazeci_v_evidenci_trvala": 196
+      },
+      "Ž": {
+        "pocet_obyvatel_vek_15_64": 1622,
+        "pocet_uchazeci_dosazitelni_trvala": 190,
+        "pocet_uchazeci_v_evidenci_trvala": 203
+      }
+    },
+    "2026-08-31": {
+      "M": {
+        "pocet_obyvatel_vek_15_64": 1810,
+        "pocet_uchazeci_dosazitelni_trvala": 180,
+        "pocet_uchazeci_v_evidenci_trvala": 194
+      },
+      "Ž": {
+        "pocet_obyvatel_vek_15_64": 1622,
+        "pocet_uchazeci_dosazitelni_trvala": 190,
+        "pocet_uchazeci_v_evidenci_trvala": 200
+      }
+    },
+    "2026-09-30": {
+      "M": {
+        "pocet_obyvatel_vek_15_64": 1810,
+        "pocet_uchazeci_dosazitelni_trvala": 190,
+        "pocet_uchazeci_v_evidenci_trvala": 204
+      },
+      "Ž": {
+        "pocet_obyvatel_vek_15_64": 1622,
+        "pocet_uchazeci_dosazitelni_trvala": 192,
+        "pocet_uchazeci_v_evidenci_trvala": 201
+      }
+    },
+    "2026-10-31": {
+      "M": {
+        "pocet_obyvatel_vek_15_64": 1810,
+        "pocet_uchazeci_dosazitelni_trvala": 185,
+        "pocet_uchazeci_v_evidenci_trvala": 200
+      },
+      "Ž": {
+        "pocet_obyvatel_vek_15_64": 1622,
+        "pocet_uchazeci_dosazitelni_trvala": 195,
+        "pocet_uchazeci_v_evidenci_trvala": 206
+      }
+    }
+  },
+  "mos": {
+    "2000": {
+      "040310": "159",
+      "070700": "3",
+      "071000": "2",
+      "121800": "40",
+      "160100": "743",
+      "501000": "452"
+    },
+    "2001": {
+      "040310": "151",
+      "070700": "3",
+      "071000": "2",
+      "121800": "3",
+      "160100": "790",
+      "501000": "493"
+    },
+    "2002": {
+      "040310": "151",
+      "070700": "3",
+      "071000": "2",
+      "121800": "1",
+      "160100": "859",
+      "501000": "578"
+    },
+    "2003": {
+      "040310": "163",
+      "070700": "3",
+      "071000": "2",
+      "121800": "5",
+      "160100": "913",
+      "200402": "i.d.",
+      "200602": "i.d.",
+      "200702": "i.d.",
+      "200802": "i.d.",
+      "501000": "579"
+    },
+    "2004": {
+      "040310": "144",
+      "070700": "3",
+      "071000": "2",
+      "121800": "5",
+      "160100": "932",
+      "200402": "121010.25",
+      "200602": "6162.37",
+      "200702": "117867.15",
+      "200802": "3143.1",
+      "501000": "579"
+    },
+    "2005": {
+      "040310": "144",
+      "070700": "3",
+      "071000": "2",
+      "121800": "3",
+      "160100": "976",
+      "200402": "113197.21",
+      "200602": "12157.57",
+      "200702": "106858.77",
+      "200802": "6338.44",
+      "501000": "563"
+    },
+    "2006": {
+      "040310": "147",
+      "070700": "3",
+      "071000": "2",
+      "121800": "4",
+      "160100": "1003",
+      "200402": "126591.75",
+      "200602": "29591.86",
+      "200702": "132230.15",
+      "200802": "-5638.4",
+      "501000": "510"
+    },
+    "2007": {
+      "040310": "145",
+      "070700": "3",
+      "071000": "3",
+      "121800": "7",
+      "150160": "i.d.",
+      "160100": "1032",
+      "200402": "102394.16",
+      "200602": "15714.59",
+      "200702": "101077.21",
+      "200802": "1316.95",
+      "501000": "406"
+    },
+    "2008": {
+      "040310": "162",
+      "070700": "3",
+      "071000": "2",
+      "121800": "6",
+      "150160": "i.d.",
+      "160100": "1046",
+      "200402": "99856.22",
+      "200602": "17103.37",
+      "200702": "101834.44",
+      "200802": "-1978.22",
+      "501000": "427"
+    },
+    "2009": {
+      "040310": "169",
+      "070700": "3",
+      "071000": "2",
+      "121800": "2",
+      "150160": "i.d.",
+      "160100": "1037",
+      "200402": "98565.11",
+      "200602": "11669.14",
+      "200702": "102720.18",
+      "200802": "-4155.07",
+      "501000": "571"
+    },
+    "2010": {
+      "040310": "174",
+      "070700": "3",
+      "071000": "3",
+      "121800": "4",
+      "150160": "70",
+      "160100": "1021",
+      "160510": "107",
+      "160560": "133",
+      "160570": "330",
+      "160590": "93",
+      "200402": "132319.72",
+      "200602": "22890.25",
+      "200702": "131653.06",
+      "200802": "666.66",
+      "501000": "596"
+    },
+    "2011": {
+      "040310": "172",
+      "070700": "3",
+      "071000": "3",
+      "121800": "26",
+      "150160": "70",
+      "160100": "1040",
+      "160510": "110",
+      "160560": "135",
+      "160570": "325",
+      "160590": "93",
+      "200402": "124867.79",
+      "200602": "26770.07",
+      "200702": "138310.94",
+      "200802": "-13443.14",
+      "410402": "1891",
+      "410701": "2405",
+      "410702": "2034",
+      "410709": "828",
+      "410713": "371",
+      "501000": "500"
+    },
+    "2012": {
+      "040310": "172",
+      "070700": "3",
+      "071000": "3",
+      "121800": "7",
+      "150160": "70",
+      "160100": "1035",
+      "160510": "108",
+      "160560": "135",
+      "160570": "318",
+      "160590": "95",
+      "200402": "93870.42",
+      "200602": "4966.99",
+      "200702": "87252.69",
+      "200802": "6617.73"
+    },
+    "2013": {
+      "040310": "173",
+      "070700": "3",
+      "071000": "3",
+      "121800": "6",
+      "150160": "72",
+      "160100": "982",
+      "160510": "108",
+      "160560": "131",
+      "160570": "239",
+      "160590": "92",
+      "200402": "105551.7643",
+      "200602": "3256.5511",
+      "200702": "88684.1165",
+      "200802": "16867.6478"
+    },
+    "2014": {
+      "040310": "173",
+      "070700": "3",
+      "071000": "3",
+      "121800": "3",
+      "150160": "72",
+      "160100": "961",
+      "160510": "105",
+      "160560": "130",
+      "160570": "248",
+      "160590": "79",
+      "200402": "119760.2632",
+      "200602": "32069.8495",
+      "200702": "116771.3229",
+      "200802": "2988.9403",
+      "500020": "13.661",
+      "501000": "533"
+    },
+    "2015": {
+      "040310": "175",
+      "070700": "3",
+      "071000": "3",
+      "121800": "5",
+      "150160": "74",
+      "160100": "945",
+      "160510": "105",
+      "160560": "127",
+      "160570": "256",
+      "160590": "81",
+      "200402": "110348.3608",
+      "200602": "22673.3814",
+      "200702": "112770.9515",
+      "200802": "-2422.5907",
+      "500020": "12.0415",
+      "501000": "461"
+    },
+    "2016": {
+      "040310": "187",
+      "070700": "3",
+      "071000": "3",
+      "121800": "9",
+      "150160": "74",
+      "160100": "934",
+      "160510": "100",
+      "160560": "131",
+      "160570": "254",
+      "160590": "80",
+      "200402": "120512.491",
+      "200602": "21016.3064",
+      "200702": "118117.1249",
+      "200802": "2395.3662",
+      "500020": "10.42",
+      "501000": "394"
+    },
+    "2017": {
+      "040310": "179",
+      "070700": "2",
+      "071000": "3",
+      "121800": "7",
+      "150160": "76",
+      "160100": "928",
+      "160510": "100",
+      "160560": "130",
+      "160570": "251",
+      "160590": "81",
+      "200402": "121254.9097",
+      "200602": "32579.2657",
+      "200702": "122432.1571",
+      "200802": "-1177.2473",
+      "500020": "6.8549",
+      "501000": "273"
+    },
+    "2018": {
+      "040310": "172",
+      "070700": "2",
+      "071000": "3",
+      "121800": "10",
+      "150160": "76",
+      "160100": "923",
+      "160510": "101",
+      "160560": "124",
+      "160570": "251",
+      "160590": "82",
+      "200402": "123463.02",
+      "200602": "37249.3125",
+      "200702": "132306.5971",
+      "200802": "-8843.577",
+      "500020": "6.7248",
+      "501000": "265"
+    },
+    "2019": {
+      "040310": "184",
+      "070700": "2",
+      "071000": "3",
+      "121800": "8",
+      "150160": "76",
+      "160100": "913",
+      "160510": "102",
+      "160560": "127",
+      "160570": "239",
+      "160590": "87",
+      "200402": "141522.3739",
+      "200602": "28511.1282",
+      "200702": "134387.8264",
+      "200802": "7134.5475",
+      "500020": "6.7768",
+      "501000": "273"
+    },
+    "2020": {
+      "040310": "179",
+      "070700": "2",
+      "071000": "3",
+      "121800": "9",
+      "150160": "76",
+      "160100": "902",
+      "160510": "107",
+      "160560": "122",
+      "160570": "234",
+      "160590": "84",
+      "200402": "150807.2229",
+      "200602": "23194.3446",
+      "200702": "127838.9642",
+      "200802": "22968.2588",
+      "500020": "9.1063",
+      "501000": "354"
+    },
+    "2021": {
+      "040310": "169",
+      "070700": "3",
+      "071000": "3",
+      "121800": "7",
+      "150160": "70",
+      "160100": "892",
+      "160510": "105",
+      "160560": "125",
+      "160570": "226",
+      "160590": "82",
+      "200402": "164938.9321",
+      "200602": "34516.3912",
+      "200702": "145031.3747",
+      "200802": "19907.5574",
+      "420402": "2138",
+      "420701": "2654",
+      "420702": "2322",
+      "420709": "771",
+      "420713": "332",
+      "500020": "7.218",
+      "501000": "293"
+    },
+    "2022": {
+      "040310": "175",
+      "070700": "3",
+      "071000": "3",
+      "121800": "14",
+      "150160": "70",
+      "160100": "874",
+      "160510": "112",
+      "160560": "128",
+      "160570": "199",
+      "160590": "81",
+      "200402": "167074.9977",
+      "200602": "34144.026",
+      "200702": "164640.7221",
+      "200802": "2434.2756",
+      "500020": "8.2231",
+      "501000": "330"
+    },
+    "2023": {
+      "040310": "169",
+      "121800": "8",
+      "150160": "70",
+      "160100": "797",
+      "160510": "107",
+      "160560": "122",
+      "160570": "163",
+      "160590": "73",
+      "200402": "190754.5159",
+      "200602": "41253.9957",
+      "200702": "191512.6899",
+      "200802": "-758.1741",
+      "500020": "8.9629",
+      "501000": "361"
+    },
+    "2024": {
+      "040310": "168",
+      "070700": "3",
+      "071000": "3",
+      "121800": "6",
+      "150160": "70",
+      "160100": "821",
+      "160510": "107",
+      "160560": "131",
+      "160570": "153",
+      "160590": "78",
+      "200402": "211276.3377",
+      "200602": "56515.373",
+      "200702": "207735.5808",
+      "200802": "3540.757",
+      "500020": "9.6392",
+      "501000": "373"
+    },
+    "2025": {
+      "160100": "0",
+      "160510": "0",
+      "160560": "0",
+      "160570": "0",
+      "160590": "0",
+      "200402": "207546.8936",
+      "200602": "74618.2416",
+      "200702": "227346.6646",
+      "200802": "-19799.7711"
+    }
+  },
+  "municipality": "562858",
+  "rent": {
+    "2019": {
+      "coverage": 1,
+      "file": "2019-11-15_Cenova-mapa.xlsx",
+      "lower": 100,
+      "rent": 106,
+      "row": 7614,
+      "upper": 113
+    },
+    "2020": {
+      "coverage": 1,
+      "file": "2020-11-15_Cenova-mapa.xlsx",
+      "lower": 106,
+      "rent": 114,
+      "row": 7614,
+      "upper": 123
+    },
+    "2021": {
+      "coverage": 1,
+      "file": "2021-11-15_Cenova-mapa.xlsx",
+      "lower": 125,
+      "rent": 133,
+      "row": 7614,
+      "upper": 142
+    },
+    "2022": {
+      "coverage": 1,
+      "file": "2022-11-15_Cenova-mapa.xlsx",
+      "lower": 134,
+      "rent": 139,
+      "row": 7614,
+      "upper": 150
+    },
+    "2023": {
+      "coverage": 1,
+      "file": "2023-11-15_Cenova-mapa.xlsx",
+      "lower": 134,
+      "rent": 148,
+      "row": 7614,
+      "upper": 153
+    },
+    "2024": {
+      "coverage": 1,
+      "file": "2024-11-15_Cenova-mapa.xlsx",
+      "lower": 135,
+      "rent": 157,
+      "row": 7614,
+      "upper": 167
+    },
+    "2025": {
+      "coverage": 1,
+      "file": "2025-11-15_Cenova-mapa_v02.xlsx",
+      "lower": 161,
+      "rent": 177,
+      "row": 7614,
+      "upper": 195
+    },
+    "2026": {
+      "coverage": 1,
+      "file": "2026-11-15_Cenova-mapa.xlsx",
+      "lower": 164,
+      "rent": 179,
+      "row": 7614,
+      "upper": 196
+    }
+  },
+  "res": {
+    "RES02QNACEOBCE": {
+      "2026-Q1": {
+        "0": {
+          "4958_akt": 436,
+          "4958_reg": 847,
+          "label": "Celkem"
+        },
+        "05390001": {
+          "4958_akt": 71,
+          "4958_reg": 123,
+          "label": "B - E Průmysl celkem"
+        },
+        "8": {
+          "4958_akt": 6,
+          "4958_reg": 26,
+          "label": "X Nezjištěno"
+        },
+        "A": {
+          "4958_akt": 28,
+          "4958_reg": 51,
+          "label": "A Zemědělství, lesnictví a rybářství"
+        },
+        "F": {
+          "4958_akt": 78,
+          "4958_reg": 138,
+          "label": "F Stavební činnosti"
+        },
+        "G": {
+          "4958_akt": 56,
+          "4958_reg": 129,
+          "label": "G Velkoobchod a maloobchod"
+        },
+        "H": {
+          "4958_akt": 16,
+          "4958_reg": 31,
+          "label": "H Doprava a skladování"
+        },
+        "I": {
+          "4958_akt": 40,
+          "4958_reg": 82,
+          "label": "I Poskytování ubytování a stravování"
+        },
+        "J": {
+          "4958_akt": 1,
+          "4958_reg": 2,
+          "label": "J Vydavatelské činnosti, vysílání a tvorba obsahu a distribuční činnosti"
+        },
+        "K": {
+          "4958_akt": 5,
+          "4958_reg": 7,
+          "label": "K Telekomunikační činnosti, počítačové programování a poradenství, poskytování počítačové infrastruktury a ostatní informační činnosti"
+        },
+        "L": {
+          "4958_akt": 10,
+          "4958_reg": 13,
+          "label": "L Finanční a pojišťovací činnosti"
+        },
+        "M": {
+          "4958_akt": 3,
+          "4958_reg": 16,
+          "label": "M Činnosti v oblasti nemovitostí"
+        },
+        "N": {
+          "4958_akt": 33,
+          "4958_reg": 49,
+          "label": "N Odborné, vědecké a technické činnosti"
+        },
+        "O": {
+          "4958_akt": 9,
+          "4958_reg": 13,
+          "label": "O Administrativní a podpůrné činnosti"
+        },
+        "P": {
+          "4958_akt": 2,
+          "4958_reg": 3,
+          "label": "P Oblast veřejné správy, obrany a povinného sociálního zabezpečení"
+        },
+        "Q": {
+          "4958_akt": 11,
+          "4958_reg": 16,
+          "label": "Q Vzdělávání"
+        },
+        "R": {
+          "4958_akt": 10,
+          "4958_reg": 10,
+          "label": "R Zdravotní a sociální péče"
+        },
+        "S": {
+          "4958_akt": 5,
+          "4958_reg": 17,
+          "label": "S Činnosti v oblasti kultury, sportu a rekreace"
+        },
+        "T": {
+          "4958_akt": 52,
+          "4958_reg": 121,
+          "label": "T Ostatní činnosti"
+        },
+        "U": {
+          "4958_akt": 0,
+          "4958_reg": 0,
+          "label": "U Činnosti domácností"
+        },
+        "V": {
+          "4958_akt": 0,
+          "4958_reg": 0,
+          "label": "V Činnosti exteritoriálních organizací a institucí"
+        }
+      },
+      "2026-Q2": {
+        "0": {
+          "4958_akt": 430,
+          "4958_reg": 840,
+          "label": "Celkem"
+        },
+        "05390001": {
+          "4958_akt": 70,
+          "4958_reg": 122,
+          "label": "B - E Průmysl celkem"
+        },
+        "8": {
+          "4958_akt": 6,
+          "4958_reg": 25,
+          "label": "X Nezjištěno"
+        },
+        "A": {
+          "4958_akt": 28,
+          "4958_reg": 50,
+          "label": "A Zemědělství, lesnictví a rybářství"
+        },
+        "F": {
+          "4958_akt": 77,
+          "4958_reg": 138,
+          "label": "F Stavební činnosti"
+        },
+        "G": {
+          "4958_akt": 54,
+          "4958_reg": 126,
+          "label": "G Velkoobchod a maloobchod"
+        },
+        "H": {
+          "4958_akt": 16,
+          "4958_reg": 31,
+          "label": "H Doprava a skladování"
+        },
+        "I": {
+          "4958_akt": 39,
+          "4958_reg": 81,
+          "label": "I Poskytování ubytování a stravování"
+        },
+        "J": {
+          "4958_akt": 1,
+          "4958_reg": 2,
+          "label": "J Vydavatelské činnosti, vysílání a tvorba obsahu a distribuční činnosti"
+        },
+        "K": {
+          "4958_akt": 5,
+          "4958_reg": 7,
+          "label": "K Telekomunikační činnosti, počítačové programování a poradenství, poskytování počítačové infrastruktury a ostatní informační činnosti"
+        },
+        "L": {
+          "4958_akt": 9,
+          "4958_reg": 12,
+          "label": "L Finanční a pojišťovací činnosti"
+        },
+        "M": {
+          "4958_akt": 3,
+          "4958_reg": 16,
+          "label": "M Činnosti v oblasti nemovitostí"
+        },
+        "N": {
+          "4958_akt": 34,
+          "4958_reg": 51,
+          "label": "N Odborné, vědecké a technické činnosti"
+        },
+        "O": {
+          "4958_akt": 8,
+          "4958_reg": 12,
+          "label": "O Administrativní a podpůrné činnosti"
+        },
+        "P": {
+          "4958_akt": 2,
+          "4958_reg": 3,
+          "label": "P Oblast veřejné správy, obrany a povinného sociálního zabezpečení"
+        },
+        "Q": {
+          "4958_akt": 11,
+          "4958_reg": 16,
+          "label": "Q Vzdělávání"
+        },
+        "R": {
+          "4958_akt": 10,
+          "4958_reg": 10,
+          "label": "R Zdravotní a sociální péče"
+        },
+        "S": {
+          "4958_akt": 5,
+          "4958_reg": 17,
+          "label": "S Činnosti v oblasti kultury, sportu a rekreace"
+        },
+        "T": {
+          "4958_akt": 52,
+          "4958_reg": 121,
+          "label": "T Ostatní činnosti"
+        },
+        "U": {
+          "4958_akt": 0,
+          "4958_reg": 0,
+          "label": "U Činnosti domácností"
+        },
+        "V": {
+          "4958_akt": 0,
+          "4958_reg": 0,
+          "label": "V Činnosti exteritoriálních organizací a institucí"
+        }
+      },
+      "2026-Q3": {
+        "0": {
+          "4958_akt": 428,
+          "4958_reg": 844,
+          "label": "Celkem"
+        },
+        "05390001": {
+          "4958_akt": 72,
+          "4958_reg": 125,
+          "label": "B - E Průmysl celkem"
+        },
+        "8": {
+          "4958_akt": 6,
+          "4958_reg": 27,
+          "label": "X Nezjištěno"
+        },
+        "A": {
+          "4958_akt": 28,
+          "4958_reg": 51,
+          "label": "A Zemědělství, lesnictví a rybářství"
+        },
+        "F": {
+          "4958_akt": 75,
+          "4958_reg": 135,
+          "label": "F Stavební činnosti"
+        },
+        "G": {
+          "4958_akt": 54,
+          "4958_reg": 126,
+          "label": "G Velkoobchod a maloobchod"
+        },
+        "H": {
+          "4958_akt": 16,
+          "4958_reg": 31,
+          "label": "H Doprava a skladování"
+        },
+        "I": {
+          "4958_akt": 38,
+          "4958_reg": 81,
+          "label": "I Poskytování ubytování a stravování"
+        },
+        "J": {
+          "4958_akt": 1,
+          "4958_reg": 2,
+          "label": "J Vydavatelské činnosti, vysílání a tvorba obsahu a distribuční činnosti"
+        },
+        "K": {
+          "4958_akt": 5,
+          "4958_reg": 6,
+          "label": "K Telekomunikační činnosti, počítačové programování a poradenství, poskytování počítačové infrastruktury a ostatní informační činnosti"
+        },
+        "L": {
+          "4958_akt": 8,
+          "4958_reg": 11,
+          "label": "L Finanční a pojišťovací činnosti"
+        },
+        "M": {
+          "4958_akt": 3,
+          "4958_reg": 16,
+          "label": "M Činnosti v oblasti nemovitostí"
+        },
+        "N": {
+          "4958_akt": 33,
+          "4958_reg": 51,
+          "label": "N Odborné, vědecké a technické činnosti"
+        },
+        "O": {
+          "4958_akt": 8,
+          "4958_reg": 12,
+          "label": "O Administrativní a podpůrné činnosti"
+        },
+        "P": {
+          "4958_akt": 2,
+          "4958_reg": 3,
+          "label": "P Oblast veřejné správy, obrany a povinného sociálního zabezpečení"
+        },
+        "Q": {
+          "4958_akt": 11,
+          "4958_reg": 15,
+          "label": "Q Vzdělávání"
+        },
+        "R": {
+          "4958_akt": 10,
+          "4958_reg": 10,
+          "label": "R Zdravotní a sociální péče"
+        },
+        "S": {
+          "4958_akt": 5,
+          "4958_reg": 16,
+          "label": "S Činnosti v oblasti kultury, sportu a rekreace"
+        },
+        "T": {
+          "4958_akt": 53,
+          "4958_reg": 126,
+          "label": "T Ostatní činnosti"
+        },
+        "U": {
+          "4958_akt": 0,
+          "4958_reg": 0,
+          "label": "U Činnosti domácností"
+        },
+        "V": {
+          "4958_akt": 0,
+          "4958_reg": 0,
+          "label": "V Činnosti exteritoriálních organizací a institucí"
+        }
+      }
+    },
+    "RES03QOBCE": {
+      "2001-Q4": {
+        "0": {
+          "4958_reg": 790,
+          "label": "Celkem"
+        }
+      },
+      "2002-Q4": {
+        "0": {
+          "4958_reg": 859,
+          "label": "Celkem"
+        }
+      },
+      "2004-Q4": {
+        "0": {
+          "4958_reg": 932,
+          "label": "Celkem"
+        }
+      },
+      "2005-Q4": {
+        "0": {
+          "4958_reg": 976,
+          "label": "Celkem"
+        }
+      },
+      "2006-Q4": {
+        "0": {
+          "4958_reg": 1003,
+          "label": "Celkem"
+        }
+      },
+      "2007-Q4": {
+        "0": {
+          "4958_reg": 1032,
+          "label": "Celkem"
+        }
+      },
+      "2008-Q4": {
+        "0": {
+          "4958_reg": 1046,
+          "label": "Celkem"
+        }
+      },
+      "2009-Q4": {
+        "0": {
+          "4958_reg": 1037,
+          "label": "Celkem"
+        }
+      },
+      "2010-Q4": {
+        "0": {
+          "4958_akt": 493,
+          "4958_reg": 1021,
+          "label": "Celkem"
+        }
+      },
+      "2011-Q4": {
+        "0": {
+          "4958_akt": 512,
+          "4958_reg": 1040,
+          "label": "Celkem"
+        }
+      },
+      "2012-Q4": {
+        "0": {
+          "4958_akt": 534,
+          "4958_reg": 1035,
+          "label": "Celkem"
+        }
+      },
+      "2013-Q4": {
+        "0": {
+          "4958_akt": 486,
+          "4958_reg": 982,
+          "label": "Celkem"
+        }
+      },
+      "2014-Q4": {
+        "0": {
+          "4958_akt": 471,
+          "4958_reg": 961,
+          "label": "Celkem"
+        }
+      },
+      "2015-Q4": {
+        "0": {
+          "4958_akt": 449,
+          "4958_reg": 945,
+          "label": "Celkem"
+        }
+      },
+      "2016-Q4": {
+        "0": {
+          "4958_akt": 426,
+          "4958_reg": 934,
+          "label": "Celkem"
+        }
+      },
+      "2017-Q4": {
+        "0": {
+          "4958_akt": 420,
+          "4958_reg": 928,
+          "label": "Celkem"
+        }
+      },
+      "2018-Q4": {
+        "0": {
+          "4958_akt": 422,
+          "4958_reg": 923,
+          "label": "Celkem"
+        }
+      },
+      "2019-Q4": {
+        "0": {
+          "4958_akt": 417,
+          "4958_reg": 913,
+          "label": "Celkem"
+        }
+      },
+      "2020-Q4": {
+        "0": {
+          "4958_akt": 409,
+          "4958_reg": 902,
+          "label": "Celkem"
+        }
+      },
+      "2021-Q1": {
+        "0": {
+          "4958_akt": 409,
+          "4958_reg": 905,
+          "label": "Celkem"
+        }
+      },
+      "2021-Q2": {
+        "0": {
+          "4958_akt": 405,
+          "4958_reg": 900,
+          "label": "Celkem"
+        }
+      },
+      "2021-Q3": {
+        "0": {
+          "4958_akt": 404,
+          "4958_reg": 897,
+          "label": "Celkem"
+        }
+      },
+      "2021-Q4": {
+        "0": {
+          "4958_akt": 395,
+          "4958_reg": 892,
+          "label": "Celkem"
+        }
+      },
+      "2022-Q1": {
+        "0": {
+          "4958_akt": 392,
+          "4958_reg": 892,
+          "label": "Celkem"
+        }
+      },
+      "2022-Q2": {
+        "0": {
+          "4958_akt": 389,
+          "4958_reg": 887,
+          "label": "Celkem"
+        }
+      },
+      "2022-Q3": {
+        "0": {
+          "4958_akt": 393,
+          "4958_reg": 890,
+          "label": "Celkem"
+        }
+      },
+      "2022-Q4": {
+        "0": {
+          "4958_akt": 408,
+          "4958_reg": 874,
+          "label": "Celkem"
+        }
+      },
+      "2023-Q1": {
+        "0": {
+          "4958_akt": 401,
+          "4958_reg": 810,
+          "label": "Celkem"
+        }
+      },
+      "2023-Q2": {
+        "0": {
+          "4958_akt": 395,
+          "4958_reg": 790,
+          "label": "Celkem"
+        }
+      },
+      "2023-Q3": {
+        "0": {
+          "4958_akt": 394,
+          "4958_reg": 792,
+          "label": "Celkem"
+        }
+      },
+      "2023-Q4": {
+        "0": {
+          "4958_akt": 409,
+          "4958_reg": 797,
+          "label": "Celkem"
+        }
+      },
+      "2024-Q1": {
+        "0": {
+          "4958_akt": 409,
+          "4958_reg": 808,
+          "label": "Celkem"
+        }
+      },
+      "2024-Q2": {
+        "0": {
+          "4958_akt": 408,
+          "4958_reg": 807,
+          "label": "Celkem"
+        }
+      },
+      "2024-Q3": {
+        "0": {
+          "4958_akt": 406,
+          "4958_reg": 818,
+          "label": "Celkem"
+        }
+      },
+      "2024-Q4": {
+        "0": {
+          "4958_akt": 428,
+          "4958_reg": 821,
+          "label": "Celkem"
+        }
+      },
+      "2025-Q1": {
+        "0": {
+          "4958_akt": 424,
+          "4958_reg": 822,
+          "label": "Celkem"
+        }
+      },
+      "2025-Q2": {
+        "0": {
+          "4958_akt": 421,
+          "4958_reg": 830,
+          "label": "Celkem"
+        }
+      },
+      "2025-Q3": {
+        "0": {
+          "4958_akt": 417,
+          "4958_reg": 832,
+          "label": "Celkem"
+        }
+      },
+      "2025-Q4": {
+        "0": {
+          "4958_akt": 437,
+          "4958_reg": 827,
+          "label": "Celkem"
+        }
+      },
+      "2026-Q1": {
+        "0": {
+          "4958_akt": 436,
+          "4958_reg": 847,
+          "label": "Celkem"
+        }
+      },
+      "2026-Q2": {
+        "0": {
+          "4958_akt": 430,
+          "4958_reg": 840,
+          "label": "Celkem"
+        }
+      }
+    }
+  },
+  "retrieved": "2026-12-06",
+  "stops": [
+    {
+      "Latitude": 51.0033455,
+      "Longitude": 14.4095058,
+      "Name": "Šluknov,Císařský,lom",
+      "Node": 1500,
+      "Post": 1,
+      "Zone": 391
+    },
+    {
+      "Latitude": 51.00328,
+      "Longitude": 14.4094915,
+      "Name": "Šluknov,Císařský,lom",
+      "Node": 1500,
+      "Post": 2,
+      "Zone": 391
+    },
+    {
+      "Latitude": 50.9992065,
+      "Longitude": 14.4219265,
+      "Name": "Šluknov,Císařský,odb.lom",
+      "Node": 1501,
+      "Post": 1,
+      "Zone": 391
+    },
+    {
+      "Latitude": 50.9991951,
+      "Longitude": 14.4218,
+      "Name": "Šluknov,Císařský,odb.lom",
+      "Node": 1501,
+      "Post": 2,
+      "Zone": 391
+    },
+    {
+      "Latitude": 51.00289,
+      "Longitude": 14.4311457,
+      "Name": "Šluknov,Císařský",
+      "Node": 1502,
+      "Post": 1,
+      "Zone": 391
+    },
+    {
+      "Latitude": 51.0032,
+      "Longitude": 14.4305038,
+      "Name": "Šluknov,Císařský",
+      "Node": 1502,
+      "Post": 2,
+      "Zone": 391
+    },
+    {
+      "Latitude": 51.00189,
+      "Longitude": 14.4819622,
+      "Name": "Šluknov,Království,Jednota",
+      "Node": 1503,
+      "Post": 1,
+      "Zone": 391
+    },
+    {
+      "Latitude": 51.00179,
+      "Longitude": 14.4819555,
+      "Name": "Šluknov,Království,Jednota",
+      "Node": 1503,
+      "Post": 2,
+      "Zone": 391
+    },
+    {
+      "Latitude": 50.9984665,
+      "Longitude": 14.489748,
+      "Name": "Šluknov,Království,kostel",
+      "Node": 1504,
+      "Post": 1,
+      "Zone": 391
+    },
+    {
+      "Latitude": 50.99841,
+      "Longitude": 14.4896889,
+      "Name": "Šluknov,Království,kostel",
+      "Node": 1504,
+      "Post": 2,
+      "Zone": 391
+    },
+    {
+      "Latitude": 50.9984665,
+      "Longitude": 14.489748,
+      "Name": "Šluknov,Království,kostel",
+      "Node": 1504,
+      "Post": 999,
+      "Zone": 391
+    },
+    {
+      "Latitude": 50.99631,
+      "Longitude": 14.5028505,
+      "Name": "Šluknov,Království,křížek",
+      "Node": 1505,
+      "Post": 1,
+      "Zone": 391
+    },
+    {
+      "Latitude": 50.9962578,
+      "Longitude": 14.5029345,
+      "Name": "Šluknov,Království,křížek",
+      "Node": 1505,
+      "Post": 2,
+      "Zone": 391
+    },
+    {
+      "Latitude": 51.0045547,
+      "Longitude": 14.4734335,
+      "Name": "Šluknov,Království,přádelna",
+      "Node": 1506,
+      "Post": 1,
+      "Zone": 391
+    },
+    {
+      "Latitude": 51.0045052,
+      "Longitude": 14.4733725,
+      "Name": "Šluknov,Království,přádelna",
+      "Node": 1506,
+      "Post": 2,
+      "Zone": 391
+    },
+    {
+      "Latitude": 50.9948845,
+      "Longitude": 14.516284,
+      "Name": "Šluknov,Království,samota",
+      "Node": 1507,
+      "Post": 1,
+      "Zone": 391
+    },
+    {
+      "Latitude": 50.99477,
+      "Longitude": 14.5164232,
+      "Name": "Šluknov,Království,samota",
+      "Node": 1507,
+      "Post": 2,
+      "Zone": 391
+    },
+    {
+      "Latitude": 51.02541,
+      "Longitude": 14.45261,
+      "Name": "Šluknov,Rožany,Bytex",
+      "Node": 1508,
+      "Post": 1,
+      "Zone": 391
+    },
+    {
+      "Latitude": 51.0173,
+      "Longitude": 14.4563,
+      "Name": "Šluknov,Rožany",
+      "Node": 1509,
+      "Post": 1,
+      "Zone": 391
+    },
+    {
+      "Latitude": 51.017292,
+      "Longitude": 14.4562149,
+      "Name": "Šluknov,Rožany",
+      "Node": 1509,
+      "Post": 2,
+      "Zone": 391
+    },
+    {
+      "Latitude": 51.0052376,
+      "Longitude": 14.465477,
+      "Name": "Šluknov,Benar",
+      "Node": 1510,
+      "Post": 1,
+      "Zone": 391
+    },
+    {
+      "Latitude": 51.00521,
+      "Longitude": 14.4655838,
+      "Name": "Šluknov,Benar",
+      "Node": 1510,
+      "Post": 2,
+      "Zone": 391
+    },
+    {
+      "Latitude": 51.0088844,
+      "Longitude": 14.4533968,
+      "Name": "Šluknov,Budišínská",
+      "Node": 1511,
+      "Post": 1,
+      "Zone": 391
+    },
+    {
+      "Latitude": 51.00876,
+      "Longitude": 14.4533091,
+      "Name": "Šluknov,Budišínská",
+      "Node": 1511,
+      "Post": 2,
+      "Zone": 391
+    },
+    {
+      "Latitude": 51.00231,
+      "Longitude": 14.4410067,
+      "Name": "Šluknov,garáže",
+      "Node": 1512,
+      "Post": 1,
+      "Zone": 391
+    },
+    {
+      "Latitude": 51.0023766,
+      "Longitude": 14.441021,
+      "Name": "Šluknov,garáže",
+      "Node": 1512,
+      "Post": 2,
+      "Zone": 391
+    },
+    {
+      "Latitude": 51.00418,
+      "Longitude": 14.4545193,
+      "Name": "Šluknov,zámek-terminál",
+      "Node": 1513,
+      "Post": 1,
+      "Zone": 391
+    },
+    {
+      "Latitude": 51.004425,
+      "Longitude": 14.4546242,
+      "Name": "Šluknov,zámek-terminál",
+      "Node": 1513,
+      "Post": 2,
+      "Zone": 391
+    },
+    {
+      "Latitude": 51.00418,
+      "Longitude": 14.4545193,
+      "Name": "Šluknov,zámek-terminál",
+      "Node": 1513,
+      "Post": 3,
+      "Zone": 391
+    },
+    {
+      "Latitude": 51.00418,
+      "Longitude": 14.4545193,
+      "Name": "Šluknov,zámek-terminál",
+      "Node": 1513,
+      "Post": 999,
+      "Zone": 391
+    },
+    {
+      "Latitude": 50.9913445,
+      "Longitude": 14.4163885,
+      "Name": "Šluknov,Císařský,pod Hrazeným",
+      "Node": 166458,
+      "Post": 1,
+      "Zone": null
+    },
+    {
+      "Latitude": 50.9913445,
+      "Longitude": 14.4163885,
+      "Name": "Šluknov,Císařský,pod Hrazeným",
+      "Node": 166458,
+      "Post": 2,
+      "Zone": null
+    },
+    {
+      "Latitude": 51.0074158,
+      "Longitude": 14.4610023,
+      "Name": "Šluknov",
+      "Node": 2264,
+      "Post": 101,
+      "Zone": 391
+    },
+    {
+      "Latitude": 51.0074158,
+      "Longitude": 14.4610023,
+      "Name": "Šluknov",
+      "Node": 2264,
+      "Post": 92,
+      "Zone": 391
+    },
+    {
+      "Latitude": 51.0078964,
+      "Longitude": 14.4350805,
+      "Name": "Šluknov zast.",
+      "Node": 2265,
+      "Post": 101,
+      "Zone": 391
+    },
+    {
+      "Latitude": 51.0078964,
+      "Longitude": 14.4350805,
+      "Name": "Šluknov zastávka",
+      "Node": 2265,
+      "Post": 92,
+      "Zone": 391
+    },
+    {
+      "Latitude": 50.98125,
+      "Longitude": 14.5079021,
+      "Name": "Valdek",
+      "Node": 2278,
+      "Post": 101,
+      "Zone": 391
+    },
+    {
+      "Latitude": 50.98125,
+      "Longitude": 14.5079021,
+      "Name": "Valdek",
+      "Node": 2278,
+      "Post": 92,
+      "Zone": 391
+    },
+    {
+      "Latitude": 50.9913445,
+      "Longitude": 14.4163885,
+      "Name": "Šluknov,Císařský,pod Hrazeným",
+      "Node": 2604,
+      "Post": 1,
+      "Zone": 391
+    },
+    {
+      "Latitude": 50.99135,
+      "Longitude": 14.4160633,
+      "Name": "Šluknov,Císařský,pod Hrazeným",
+      "Node": 2604,
+      "Post": 2,
+      "Zone": 391
+    }
+  ],
+  "timetable": {
+    "Bad Schandau": 58,
+    "Dolní Poustevna": 32,
+    "Děčín hlavní nádraží": 91,
+    "Lipová u Šluknova": 13,
+    "Mikulášovice dolní nádraží": 18,
+    "Sebnitz (Sachs)": 36,
+    "Velký Šenov": 10
+  }
+}

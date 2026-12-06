@@ -1,0 +1,710 @@
+{
+  "schema": 1,
+  "references": {
+    "npu": {
+      "url": "https://pamatkovykatalog.cz/pravni-ochrana/kostel-sv-vaclava-148654",
+      "title": {
+        "cs": "NPÚ · kostel sv. Václava, Farní 154",
+        "de": "NPÚ · Wenzelskirche, Farní 154"
+      }
+    },
+    "fountain": {
+      "url": "https://www.sluknov.cz/mesto/pamatky/kamenna-empirova-kasna",
+      "title": {
+        "cs": "Město Šluknov · Kamenná empírová kašna",
+        "de": "Stadt Šluknov · Empirebrunnen"
+      }
+    },
+    "paper": {
+      "url": "https://www.mestosluknov.cz/gallery/clanky10146/sn0814.pdf#page=16",
+      "title": {
+        "cs": "Iva Jaburková · Šluknovské noviny 08/2014, s. 16",
+        "de": "Iva Jaburková · Šluknovské noviny 08/2014, S. 16"
+      }
+    },
+    "soa": {
+      "url": "https://katalog.soalitomerice.cz/Record/SOA.49009",
+      "title": {
+        "cs": "SOA Litoměřice · Josef Fiedler, 1898",
+        "de": "SOA Litoměřice · Josef Fiedler, 1898"
+      }
+    },
+    "book": {
+      "url": "https://books.google.com/books?id=B8qS36PXajgC",
+      "title": {
+        "cs": "Josef Fiedler · Heimatskunde des politischen Bezirkes Schluckenau",
+        "de": "Josef Fiedler · Heimatskunde des politischen Bezirkes Schluckenau"
+      }
+    },
+    "slub": {
+      "url": "https://katalog.slub-dresden.de/id/0-1323723668",
+      "title": {
+        "cs": "SLUB Dresden · Blatt 4952, Schluckenau",
+        "de": "SLUB Dresden · Blatt 4952, Schluckenau"
+      }
+    },
+    "archive": {
+      "url": "https://www.mestosluknov.cz/gallery/clanky12013/sn0820.pdf#page=4",
+      "title": {
+        "cs": "Jan Němec · Šluknovské noviny 08/2020, s. 4",
+        "de": "Jan Němec · Šluknovské noviny 08/2020, S. 4"
+      }
+    },
+    "thesis": {
+      "url": "https://theses.cz/id/sgofhz/",
+      "title": {
+        "cs": "Žaneta Lisá · Theses.cz, 2013",
+        "de": "Žaneta Lisá · Theses.cz, 2013"
+      }
+    },
+    "ujep": {
+      "url": "https://arl.ujep.cz/arl-ujep-repo/en/detail-ujep_us_cat-0181350-Dokumentace-drobnych-nemovitych-sakralnich-pamatek-na-uzemi-mesta-sluknov/",
+      "title": {
+        "cs": "Knihovna UJEP · bibliografický záznam",
+        "de": "Bibliothek der UJEP · bibliografischer Nachweis"
+      }
+    },
+    "chronicle": {
+      "url": "https://www.mestosluknov.cz/gallery/clanky10575/kronika_mesta_sluknov_-_zapis_za_rok_2019.pdf#page=17",
+      "title": {
+        "cs": "Kronika města Šluknov 2019, s. 17",
+        "de": "Stadtchronik Šluknov 2019, S. 17"
+      }
+    },
+    "view": {
+      "url": "https://commons.wikimedia.org/wiki/File:09473-Schluckenau-1908-Blick_auf_Schluckenau-Br%C3%BCck_%26_Sohn_Kunstverlag.jpg",
+      "title": {
+        "cs": "09473-Schluckenau-1908-Blick auf Schluckenau-Brück & Sohn Kunstverlag",
+        "de": "09473-Schluckenau-1908-Blick auf Schluckenau-Brück & Sohn Kunstverlag"
+      }
+    },
+    "square": {
+      "url": "https://commons.wikimedia.org/wiki/File:Sluknov_1895.jpg",
+      "title": {
+        "cs": "Sluknov 1895",
+        "de": "Sluknov 1895"
+      }
+    },
+    "map": {
+      "url": "https://commons.wikimedia.org/wiki/File:Schluckenau-Karte.jpg",
+      "title": {
+        "cs": "Schluckenau-Karte",
+        "de": "Schluckenau-Karte"
+      }
+    },
+    "hill": {
+      "url": "https://commons.wikimedia.org/wiki/File:07171-Kaiserswalde-1906-Gru%C3%9F_vom_Fliegelberg-Br%C3%BCck_%26_Sohn_Kunstverlag.jpg",
+      "title": {
+        "cs": "07171-Kaiserswalde-1906-Gruß vom Fliegelberg-Brück & Sohn Kunstverlag",
+        "de": "07171-Kaiserswalde-1906-Gruß vom Fliegelberg-Brück & Sohn Kunstverlag"
+      }
+    },
+    "station": {
+      "url": "https://commons.wikimedia.org/wiki/File:Schluckenau_(CZ),_Tschechien_-_Bahnhofstra%C3%9Fe_(Zeno_Ansichtskarten).jpg",
+      "title": {
+        "cs": "Schluckenau (CZ), Tschechien - Bahnhofstraße (Zeno Ansichtskarten)",
+        "de": "Schluckenau (CZ), Tschechien - Bahnhofstraße (Zeno Ansichtskarten)"
+      }
+    },
+    "church": {
+      "url": "https://commons.wikimedia.org/wiki/File:Sluknov_Vaclav_1916.jpg",
+      "title": {
+        "cs": "Sluknov Vaclav 1916",
+        "de": "Sluknov Vaclav 1916"
+      }
+    },
+    "recent": {
+      "url": "https://commons.wikimedia.org/wiki/File:%C5%A0luknov_-_kostel_sv._V%C3%A1clava_od_severu.JPG",
+      "title": {
+        "cs": "Šluknov - kostel sv. Václava od severu",
+        "de": "Šluknov - kostel sv. Václava od severu"
+      }
+    }
+  },
+  "records": [
+    {
+      "id": "view",
+      "year": 1908,
+      "kind": "postcard",
+      "title": {
+        "cs": "Věž a komín nad Šluknovem",
+        "de": "Turm und Schornstein über Schluckenau"
+      },
+      "description": {
+        "cs": "Za postavami na louce se rýsují dvě svislice. Kostelní věž vlevo se pozná podle báně, komín vpravo podle úzkého cihlového dříku. Míšeňský vydavatel nabízel tento pohled pod číslem 09473.",
+        "de": "Hinter den Menschen auf der Wiese stehen zwei markante Silhouetten. Links trägt der Kirchturm eine Haube, rechts ragt ein schmaler Backsteinschornstein auf. Der Meißner Verlag führte die Ansicht unter Nummer 09473."
+      },
+      "place": {
+        "cs": "Šluknov, pohled na město",
+        "de": "Schluckenau, Stadtansicht"
+      },
+      "dating": {
+        "cs": "Rok vydání podle nakladatelského záznamu.",
+        "de": "Ausgabejahr laut Verlagsdatensatz."
+      },
+      "creator": "Brück & Sohn Kunstverlag Meißen",
+      "verification": {
+        "cs": "Ověřeno podle obrazu, tištěného názvu města a katalogového čísla. Stanoviště fotografa zůstává neurčené.",
+        "de": "Bild, gedruckter Ortsname und Verlagsnummer stimmen überein. Der Aufnahmestandort ist offen."
+      },
+      "references": [
+        "view"
+      ],
+      "street_ids": [],
+      "checked": "2026-12-06",
+      "image": {
+        "file": "view.webp",
+        "sha256": "dc3ec9dbeaf1b5cd0c2e8a24086db54a30d0054f4af44468cf0a59c7b2f5f104",
+        "width": 1505,
+        "height": 1000,
+        "original_sha256": "5ed0043318064755aaee33a21f1ccd3c12ba4bdf4fba40a8405ee4692b427539",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/09473-Schluckenau-1908-Blick_auf_Schluckenau-Br%C3%BCck_%26_Sohn_Kunstverlag.jpg",
+        "catalog_url": "https://commons.wikimedia.org/wiki/File:09473-Schluckenau-1908-Blick_auf_Schluckenau-Br%C3%BCck_%26_Sohn_Kunstverlag.jpg",
+        "original_sha1": "b9438ac38c2bfa4f915fdd69fe73e62f5a73349f"
+      },
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "access": "embedded",
+      "verification_level": "image_and_catalog"
+    },
+    {
+      "id": "square",
+      "year": 1895,
+      "kind": "postcard",
+      "title": {
+        "cs": "Dvě strany tržiště",
+        "de": "Zwei Seiten des Marktplatzes"
+      },
+      "description": {
+        "cs": "Do záhlaví pohlednice se vešly oba protilehlé pohledy na náměstí. Popisky „Ostseite“ a „Westseite“ určují, kterou frontu domů máme před sebou. Kostel a další stavby dostaly vlastní, samostatné rámečky.",
+        "de": "Die Karte stellt am oberen Rand zwei gegenüberliegende Häuserzeilen nebeneinander. Die Aufschriften „Ostseite“ und „Westseite“ geben ihre Lage am Markt an. Kirche und weitere Bauten erscheinen in eigenen Bildfeldern."
+      },
+      "place": {
+        "cs": "Šluknov, náměstí Míru a další motivy",
+        "de": "Schluckenau, heutiger náměstí Míru und weitere Motive"
+      },
+      "dating": {
+        "cs": "Datace pohlednice podle katalogu.",
+        "de": "Datierung der Karte laut Katalog."
+      },
+      "creator": "Anonymous",
+      "verification": {
+        "cs": "Dvě pole jsou popsána jako Marktplatz. Identifikaci současného náměstí podporuje městský historický rozbor s mapou z roku 1843.",
+        "de": "Zwei Bildfelder sind als Marktplatz beschriftet. Der städtische Beitrag mit dem Katasterplan von 1843 stützt die Zuordnung zum heutigen Platz."
+      },
+      "references": [
+        "square",
+        "paper",
+        "fountain"
+      ],
+      "street_ids": [
+        "94781"
+      ],
+      "checked": "2026-12-06",
+      "image": {
+        "file": "square.webp",
+        "sha256": "ef124b940c0ad2e4538bc58af4fad711b5ce504255aa20f253e9913057a8c288",
+        "width": 828,
+        "height": 533,
+        "original_sha256": "c133aff299c1a5e41bfcbece1f8f219d0b7961b7b3c5da0ef6eac8a6924b5fe7",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Sluknov_1895.jpg",
+        "catalog_url": "https://commons.wikimedia.org/wiki/File:Sluknov_1895.jpg",
+        "original_sha1": "4deb39a3c11a48b3db1f8730604291b2d49cc574"
+      },
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "access": "embedded",
+      "verification_level": "image_and_catalog"
+    },
+    {
+      "id": "map",
+      "year": 1898,
+      "kind": "map",
+      "title": {
+        "cs": "Kraj čtený podle hornin",
+        "de": "Eine Landschaft nach Gesteinen"
+      },
+      "description": {
+        "cs": "Město je na této mapě součástí celého politického okresu. Barevné plochy se dají číst s legendou vlevo dole. Geologickou skicu sestavil Josef Preidel pro vlastivědu Josefa Fiedlera vydanou v Rumburku.",
+        "de": "Auf diesem Blatt erscheint die Stadt im Zusammenhang des politischen Bezirks. Die Farben lassen sich mit der Legende unten links entschlüsseln. Josef Preidel zeichnete die geologische Skizze für Josef Fiedlers in Rumburg erschienene Heimatskunde."
+      },
+      "place": {
+        "cs": "Politický okres Šluknov v dobovém rozsahu",
+        "de": "Politischer Bezirk Schluckenau in seinen damaligen Grenzen"
+      },
+      "dating": {
+        "cs": "Rok vydání knihy. Digitální reprodukce pochází z roku 2019.",
+        "de": "Erscheinungsjahr des Buches. Die digitale Reproduktion stammt von 2019."
+      },
+      "creator": "Josef Preidel · Josef Fiedler · SchiDD (2019)",
+      "verification": {
+        "cs": "Titul je čitelný na listu. Bibliografické údaje knihy potvrzuje katalog SOA Litoměřice. Mapa není v atlasu georeferencována.",
+        "de": "Der Titel ist auf dem Blatt lesbar. Die Buchangaben sind im Katalog des Staatsarchivs Litoměřice belegt. Das Blatt ist im Atlas nicht georeferenziert."
+      },
+      "references": [
+        "map",
+        "soa",
+        "book"
+      ],
+      "street_ids": [],
+      "checked": "2026-12-06",
+      "image": {
+        "file": "map.webp",
+        "sha256": "3dbaf8f4347d7b279ebb09484bb935d69b75c4342f947aafec0e366285692fa5",
+        "width": 1834,
+        "height": 1292,
+        "original_sha256": "589c67e86d62de02f645e53cc5929c1d2be047e6a0a487a57e2bdd1a3b43f200",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Schluckenau-Karte.jpg",
+        "catalog_url": "https://commons.wikimedia.org/wiki/File:Schluckenau-Karte.jpg",
+        "original_sha1": "be88262ea3f82f14b38acf0a8ac5a59c55ddde15"
+      },
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "access": "embedded",
+      "verification_level": "image_and_catalog"
+    },
+    {
+      "id": "hill",
+      "year": 1906,
+      "kind": "postcard",
+      "title": {
+        "cs": "Pozdrav z Ptačího vrchu",
+        "de": "Gruß vom Fliegelberg"
+      },
+      "description": {
+        "cs": "Dva záběry ukazují návštěvníky u dřevěné stavby a posezení mezi stromy. Pod nimi vydavatel vytiskl místní jména Fliegelberg a Kaiserswalde. V jeho sbírce má pohlednice číslo 07171.",
+        "de": "Zwei Ansichten zeigen Gäste an einem Holzbau und Sitzplätze zwischen den Bäumen. Darunter druckte der Verlag die Ortsnamen Fliegelberg und Kaiserswalde. Die Karte trägt die Verlagsnummer 07171."
+      },
+      "place": {
+        "cs": "Ptačí vrch, Císařský",
+        "de": "Fliegelberg, Kaiserswalde"
+      },
+      "dating": {
+        "cs": "Rok vydání podle nakladatelského záznamu.",
+        "de": "Ausgabejahr laut Verlagsdatensatz."
+      },
+      "creator": "Brück & Sohn Kunstverlag Meißen",
+      "verification": {
+        "cs": "Katalog spojuje oba dobové názvy s Ptačím vrchem u Císařského. Přesná poloha dřevěné stavby nebyla doložena.",
+        "de": "Der Katalog ordnet beide Namen dem Ptačí vrch bei Císařský zu. Der genaue Standort des Holzbaus ist ungeklärt."
+      },
+      "references": [
+        "hill"
+      ],
+      "street_ids": [],
+      "checked": "2026-12-06",
+      "image": {
+        "file": "hill.webp",
+        "sha256": "ad83e7495ff0f122b64ae9b147183e7356926bd30cad82b8da89828fe7e4355b",
+        "width": 1519,
+        "height": 1000,
+        "original_sha256": "f9ad8db79eed632e5450a9189998fcaf4e2997ce63190277cc832e313fcd28ea",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/07171-Kaiserswalde-1906-Gru%C3%9F_vom_Fliegelberg-Br%C3%BCck_%26_Sohn_Kunstverlag.jpg",
+        "catalog_url": "https://commons.wikimedia.org/wiki/File:07171-Kaiserswalde-1906-Gru%C3%9F_vom_Fliegelberg-Br%C3%BCck_%26_Sohn_Kunstverlag.jpg",
+        "original_sha1": "357adc49a64d8cc6d6209e3773a1ab0f2773eec7"
+      },
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "access": "embedded",
+      "verification_level": "image_and_catalog"
+    },
+    {
+      "id": "station",
+      "year": 1906,
+      "kind": "postcard",
+      "title": {
+        "cs": "Psaní přes Bahnhofstraße",
+        "de": "Handschrift über der Bahnhofstraße"
+      },
+      "description": {
+        "cs": "Rukopis odesílatele zasahuje do oblohy i do spodního okraje obrazu. Katalog sbírky Zeno označuje ulici jako Bahnhofstraße a kartu jako prošlou poštou.",
+        "de": "Die Handschrift reicht in den Himmel und an den unteren Bildrand. Die Sammlung Zeno bezeichnet das Motiv als Bahnhofstraße und verzeichnet die Karte als postalisch gelaufen."
+      },
+      "place": {
+        "cs": "Šluknov, dobová Bahnhofstraße",
+        "de": "Schluckenau, damalige Bahnhofstraße"
+      },
+      "dating": {
+        "cs": "Katalogový rok pohlednice. Přesný den pořízení záběru není uveden.",
+        "de": "Katalogjahr der Ansichtskarte. Ein Aufnahmetag ist nicht angegeben."
+      },
+      "creator": "Jos. Lüschen, Schluckenau · Zeno.org 20000662542",
+      "verification": {
+        "cs": "Dobový název potvrzuje i seznam tabulek z roku 1945. Přesný záběr nebyl spojen s dnešním úsekem ulice.",
+        "de": "Auch die Schilderliste von 1945 belegt den damaligen Straßennamen. Der Bildausschnitt ist keinem heutigen Straßenabschnitt sicher zugeordnet."
+      },
+      "references": [
+        "station",
+        "archive"
+      ],
+      "street_ids": [],
+      "checked": "2026-12-06",
+      "image": {
+        "file": "station.webp",
+        "sha256": "662a674bc774f08161beff4e7d608893e0297a6fc9c81801be39ab142e49af10",
+        "width": 1850,
+        "height": 1201,
+        "original_sha256": "155ca450a570b96bd4cadaac5872fcf74c03b7e43c473fcdefcc3b6acd4b84a4",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Schluckenau_%28CZ%29%2C_Tschechien_-_Bahnhofstra%C3%9Fe_%28Zeno_Ansichtskarten%29.jpg",
+        "catalog_url": "https://commons.wikimedia.org/wiki/File:Schluckenau_(CZ),_Tschechien_-_Bahnhofstra%C3%9Fe_(Zeno_Ansichtskarten).jpg",
+        "original_sha1": "0c393161661ddb0cb30e3d92277026e60bef2b88"
+      },
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "access": "embedded",
+      "verification_level": "image_and_catalog"
+    },
+    {
+      "id": "church",
+      "year": 1916,
+      "kind": "postcard",
+      "title": {
+        "cs": "Kostel nad střechami",
+        "de": "Die Kirche über den Dächern"
+      },
+      "description": {
+        "cs": "Mezi hřebeny střech je vidět téměř celá délka kostelní lodi. Vlevo ji uzavírá hranolová věž, na protějším konci střechy stojí drobná věžička.",
+        "de": "Über den Hausdächern ist fast die gesamte Länge des Kirchenschiffs zu sehen. Links schließt der vierkantige Turm an, am anderen Dachende sitzt ein kleiner Dachreiter."
+      },
+      "place": {
+        "cs": "Kostel sv. Václava, Farní",
+        "de": "Wenzelskirche, Farní"
+      },
+      "dating": {
+        "cs": "Datace pohlednice podle katalogu.",
+        "de": "Datierung der Ansichtskarte laut Katalog."
+      },
+      "creator": "Anonymous · Fotohistorie",
+      "verification": {
+        "cs": "Katalog určuje kostel číslem ÚSKP 36773/5-3968. NPÚ u stejného čísla uvádí adresu Farní 154.",
+        "de": "Die Karte ist dem Denkmal 36773/5-3968 zugeordnet. Das Denkmalverzeichnis führt unter derselben Nummer die Adresse Farní 154."
+      },
+      "references": [
+        "church",
+        "npu"
+      ],
+      "street_ids": [
+        "94498"
+      ],
+      "checked": "2026-12-06",
+      "image": {
+        "file": "church.webp",
+        "sha256": "02c01248f3a9262be7b664e46ee7e55214eeb8542c64dd8de9caab434864c2e6",
+        "width": 872,
+        "height": 551,
+        "original_sha256": "6dd76685a91fa28f90dbea8a1cb330d76a079f3aa717145c7a9c80d0341fa5f9",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Sluknov_Vaclav_1916.jpg",
+        "catalog_url": "https://commons.wikimedia.org/wiki/File:Sluknov_Vaclav_1916.jpg",
+        "original_sha1": "958e26670e6f129eb05835fcfcf6810614234e8c"
+      },
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "access": "embedded",
+      "verification_level": "image_and_catalog"
+    },
+    {
+      "id": "recent",
+      "year": 2014,
+      "kind": "photo",
+      "title": {
+        "cs": "Věž od severu",
+        "de": "Der Turm von Norden"
+      },
+      "description": {
+        "cs": "Fotograf zachytil věž na konci průhledu mezi domy. Z tohoto nižšího stanoviště skrývají okolní stavby a stromy část kostelní lodi.",
+        "de": "Der Fotograf nahm den Turm am Ende einer Gasse auf. Von diesem tieferen Standort aus verdecken Häuser und Bäume einen Teil des Kirchenschiffs."
+      },
+      "place": {
+        "cs": "Kostel sv. Václava, Farní",
+        "de": "Wenzelskirche, Farní"
+      },
+      "dating": {
+        "cs": "Fotografie pořízena 10. září 2014.",
+        "de": "Aufnahme vom 10. September 2014."
+      },
+      "creator": "MartinVeselka",
+      "verification": {
+        "cs": "Autorský popis uvádí severní pohled a stejné číslo památky jako u pohlednice z roku 1916.",
+        "de": "Die Bildbeschreibung nennt die Nordansicht und dieselbe Denkmalnummer wie die Karte von 1916."
+      },
+      "references": [
+        "recent",
+        "npu"
+      ],
+      "street_ids": [
+        "94498"
+      ],
+      "checked": "2026-12-06",
+      "image": {
+        "file": "recent.webp",
+        "sha256": "1b8f3e60f41611470c7e02f36e7716558b80d62baa21ad2c540dd5c6499d423d",
+        "width": 1162,
+        "height": 1550,
+        "original_sha256": "f87d03ab17a6f2571793ab05212294a0e9e076fdd43242b21e4f63892be21e0e",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/%C5%A0luknov_-_kostel_sv._V%C3%A1clava_od_severu.JPG",
+        "catalog_url": "https://commons.wikimedia.org/wiki/File:%C5%A0luknov_-_kostel_sv._V%C3%A1clava_od_severu.JPG",
+        "original_sha1": "cf7c54c3eb8216e4f29842271d1be63369a7e28d"
+      },
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "access": "embedded",
+      "verification_level": "image_and_catalog"
+    },
+    {
+      "id": "cadastre",
+      "year": 1843,
+      "kind": "map",
+      "title": {
+        "cs": "Kašna na plánu náměstí",
+        "de": "Der Brunnen im Katasterplan"
+      },
+      "description": {
+        "cs": "Výřez stabilního katastru zachycuje plochu tržiště. Iva Jaburková ho zveřejnila vedle dobové fotografie, aby doložila dřívější umístění kašny. Otevřete stranu 16, obrázek 4.",
+        "de": "Der Ausschnitt aus dem stabilen Kataster zeigt die Marktfläche. Iva Jaburková veröffentlichte ihn neben einer historischen Fotografie, um den früheren Brunnenstandort zu belegen. Siehe Seite 16, Abbildung 4."
+      },
+      "place": {
+        "cs": "Šluknov, dnešní náměstí Míru",
+        "de": "Schluckenau, heutiger náměstí Míru"
+      },
+      "dating": {
+        "cs": "Rok mapy podle popisu reprodukce z roku 2014.",
+        "de": "Kartenjahr laut Erläuterung zur Reproduktion von 2014."
+      },
+      "creator": "Stabilní katastr · Iva Jaburková (2014)",
+      "verification": {
+        "cs": "Ověřena reprodukce a její popis v městských novinách. Archivní signatura originálního listu zůstává otevřená.",
+        "de": "Reproduktion und Erläuterung in der Stadtzeitung geprüft. Die Archivsignatur des Originalblatts bleibt offen."
+      },
+      "references": [
+        "paper",
+        "fountain"
+      ],
+      "street_ids": [
+        "94781"
+      ],
+      "checked": "2026-12-06",
+      "image": null,
+      "license": null,
+      "license_url": null,
+      "access": "link",
+      "verification_level": "document_or_catalog"
+    },
+    {
+      "id": "sheet",
+      "year": 1943,
+      "kind": "map",
+      "title": {
+        "cs": "List 4952 · Schluckenau",
+        "de": "Blatt 4952 · Schluckenau"
+      },
+      "description": {
+        "cs": "Saský katalog rozlišuje mapování roku 1900, první vydání roku 1904, pozdější opravy a lipské vydání roku 1943. Uvedený exemplář má signaturu 2006 1 005264.",
+        "de": "Der sächsische Katalog unterscheidet die Aufnahme von 1900, die erste Ausgabe 1904, spätere Berichtigungen und die Leipziger Ausgabe 1943. Das Exemplar trägt die Signatur 2006 1 005264."
+      },
+      "place": {
+        "cs": "Šluknov a příhraniční okolí",
+        "de": "Schluckenau und Grenzgebiet"
+      },
+      "dating": {
+        "cs": "Rok vydání evidovaného exempláře.",
+        "de": "Erscheinungsjahr des nachgewiesenen Exemplars."
+      },
+      "creator": "SLUB Dresden · Kartensammlung",
+      "verification": {
+        "cs": "Ověřen katalogový záznam a signatura. Z tohoto listu nejsou přebírány souřadnice.",
+        "de": "Katalogeintrag und Signatur geprüft. Aus diesem Blatt werden keine Koordinaten abgeleitet."
+      },
+      "references": [
+        "slub"
+      ],
+      "street_ids": [],
+      "checked": "2026-12-06",
+      "image": null,
+      "license": null,
+      "license_url": null,
+      "access": "link",
+      "verification_level": "document_or_catalog"
+    },
+    {
+      "id": "signs",
+      "year": 1945,
+      "kind": "document",
+      "title": {
+        "cs": "Co stálo na uliční tabulce",
+        "de": "Was auf dem Straßenschild stand"
+      },
+      "description": {
+        "cs": "Horní část seznamu uvádí dvojici Kirchsteig a Farní. Řádek lze prohlédnout ve faksimilii, kterou roku 2020 zpřístupnily Šluknovské noviny.",
+        "de": "Im oberen Teil der Liste stehen Kirchsteig und Farní nebeneinander. Die Zeile ist im Faksimile der Šluknovské noviny von 2020 nachzulesen."
+      },
+      "place": {
+        "cs": "Šluknov, jméno ulice Farní",
+        "de": "Schluckenau, Straßenname Farní"
+      },
+      "dating": {
+        "cs": "Datace seznamu 24. července 1945.",
+        "de": "Liste vom 24. Juli 1945."
+      },
+      "creator": "MěNV Šluknov · Jan Němec (2020)",
+      "verification": {
+        "cs": "Horní výřez, řádek 40. Vazba na dnešní Farní vychází ze jména. Původní průběh ulice není doložen.",
+        "de": "Oberer Ausschnitt, Zeile 40. Der heutige Bezug beruht auf dem Namen Farní. Der frühere Straßenverlauf bleibt offen."
+      },
+      "references": [
+        "archive"
+      ],
+      "street_ids": [
+        "94498"
+      ],
+      "checked": "2026-12-06",
+      "image": null,
+      "license": null,
+      "license_url": null,
+      "access": "link",
+      "verification_level": "document_or_catalog"
+    },
+    {
+      "id": "study",
+      "year": 2013,
+      "kind": "study",
+      "title": {
+        "cs": "Soupis drobných sakrálních památek",
+        "de": "Kleine Sakraldenkmäler im Stadtgebiet"
+      },
+      "description": {
+        "cs": "Žaneta Lisá věnovala bakalářskou práci drobným nemovitým sakrálním památkám na území města. Katalogy umožňují práci dohledat i pod delší variantou názvu.",
+        "de": "Žaneta Lisá widmete ihre Bachelorarbeit den kleinen ortsfesten Sakraldenkmälern im Stadtgebiet. Die Kataloge verzeichnen auch eine längere Fassung des Titels."
+      },
+      "place": {
+        "cs": "Území města Šluknov",
+        "de": "Gemeindegebiet Šluknov"
+      },
+      "dating": {
+        "cs": "Rok bakalářské práce.",
+        "de": "Jahr der Bachelorarbeit."
+      },
+      "creator": "Žaneta Lisá · UJEP",
+      "verification": {
+        "cs": "Bibliografický záznam Theses.cz porovnán s katalogem univerzitní knihovny.",
+        "de": "Bibliografischer Eintrag in Theses.cz mit dem Hochschulkatalog abgeglichen."
+      },
+      "references": [
+        "thesis",
+        "ujep"
+      ],
+      "street_ids": [],
+      "checked": "2026-12-06",
+      "image": null,
+      "license": null,
+      "license_url": null,
+      "access": "link",
+      "verification_level": "document_or_catalog"
+    },
+    {
+      "id": "crossing",
+      "year": 2019,
+      "kind": "chronicle",
+      "title": {
+        "cs": "Přechod za knihovnou",
+        "de": "Der Übergang hinter der Bibliothek"
+      },
+      "description": {
+        "cs": "Městská kronika popisuje přechody v ulici T. G. Masaryka. Rozlišuje obnovené značení u školy a nový přechod za knihovnou, kde podle zápisu lidé chodili ze sídliště k nádraží.",
+        "de": "Die Stadtchronik beschreibt die Übergänge in der Straße T. G. Masaryka. Sie unterscheidet die erneuerte Markierung an der Schule und den neuen Übergang hinter der Bibliothek auf dem Weg vom Wohngebiet zum Bahnhof."
+      },
+      "place": {
+        "cs": "Šluknov, T. G. Masaryka",
+        "de": "Schluckenau, T. G. Masaryka"
+      },
+      "dating": {
+        "cs": "Rok popisovaný kronikou.",
+        "de": "Berichtsjahr der Chronik."
+      },
+      "creator": "Město Šluknov",
+      "verification": {
+        "cs": "Strana 17 výslovně jmenuje ulici. Mapa ukáže její dnešní průběh bez odhadu přesného místa přechodu.",
+        "de": "Seite 17 nennt die Straße ausdrücklich. Die Karte zeigt ihren heutigen Verlauf ohne geschätzte Position des Übergangs."
+      },
+      "references": [
+        "chronicle"
+      ],
+      "street_ids": [
+        "95133"
+      ],
+      "checked": "2026-12-06",
+      "image": null,
+      "license": null,
+      "license_url": null,
+      "access": "link",
+      "verification_level": "document_or_catalog"
+    }
+  ],
+  "stories": [
+    {
+      "id": "fountain-journey",
+      "image": "square",
+      "place": {
+        "cs": "Náměstí Míru / náměstí Republiky",
+        "de": "Náměstí Míru / náměstí Republiky"
+      },
+      "title": {
+        "cs": "Jedna kašna, dvě náměstí",
+        "de": "Ein Brunnen, zwei Plätze"
+      },
+      "paragraphs": {
+        "cs": [
+          "Horní pole pohlednice z roku 1895 ukazují východní a západní stranu tržiště. Kde tehdy stála kašna? Iva Jaburková ve Šluknovských novinách srovnala výřez stabilního katastru z roku 1843 se starou fotografií. Kašna stála blíž ke středu náměstí, zhruba naproti ulici ke kostelu.",
+          "Podle téhož článku ji roku 1913 přenesli na Malé náměstí. Městský přehled památek uvádí jako její někdejší adresu dnešní náměstí Republiky. V červnu 1999 se po restaurování vrátila na náměstí Míru. Na současné mapě si můžete otevřít obě náměstí. Přesné body jednotlivých umístění zůstávají neurčené."
+        ],
+        "de": [
+          "Die oberen Bildfelder der Karte von 1895 zeigen beide Seiten des Marktplatzes. Wer den damaligen Brunnenstandort sucht, findet auf einem Plan einen genaueren Hinweis. Iva Jaburková verglich in der Stadtzeitung einen Ausschnitt des stabilen Katasters von 1843 mit einer alten Fotografie. Der Brunnen stand näher an der Platzmitte, etwa gegenüber der Gasse zur Kirche.",
+          "Dem Beitrag zufolge wurde der Brunnen 1913 auf den Kleinen Platz versetzt. Die Stadt nennt den heutigen náměstí Republiky als früheren Standort. Im Juni 1999 kehrte er nach der Restaurierung auf den náměstí Míru zurück. Beide Plätze lassen sich auf der heutigen Karte öffnen. Die genauen Einzelstandorte sind noch ungeklärt."
+        ]
+      },
+      "street_ids": [
+        "94781",
+        "94790"
+      ],
+      "related": [
+        "cadastre"
+      ],
+      "references": [
+        "paper",
+        "fountain"
+      ]
+    },
+    {
+      "id": "church-and-lane",
+      "image": "church",
+      "place": {
+        "cs": "Farní / kostel sv. Václava",
+        "de": "Farní / Wenzelskirche"
+      },
+      "title": {
+        "cs": "Od věže k názvu ulice",
+        "de": "Vom Kirchturm zum Straßennamen"
+      },
+      "paragraphs": {
+        "cs": [
+          "Na pohlednici z roku 1916 je mezi střechami vidět dlouhá kostelní loď i obě věže. Na snímku ze severu z roku 2014 vystupuje nad domy hlavně věž s bání. Oba prameny odkazují na kostel sv. Václava ve Šluknově pod stejným číslem památky 36773/5-3968.",
+          "K obrazu se připojuje ještě jiný druh svědectví. V seznamu orientačních tabulek z 24. července 1945 stojí na jednom řádku Kirchsteig a Farní. Památkový katalog dnes uvádí Farní 154. Mapa tak dovede čtenáře k ulici kostela. O místě, odkud byla pořízena pohlednice, tyto dvě adresní stopy nevypovídají."
+        ],
+        "de": [
+          "Auf der Ansichtskarte von 1916 sind zwischen den Dächern das lange Kirchenschiff, der Turm und der Dachreiter zu sehen. Auf dem Foto von Norden aus dem Jahr 2014 ragt vor allem der Turm mit seiner Haube über die Häuser. Beide Quellen verweisen auf die Wenzelskirche in Schluckenau unter derselben Denkmalnummer 36773/5-3968.",
+          "Ein andersartiger Beleg kommt hinzu. In der Schilderliste vom 24. Juli 1945 stehen Kirchsteig und Farní in derselben Zeile. Das heutige Denkmalverzeichnis nennt Farní 154. So führt die Karte zur Straße der Kirche. Der Aufnahmeort der alten Ansicht lässt sich aus diesen Adressbelegen nicht bestimmen."
+        ]
+      },
+      "street_ids": [
+        "94498"
+      ],
+      "related": [
+        "signs",
+        "recent"
+      ],
+      "references": [
+        "npu",
+        "archive"
+      ]
+    }
+  ]
+}

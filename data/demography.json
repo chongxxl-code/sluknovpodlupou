@@ -1,0 +1,237 @@
+{
+  "schema_version": 2,
+  "place": {
+    "code": "562858",
+    "name_cs": "Šluknov",
+    "name_de": "Schluckenau",
+    "level": "municipality"
+  },
+  "retrieved": "2026-12-06",
+  "status": "primary_verified",
+  "census": [
+    {
+      "year": 1869,
+      "source": "census",
+      "population": 11995,
+      "houses": 1604
+    },
+    {
+      "year": 1880,
+      "source": "census",
+      "population": 12390,
+      "houses": 1791
+    },
+    {
+      "year": 1890,
+      "source": "census",
+      "population": 12527,
+      "houses": 1825
+    },
+    {
+      "year": 1900,
+      "source": "census",
+      "population": 12983,
+      "houses": 1966
+    },
+    {
+      "year": 1910,
+      "source": "census",
+      "population": 13685,
+      "houses": 2036
+    },
+    {
+      "year": 1921,
+      "source": "census",
+      "population": 12414,
+      "houses": 2110
+    },
+    {
+      "year": 1930,
+      "source": "census",
+      "population": 13479,
+      "houses": 2258
+    },
+    {
+      "year": 1950,
+      "source": "census",
+      "population": 6428,
+      "houses": 2179
+    },
+    {
+      "year": 1961,
+      "source": "census",
+      "population": 6128,
+      "houses": 1234
+    },
+    {
+      "year": 1970,
+      "source": "census",
+      "population": 5820,
+      "houses": 1173
+    },
+    {
+      "year": 1980,
+      "source": "census",
+      "population": 6204,
+      "houses": 1057
+    },
+    {
+      "year": 1991,
+      "source": "census",
+      "population": 5568,
+      "houses": 1153
+    },
+    {
+      "year": 2001,
+      "source": "census",
+      "population": 5658,
+      "houses": 1166
+    },
+    {
+      "year": 2011,
+      "source": "census",
+      "population": 5606,
+      "houses": 1256
+    },
+    {
+      "year": 2021,
+      "population": 5490,
+      "houses": 1360,
+      "source": "lex"
+    }
+  ],
+  "annual": [
+    {
+      "year": 2015,
+      "date": "2015-12-31",
+      "population": 5614,
+      "source": "annual"
+    },
+    {
+      "year": 2016,
+      "date": "2016-12-31",
+      "population": 5611,
+      "source": "annual"
+    },
+    {
+      "year": 2017,
+      "date": "2017-12-31",
+      "population": 5563,
+      "source": "annual"
+    },
+    {
+      "year": 2018,
+      "date": "2018-12-31",
+      "population": 5615,
+      "source": "annual"
+    },
+    {
+      "year": 2019,
+      "date": "2019-12-31",
+      "population": 5653,
+      "source": "annual"
+    },
+    {
+      "year": 2020,
+      "date": "2020-12-31",
+      "population": 5727,
+      "source": "annual"
+    },
+    {
+      "year": 2021,
+      "date": "2021-12-31",
+      "population": 5721,
+      "source": "annual"
+    },
+    {
+      "year": 2022,
+      "date": "2022-12-31",
+      "population": 5744,
+      "source": "annual"
+    },
+    {
+      "year": 2023,
+      "date": "2023-12-31",
+      "population": 5698,
+      "source": "annual"
+    },
+    {
+      "year": 2024,
+      "date": "2024-12-31",
+      "population": 5629,
+      "source": "annual"
+    },
+    {
+      "year": 2025,
+      "date": "2025-12-31",
+      "population": 5569,
+      "source": "annual"
+    }
+  ],
+  "movement": [
+    {
+      "births": 89,
+      "deaths": 92,
+      "arrivals": 296,
+      "departures": 219,
+      "year": 2020,
+      "source": "annual"
+    },
+    {
+      "births": 62,
+      "deaths": 92,
+      "arrivals": 335,
+      "departures": 181,
+      "year": 2021,
+      "source": "annual"
+    },
+    {
+      "births": 68,
+      "deaths": 85,
+      "arrivals": 266,
+      "departures": 226,
+      "year": 2022,
+      "source": "annual"
+    },
+    {
+      "births": 57,
+      "deaths": 57,
+      "arrivals": 193,
+      "departures": 239,
+      "year": 2023,
+      "source": "annual"
+    },
+    {
+      "births": 45,
+      "deaths": 78,
+      "arrivals": 158,
+      "departures": 194,
+      "year": 2024,
+      "source": "annual"
+    },
+    {
+      "births": 48,
+      "deaths": 79,
+      "arrivals": 158,
+      "departures": 187,
+      "year": 2025,
+      "source": "annual"
+    }
+  ],
+  "age": {
+    "source": "age",
+    "date": "2025-12-31",
+    "children_pct": 17.8,
+    "working_age_pct": 61.6,
+    "senior_pct": 20.6,
+    "mean": 41.7
+  },
+  "verified_snapshot": {
+    "date": "2025-01-01",
+    "population": 5629,
+    "mean_age": 41.4,
+    "men": 2846,
+    "women": 2783,
+    "source": "jan"
+  }
+}

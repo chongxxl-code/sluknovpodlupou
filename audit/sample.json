@@ -1,0 +1,203 @@
+[
+  {
+    "stratum": "population-562858",
+    "url": "https://csu.gov.cz/docs/107516/5d42e436-9eae-4818-8b44-d3f5f199c66f/cz0421.xlsx",
+    "sha256": "0b8c1b198b54b1c8fa35d5a2a92b3a081622348c9fd62d46e6b33aef17634132",
+    "checks": [
+      {
+        "locator": "562858 / 1993",
+        "original": 5573,
+        "atlas": 5573,
+        "match": true
+      },
+      {
+        "locator": "562858 / 2023",
+        "original": 5698,
+        "atlas": 5698,
+        "match": true
+      },
+      {
+        "locator": "562858 / 1990",
+        "original": 5679,
+        "atlas": 5679,
+        "match": true
+      }
+    ]
+  },
+  {
+    "stratum": "population-562777",
+    "url": "https://csu.gov.cz/docs/107516/5d42e436-9eae-4818-8b44-d3f5f199c66f/cz0421.xlsx",
+    "sha256": "0b8c1b198b54b1c8fa35d5a2a92b3a081622348c9fd62d46e6b33aef17634132",
+    "checks": [
+      {
+        "locator": "562777 / 2003",
+        "original": 11101,
+        "atlas": 11101,
+        "match": true
+      },
+      {
+        "locator": "562777 / 2015",
+        "original": 11179,
+        "atlas": 11179,
+        "match": true
+      },
+      {
+        "locator": "562777 / 2011",
+        "original": 11171,
+        "atlas": 11171,
+        "match": true
+      }
+    ]
+  },
+  {
+    "stratum": "population-14626350",
+    "url": "https://www.bevoelkerungsmonitor.sachsen.de/download/RBV%20Gemeinden/rbv_gemeinde_neusalza-spremberg-stadt.xlsx",
+    "sha256": "dceabffe52c4290cecb3d755e148ca0fa457d6e698d5a1b58de89639286991f7",
+    "checks": [
+      {
+        "locator": "14626350 / 2009",
+        "original": 3691,
+        "atlas": 3691,
+        "match": true
+      },
+      {
+        "locator": "14626350 / 2021",
+        "original": 3211,
+        "atlas": 3211,
+        "match": true
+      },
+      {
+        "locator": "14626350 / 1994",
+        "original": 4365,
+        "atlas": 4365,
+        "match": true
+      }
+    ]
+  },
+  {
+    "stratum": "population-14625560",
+    "url": "https://www.bevoelkerungsmonitor.sachsen.de/download/RBV%20Gemeinden/rbv_gemeinde_sohland-an-der-spree.xlsx",
+    "sha256": "6f055f3b01628e305799484379e0b59eb226fcc98eb013a2836f0d06310fea3c",
+    "checks": [
+      {
+        "locator": "14625560 / 2017",
+        "original": 6769,
+        "atlas": 6769,
+        "match": true
+      },
+      {
+        "locator": "14625560 / 2003",
+        "original": 7778,
+        "atlas": 7778,
+        "match": true
+      },
+      {
+        "locator": "14625560 / 2014",
+        "original": 6864,
+        "atlas": 6864,
+        "match": true
+      }
+    ]
+  },
+  {
+    "stratum": "Šluknov SRA",
+    "url": "https://opendata.chmi.cz/meteorology/climate/historical_csv/data/daily/precipitation/dly-0-203-0-11501049001-SRA.csv",
+    "sha256": "d57fab396748c39ae81f2285056d8c77f2517d8e7bdbc7cc6a3a71153fa87234",
+    "checks": [
+      {
+        "locator": "1907 rain",
+        "original": 879.6,
+        "atlas": 879.6,
+        "match": true
+      },
+      {
+        "locator": "1962 rain",
+        "original": 760.7,
+        "atlas": 760.7,
+        "match": true
+      }
+    ]
+  },
+  {
+    "stratum": "Varnsdorf TMI",
+    "url": "https://opendata.chmi.cz/meteorology/climate/historical_csv/data/daily/temperature/dly-0-203-0-11551-TMI.csv",
+    "sha256": "626ac6eebef965c43962ddcae6fa840ac4a4254ede5296b51055555227fc57a4",
+    "checks": [
+      {
+        "locator": "1973 frost",
+        "original": 127,
+        "atlas": 127,
+        "match": true
+      },
+      {
+        "locator": "1992 frost",
+        "original": 105,
+        "atlas": 105,
+        "match": true
+      }
+    ]
+  },
+  {
+    "stratum": "MONITOR 2023",
+    "url": "https://monitor.statnipokladna.gov.cz/api/ucetni-jednotka/00261688/monitoring?obdobi=2312",
+    "sha256": "c308b752fbadebc4605d920730b281e1f5aa09448945912e2f2f1f62c1f97edf",
+    "checks": [
+      {
+        "locator": "u16 / 1 000 000",
+        "original": 8.826178109999999,
+        "atlas": 8.826178109999999,
+        "match": true
+      }
+    ]
+  },
+  {
+    "stratum": "rent 2024",
+    "url": "https://mf.gov.cz/assets/attachments/2024-11-15_Cenova-mapa.xlsx",
+    "sha256": "fc84a9b9d2d1e704027dc7f4b3bc9a612ac06d4119cd5814d2dc0dd82869ef1c",
+    "checks": [
+      {
+        "locator": "2024 VK2 rent",
+        "original": 157,
+        "atlas": 157,
+        "match": true
+      },
+      {
+        "locator": "2024 VK2 lower",
+        "original": 135,
+        "atlas": 135,
+        "match": true
+      },
+      {
+        "locator": "2024 VK2 upper",
+        "original": 167,
+        "atlas": 167,
+        "match": true
+      }
+    ]
+  },
+  {
+    "stratum": "streets",
+    "url": "https://ags.cuzk.gov.cz/arcgis/rest/services/RUIAN/MapServer/4/query?where=obec%3D562858&outFields=kod%2Cnazev&returnGeometry=true&outSR=4326&f=geojson",
+    "sha256": "385a65144ce8955cc1e2251c6888e39e0e2968aab5144ae23384aaf850882e98",
+    "checks": [
+      {
+        "locator": "95133",
+        "original": "T. G. Masaryka",
+        "atlas": "T. G. Masaryka",
+        "match": true
+      },
+      {
+        "locator": "94544",
+        "original": "Haléřova",
+        "atlas": "Haléřova",
+        "match": true
+      },
+      {
+        "locator": "94412",
+        "original": "Bezručova",
+        "atlas": "Bezručova",
+        "match": true
+      }
+    ]
+  }
+]

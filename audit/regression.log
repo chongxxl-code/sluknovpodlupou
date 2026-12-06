@@ -1,0 +1,11 @@
+PASS: 245 annual observations, 7 territorial identities, national and LAU totals, age groups, 6 pairs x 2 languages x 3 widths, keyboard map, source links, offline.
+PASS: thresholds, leap year, missing days, extrema, offline desktop/mobile CZ/DE, climate, demography and street registry
+Validated and built public/index.html
+PASS: identical rebuild, census and year-end tables, 2021 break, PDF cross-checks, register identity, historical locators, ten ČHMÚ checksums, CZ/DE sources
+PASS: 25 series, RES / MOS, FIN / MONITOR, census, MPSV, rent intervals, sectors and real transport geometry. All series in Czech and German at 1280, 390 and 320 px; offline, keyboard, chart, links, missing values.
+PASS: interior month, trailing month and loss of valid climate days rejected
+PASS: complete offline geometry, refresh, failed and partial service responses, history, zoom, reset, layer toggle, search, CZ/DE at 390 and 1280 px
+PASS: offline gallery and zoom, all catalog records, rights and sources, chronological order, essays, dated comparison, bidirectional map links, Czech/German, 1280/390/320 px, no external requests
+Validated and built public/index.html
+Built dist/index.html and content-addressed WebP files
+PASS: offline file and hosted build, keyboard, dialog focus, bilingual cross-links, correction download, mobile widths, no third-party requests

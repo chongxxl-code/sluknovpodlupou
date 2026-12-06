@@ -1,0 +1,1115 @@
+{
+  "https://csu.gov.cz/docs/107516/0c242a34-ca97-0209-581f-dde18a20a25f/170240-17data.zip": [
+    200,
+    "application/zip",
+    [
+      "csu.json",
+      "sources.json"
+    ]
+  ],
+  "https://csu.gov.cz/podminky_pro_vyuzivani_a_dalsi_zverejnovani_statistickych_udaju_csu": [
+    200,
+    "text/html",
+    [
+      "economy.py",
+      "sources.json"
+    ]
+  ],
+  "https://csu.gov.cz/docs/107508/b66d008f-cc3e-c40e-55f6-bc73ba1e73e6/17200124k5_06.xlsx?version=1.0": [
+    200,
+    "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    [
+      "csu.json",
+      "sources.json"
+    ]
+  ],
+  "https://csu.gov.cz/docs/107516/5d42e436-9eae-4818-8b44-d3f5f199c66f/cz0421.xlsx": [
+    200,
+    "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    [
+      "border.json",
+      "csu.json",
+      "sources.json"
+    ]
+  ],
+  "https://data.csu.gov.cz/opendata/sady/OBY02F/distribuce/csv": [
+    200,
+    "text/csv",
+    [
+      "csu.json",
+      "sources.json"
+    ]
+  ],
+  "https://csu.gov.cz/docs/107855/30643a86-9bb2-a6ec-0134-44a01baadb33/obyvUK1_1_2025.pdf?version=1.0": [
+    200,
+    "application/pdf",
+    [
+      "csu.json",
+      "sources.json"
+    ]
+  ],
+  "https://csu.gov.cz/docs/107855/ff14a54d-bafe-6e90-fc43-b3d0528ad5fa/mesta_ulk_2024.pdf?version=1.0": [
+    200,
+    "application/pdf",
+    [
+      "csu.json",
+      "sources.json"
+    ]
+  ],
+  "https://csu.gov.cz/pocet-obyvatel-a-domu-podle-vysledku-scitani-od-roku-1869-poznamky": [
+    200,
+    "text/html",
+    [
+      "sources.json"
+    ]
+  ],
+  "https://ags.cuzk.gov.cz/arcgis/rest/services/RUIAN/MapServer/4/query?where=obec%3D562858&outFields=kod%2Cnazev&returnGeometry=true&outSR=4326&f=geojson": [
+    200,
+    "application/geo+json",
+    [
+      "ruian.json",
+      "sources.json"
+    ]
+  ],
+  "https://cuzk.gov.cz/Uvod/Produkty-a-sluzby/Otevrena-data/Otevrena-data-zakladni-informace.aspx": [
+    200,
+    "text/html",
+    [
+      "sources.json"
+    ]
+  ],
+  "https://ags.cuzk.gov.cz/arcgis/rest/services/RUIAN/MapServer/11/query?where=obec%3D562858&outFields=kod%2Cnazev&returnGeometry=true&outSR=4326&f=geojson": [
+    200,
+    "application/geo+json",
+    [
+      "ruian.json",
+      "sources.json"
+    ]
+  ],
+  "https://ags.cuzk.gov.cz/arcgis/rest/services/RUIAN/MapServer/12/query?where=kod%3D562858&outFields=kod%2Cnazev&returnGeometry=true&outSR=4326&f=geojson": [
+    200,
+    "application/geo+json",
+    [
+      "ruian.json",
+      "sources.json"
+    ]
+  ],
+  "https://www.mestosluknov.cz/gallery/clanky12013/sn0820.pdf": [
+    200,
+    "application/pdf",
+    [
+      "memory.json",
+      "sources.json",
+      "template.html"
+    ]
+  ],
+  "https://opendata.chmi.cz/meteorology/climate/historical_csv/": [
+    200,
+    "text/html",
+    [
+      "sources.json"
+    ]
+  ],
+  "https://www.chmi.cz/-/jak-mohu-pou%C5%BE%C3%ADvat-otev%C5%99en%C3%A1-data-%C4%8Dhm%C3%BA-": [
+    200,
+    "text/html",
+    [
+      "sources.json"
+    ]
+  ],
+  "https://www.bevoelkerungsmonitor.sachsen.de/gemeinden.html": [
+    200,
+    "text/html",
+    [
+      "sources.json"
+    ]
+  ],
+  "https://www.statistik.sachsen.de/html/impressum.html": [
+    200,
+    "text/html",
+    [
+      "sources.json"
+    ]
+  ],
+  "https://www.statistik.sachsen.de/html/saechsische-kommunalindikatoren.html": [
+    200,
+    "text/html",
+    [
+      "sources.json"
+    ]
+  ],
+  "https://ec.europa.eu/eurostat/web/nuts/local-administrative-units": [
+    200,
+    "text/html",
+    [
+      "sources.json"
+    ]
+  ],
+  "https://ec.europa.eu/eurostat/help/copyright-notice": [
+    200,
+    "text/html",
+    [
+      "sources.json"
+    ]
+  ],
+  "https://www.geonames.org/export/": [
+    200,
+    "text/html",
+    [
+      "sources.json"
+    ]
+  ],
+  "https://creativecommons.org/licenses/by/4.0/": [
+    200,
+    "text/html",
+    [
+      "climate.js",
+      "sources.json"
+    ]
+  ],
+  "https://pamatkovykatalog.cz/pravni-ochrana/kostel-sv-vaclava-148654": [
+    200,
+    "text/html",
+    [
+      "memory.json"
+    ]
+  ],
+  "https://www.sluknov.cz/mesto/pamatky/kamenna-empirova-kasna": [
+    200,
+    "text/html",
+    [
+      "memory.json"
+    ]
+  ],
+  "https://www.mestosluknov.cz/gallery/clanky10146/sn0814.pdf": [
+    200,
+    "application/pdf",
+    [
+      "memory.json"
+    ]
+  ],
+  "https://katalog.soalitomerice.cz/Record/SOA.49009": [
+    200,
+    "text/html",
+    [
+      "memory.json"
+    ]
+  ],
+  "https://books.google.com/books?id=B8qS36PXajgC": [
+    204,
+    "text/html",
+    [
+      "memory.json"
+    ]
+  ],
+  "https://katalog.slub-dresden.de/id/0-1323723668": [
+    200,
+    "text/html",
+    [
+      "memory.json"
+    ]
+  ],
+  "https://theses.cz/id/sgofhz/": [
+    200,
+    "text/html",
+    [
+      "memory.json"
+    ]
+  ],
+  "https://arl.ujep.cz/arl-ujep-repo/en/detail-ujep_us_cat-0181350-Dokumentace-drobnych-nemovitych-sakralnich-pamatek-na-uzemi-mesta-sluknov/": [
+    "HTTP Error 404: Not Found",
+    "",
+    [
+      "memory.json"
+    ]
+  ],
+  "https://www.mestosluknov.cz/gallery/clanky10575/kronika_mesta_sluknov_-_zapis_za_rok_2019.pdf": [
+    200,
+    "application/pdf",
+    [
+      "memory.json"
+    ]
+  ],
+  "https://commons.wikimedia.org/wiki/File:09473-Schluckenau-1908-Blick_auf_Schluckenau-Br%C3%BCck_%26_Sohn_Kunstverlag.jpg": [
+    200,
+    "text/html",
+    [
+      "memory-rights.json",
+      "memory.json"
+    ]
+  ],
+  "https://commons.wikimedia.org/wiki/File:Sluknov_1895.jpg": [
+    200,
+    "text/html",
+    [
+      "memory-rights.json",
+      "memory.json"
+    ]
+  ],
+  "https://commons.wikimedia.org/wiki/File:Schluckenau-Karte.jpg": [
+    200,
+    "text/html",
+    [
+      "memory-rights.json",
+      "memory.json"
+    ]
+  ],
+  "https://commons.wikimedia.org/wiki/File:07171-Kaiserswalde-1906-Gru%C3%9F_vom_Fliegelberg-Br%C3%BCck_%26_Sohn_Kunstverlag.jpg": [
+    200,
+    "text/html",
+    [
+      "memory-rights.json",
+      "memory.json"
+    ]
+  ],
+  "https://commons.wikimedia.org/wiki/File:Schluckenau_(CZ),_Tschechien_-_Bahnhofstra%C3%9Fe_(Zeno_Ansichtskarten).jpg": [
+    200,
+    "text/html",
+    [
+      "memory-rights.json",
+      "memory.json"
+    ]
+  ],
+  "https://commons.wikimedia.org/wiki/File:Sluknov_Vaclav_1916.jpg": [
+    200,
+    "text/html",
+    [
+      "memory-rights.json",
+      "memory.json"
+    ]
+  ],
+  "https://commons.wikimedia.org/wiki/File:%C5%A0luknov_-_kostel_sv._V%C3%A1clava_od_severu.JPG": [
+    200,
+    "text/html",
+    [
+      "memory-rights.json",
+      "memory.json"
+    ]
+  ],
+  "https://upload.wikimedia.org/wikipedia/commons/6/6b/09473-Schluckenau-1908-Blick_auf_Schluckenau-Br%C3%BCck_%26_Sohn_Kunstverlag.jpg": [
+    200,
+    "image/jpeg",
+    [
+      "memory.json"
+    ]
+  ],
+  "https://creativecommons.org/publicdomain/zero/1.0/deed.en": [
+    200,
+    "text/html",
+    [
+      "memory.json"
+    ]
+  ],
+  "https://upload.wikimedia.org/wikipedia/commons/0/04/Sluknov_1895.jpg": [
+    200,
+    "image/jpeg",
+    [
+      "memory.json"
+    ]
+  ],
+  "https://creativecommons.org/publicdomain/mark/1.0/": [
+    200,
+    "text/html",
+    [
+      "memory.json"
+    ]
+  ],
+  "https://upload.wikimedia.org/wikipedia/commons/f/fe/Schluckenau-Karte.jpg": [
+    200,
+    "image/jpeg",
+    [
+      "memory.json"
+    ]
+  ],
+  "https://creativecommons.org/licenses/by-sa/4.0": [
+    200,
+    "text/html",
+    [
+      "memory-rights.json",
+      "memory.json"
+    ]
+  ],
+  "https://upload.wikimedia.org/wikipedia/commons/5/53/07171-Kaiserswalde-1906-Gru%C3%9F_vom_Fliegelberg-Br%C3%BCck_%26_Sohn_Kunstverlag.jpg": [
+    200,
+    "image/jpeg",
+    [
+      "memory.json"
+    ]
+  ],
+  "https://upload.wikimedia.org/wikipedia/commons/9/99/Schluckenau_%28CZ%29%2C_Tschechien_-_Bahnhofstra%C3%9Fe_%28Zeno_Ansichtskarten%29.jpg": [
+    200,
+    "image/jpeg",
+    [
+      "memory.json"
+    ]
+  ],
+  "https://upload.wikimedia.org/wikipedia/commons/3/3d/Sluknov_Vaclav_1916.jpg": [
+    200,
+    "image/jpeg",
+    [
+      "memory.json"
+    ]
+  ],
+  "https://upload.wikimedia.org/wikipedia/commons/2/23/%C5%A0luknov_-_kostel_sv._V%C3%A1clava_od_severu.JPG": [
+    200,
+    "image/jpeg",
+    [
+      "memory.json"
+    ]
+  ],
+  "https://ec.europa.eu/eurostat/documents/345175/501971/EU-28-LAU-2018-NUTS-2016.xlsx": [
+    200,
+    "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    [
+      "border.json",
+      "lau-files.json"
+    ]
+  ],
+  "https://ec.europa.eu/eurostat/documents/345175/501971/EU-28-LAU-2019-NUTS-2016.xlsx": [
+    200,
+    "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    [
+      "border.json",
+      "lau-files.json"
+    ]
+  ],
+  "https://ec.europa.eu/eurostat/documents/345175/501971/EU-27-LAU-2020-NUTS-2021-NUTS-2016.xlsx": [
+    200,
+    "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    [
+      "border.json",
+      "lau-files.json"
+    ]
+  ],
+  "https://ec.europa.eu/eurostat/documents/345175/501971/EU-27-LAU-2021-NUTS-2021.xlsx": [
+    200,
+    "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    [
+      "border.json",
+      "lau-files.json"
+    ]
+  ],
+  "https://ec.europa.eu/eurostat/documents/345175/501971/EU-27-LAU-2022-NUTS-2021.xlsx": [
+    200,
+    "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    [
+      "border.json",
+      "lau-files.json"
+    ]
+  ],
+  "https://ec.europa.eu/eurostat/documents/345175/501971/EU-27-LAU-2023-NUTS-2021.xlsx/40820469-1dad-6ec5-2318-46ea2993a1cf?t=1708527769154": [
+    200,
+    "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    [
+      "border.json",
+      "lau-files.json"
+    ]
+  ],
+  "https://ec.europa.eu/eurostat/documents/345175/501971/EU-27-LAU-2024-NUTS-2024.xlsx/12971f56-c035-dbab-4d9f-ff1dcc617bb3?t=1737036272863": [
+    200,
+    "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    [
+      "border.json",
+      "lau-files.json"
+    ]
+  ],
+  "https://ec.europa.eu/eurostat/documents/345175/501971/EU-27-LAU-2025-NUTS-2024.xlsx/574c9e4a-2dae-99fe-5510-3fd18d8e90c2?t=1771601900130": [
+    200,
+    "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    [
+      "border.json",
+      "lau-files.json"
+    ]
+  ],
+  "https://download.geonames.org/export/dump/cities500.zip": [
+    200,
+    "application/zip",
+    [
+      "border.json"
+    ]
+  ],
+  "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2024.csv": [
+    200,
+    "text/csv",
+    [
+      "border.json",
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://www.statistik.sachsen.de/download/regional/statistik-sachsen_ski_14625560.pdf": [
+    200,
+    "application/pdf",
+    [
+      "border.json"
+    ]
+  ],
+  "https://www.statistik.sachsen.de/download/regional/statistik-sachsen_ski_14626410.pdf": [
+    200,
+    "application/pdf",
+    [
+      "border.json"
+    ]
+  ],
+  "https://www.statistik.sachsen.de/download/regional/statistik-sachsen_ski_14626350.pdf": [
+    200,
+    "application/pdf",
+    [
+      "border.json"
+    ]
+  ],
+  "https://www.statistik.sachsen.de/download/regional/statistik-sachsen_ski_14626085.pdf": [
+    200,
+    "application/pdf",
+    [
+      "border.json"
+    ]
+  ],
+  "https://www.bevoelkerungsmonitor.sachsen.de/download/RBV%20Gemeinden/rbv_gemeinde_sohland-an-der-spree.xlsx": [
+    200,
+    "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    [
+      "border.json"
+    ]
+  ],
+  "https://www.bevoelkerungsmonitor.sachsen.de/download/RBV%20Gemeinden/rbv_gemeinde_ebersbach-neugersdorf-stadt.xlsx": [
+    200,
+    "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    [
+      "border.json"
+    ]
+  ],
+  "https://www.bevoelkerungsmonitor.sachsen.de/download/RBV%20Gemeinden/rbv_gemeinde_neusalza-spremberg-stadt.xlsx": [
+    200,
+    "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    [
+      "border.json"
+    ]
+  ],
+  "https://www.bevoelkerungsmonitor.sachsen.de/download/RBV%20Gemeinden/rbv_gemeinde_oppach.xlsx": [
+    200,
+    "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    [
+      "border.json"
+    ]
+  ],
+  "https://ags.cuzk.gov.cz/arcgis/rest/services/RUIAN/MapServer/19/query?where=1%3D1&outFields=kod%2Cnazev&returnGeometry=true&outSR=4326&maxAllowableOffset=0.0001&geometryPrecision=5&f=geojson": [
+    200,
+    "application/geo+json",
+    [
+      "border.json"
+    ]
+  ],
+  "https://mf.gov.cz/assets/attachments/2019-11-15_Cenova-mapa.xlsx": [
+    200,
+    "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://mf.gov.cz/assets/attachments/2020-11-15_Cenova-mapa.xlsx": [
+    200,
+    "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://mf.gov.cz/assets/attachments/2021-11-15_Cenova-mapa.xlsx": [
+    200,
+    "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://mf.gov.cz/assets/attachments/2022-11-15_Cenova-mapa.xlsx": [
+    200,
+    "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://mf.gov.cz/assets/attachments/2023-11-15_Cenova-mapa.xlsx": [
+    200,
+    "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://mf.gov.cz/assets/attachments/2024-11-15_Cenova-mapa.xlsx": [
+    200,
+    "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://mf.gov.cz/assets/attachments/2025-11-15_Cenova-mapa_v02.xlsx": [
+    200,
+    "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://mf.gov.cz/assets/attachments/2026-11-15_Cenova-mapa.xlsx": [
+    200,
+    "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://data.csu.gov.cz/opendata/sady/RES02QNACEOBCE/distribuce/csv": [
+    200,
+    "text/csv",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://data.csu.gov.cz/opendata/sady/RES03QOBCE/distribuce/csv": [
+    200,
+    "text/csv",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://www.mestosluknov.cz/gallery/clanky15445/zaverecny_ucet.pdf": [
+    200,
+    "application/pdf",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://www.mestosluknov.cz/gallery/clanky15941/zaverecny_ucet.pdf": [
+    200,
+    "application/pdf",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/00261688": [
+    200,
+    "application/json",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://tabule.portabo.cz/api/v1-tabule/cis/GetStations": [
+    200,
+    "application/json",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_ukaz.csv": [
+    200,
+    "text/csv",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://monitor.statnipokladna.gov.cz/api/ucetni-jednotka/00261688/monitoring?obdobi=2212": [
+    200,
+    "application/json",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://monitor.statnipokladna.gov.cz/api/ucetni-jednotka/00261688/monitoring?obdobi=2312": [
+    200,
+    "application/json",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://monitor.statnipokladna.gov.cz/api/ucetni-jednotka/00261688/monitoring?obdobi=2412": [
+    200,
+    "application/json",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://monitor.statnipokladna.gov.cz/api/ucetni-jednotka/00261688/monitoring?obdobi=2512": [
+    200,
+    "application/json",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://csu.gov.cz/produkty/databaze-mos-otevrena-data": [
+    200,
+    "text/html",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2000.csv": [
+    200,
+    "text/csv",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2001.csv": [
+    200,
+    "text/csv",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2002.csv": [
+    200,
+    "text/csv",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2003.csv": [
+    200,
+    "text/csv",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2004.csv": [
+    200,
+    "text/csv",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2005.csv": [
+    200,
+    "text/csv",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2006.csv": [
+    200,
+    "text/csv",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2007.csv": [
+    200,
+    "text/csv",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2008.csv": [
+    200,
+    "text/csv",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2009.csv": [
+    200,
+    "text/csv",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2010.csv": [
+    200,
+    "text/csv",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2011.csv": [
+    200,
+    "text/csv",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2012.csv": [
+    200,
+    "text/csv",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2013.csv": [
+    200,
+    "text/csv",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2014.csv": [
+    200,
+    "text/csv",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2015.csv": [
+    200,
+    "text/csv",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2016.csv": [
+    200,
+    "text/csv",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2017.csv": [
+    200,
+    "text/csv",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2018.csv": [
+    200,
+    "text/csv",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2019.csv": [
+    200,
+    "text/csv",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2020.csv": [
+    200,
+    "text/csv",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2021.csv": [
+    200,
+    "text/csv",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2022.csv": [
+    200,
+    "text/csv",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2023.csv": [
+    200,
+    "text/csv",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2025.csv": [
+    200,
+    "text/csv",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://data.mpsv.cz/portal/api/reports/by-table/evid_pno_adresa_agr_frz_odata/data/csv?fileName=podil_nezamestnanych_osob_trvala_kontaktni_adresa_data&unbounded=true": [
+    200,
+    "text/csv",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://data.mpsv.cz/portal/api/reports/by-table/evid_pno_adresa_agr_frz_odata/schema/csv?fileName=podil_nezamestnanych_osob_trvala_kontaktni_adresa_metadata": [
+    200,
+    "text/csv",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://mf.gov.cz/cs/rozpoctova-politika/podpora-projektoveho-rizeni/cenova-mapa/cenova-mapa-infografika": [
+    200,
+    "text/html",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://jr.kr-ustecky.cz/PortalJR_DATA/928/20251214/U28Mn-251214-%282265_92%29z.pdf": [
+    200,
+    "application/pdf",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "https://data.mpsv.cz/od/soubory/nezamestnanost-v-obcich/nezamestnanost-v-obcich-12-2024.json": [
+    200,
+    "application/json",
+    [
+      "economy.json",
+      "economy.py"
+    ]
+  ],
+  "http://creativecommons.org/publicdomain/zero/1.0/deed.en": [
+    200,
+    "text/html",
+    [
+      "memory-rights.json"
+    ]
+  ],
+  "https://opendata.chmi.cz/meteorology/climate/historical_csv/data/daily/precipitation/dly-0-203-0-11501049001-SRA.csv": [
+    200,
+    "application/octet-stream",
+    [
+      "climate"
+    ]
+  ],
+  "https://opendata.chmi.cz/meteorology/climate/historical_csv/data/daily/temperature/dly-0-203-0-11501049001-T.csv": [
+    200,
+    "application/octet-stream",
+    [
+      "climate"
+    ]
+  ],
+  "https://opendata.chmi.cz/meteorology/climate/historical_csv/data/daily/temperature/dly-0-203-0-11501049001-TMI.csv": [
+    200,
+    "application/octet-stream",
+    [
+      "climate"
+    ]
+  ],
+  "https://opendata.chmi.cz/meteorology/climate/historical_csv/data/daily/temperature/dly-0-203-0-11501049001-TMA.csv": [
+    200,
+    "application/octet-stream",
+    [
+      "climate"
+    ]
+  ],
+  "https://opendata.chmi.cz/meteorology/climate/historical_csv/data/daily/temperature/dly-0-203-0-11551-T.csv": [
+    200,
+    "application/octet-stream",
+    [
+      "climate"
+    ]
+  ],
+  "https://opendata.chmi.cz/meteorology/climate/historical_csv/data/daily/temperature/dly-0-203-0-11551-TMI.csv": [
+    200,
+    "application/octet-stream",
+    [
+      "climate"
+    ]
+  ],
+  "https://opendata.chmi.cz/meteorology/climate/historical_csv/data/daily/temperature/dly-0-203-0-11551-TMA.csv": [
+    200,
+    "application/octet-stream",
+    [
+      "climate"
+    ]
+  ],
+  "https://opendata.chmi.cz/meteorology/climate/historical_csv/metadata/meta1.csv": [
+    200,
+    "application/octet-stream",
+    [
+      "climate"
+    ]
+  ],
+  "https://opendata.chmi.cz/meteorology/climate/historical_csv/metadata/meta3.csv": [
+    200,
+    "application/octet-stream",
+    [
+      "climate"
+    ]
+  ],
+  "https://opendata.chmi.cz/meteorology/climate/historical_csv/metadata/meta4.csv": [
+    200,
+    "application/octet-stream",
+    [
+      "climate"
+    ]
+  ],
+  "https://csu.gov.cz/databaze-mos-otevrena-data-dokumentace": [
+    200,
+    "text/html",
+    [
+      "economy.py"
+    ]
+  ],
+  "https://data.csu.gov.cz/datastat/info/SADA/RES03QOBCE": [
+    200,
+    "text/html",
+    [
+      "economy.py"
+    ]
+  ],
+  "https://data.csu.gov.cz/datastat/info/SADA/RES02QNACEOBCE": [
+    200,
+    "text/html",
+    [
+      "economy.py"
+    ]
+  ],
+  "https://data.mpsv.cz/portal/sestavy/statistiky/trh-prace/nezamestnanost/statistiky-nezamestnanosti": [
+    200,
+    "text/html",
+    [
+      "economy.py"
+    ]
+  ],
+  "https://data.mpsv.cz/web/data/podminky-uziti": [
+    200,
+    "text/html",
+    [
+      "economy.py"
+    ]
+  ],
+  "https://monitor.statnipokladna.gov.cz/ucetni-jednotka/00261688/monitoring": [
+    200,
+    "text/html",
+    [
+      "economy.py"
+    ]
+  ],
+  "https://monitor.statnipokladna.gov.cz/datovy-katalog/licence": [
+    200,
+    "text/html",
+    [
+      "economy.py"
+    ]
+  ],
+  "https://data.gov.cz/datov%C3%A1-sada?iri=https%3A%2F%2Fdata.gov.cz%2Fzdroj%2Fdatov%C3%A9-sady%2F70892156%2F1fdd8e72bedfc2cf53c322f799937ef3": [
+    200,
+    "text/html",
+    [
+      "economy.py"
+    ]
+  ],
+  "https://jr.kr-ustecky.cz/": [
+    200,
+    "text/html",
+    [
+      "economy.py"
+    ]
+  ],
+  "https://ags.cuzk.gov.cz/arcgis/rest/services/RUIAN/MapServer": [
+    200,
+    "text/html",
+    [
+      "map.html",
+      "map.js"
+    ]
+  ],
+  "https://vdp.cuzk.gov.cz/vdp/ruian/ulice/": [
+    200,
+    "text/html",
+    [
+      "map.js",
+      "template.html"
+    ]
+  ],
+  "https://opendata.chmi.cz/meteorology/climate/historical_csv/data/daily/": [
+    200,
+    "text/html",
+    [
+      "climate.js"
+    ]
+  ],
+  "https://www.sn-cz2027.eu/cz/projekty/priorita-3-vzdelavani-celozivotni-vzdelavani-kultura-a-cestovni-ruch/100736634_fukovsky-vybezek": [
+    "HTTP Error 429: Too Many Requests",
+    "",
+    [
+      "border.js"
+    ]
+  ],
+  "https://www.varnsdorf.cz/files/hs/hs_2014-16.pdf": [
+    200,
+    "application/pdf",
+    [
+      "border.js"
+    ]
+  ],
+  "https://www.sn-cz2027.eu/data/downloads/files/259.pdf": [
+    200,
+    "application/pdf",
+    [
+      "border.js"
+    ]
+  ],
+  "https://www.laenderbahn.com/trilex/streckennetz/re2-rb61-dresden-zittau-liberec/": [
+    200,
+    "text/html",
+    [
+      "border.js"
+    ]
+  ],
+  "https://ags.cuzk.cz/geoprohlizec/": [
+    200,
+    "text/html",
+    [
+      "map.html"
+    ]
+  ],
+  "https://vdp.cuzk.gov.cz/vdp/ruian/obce/562858": [
+    200,
+    "text/html",
+    [
+      "template.html"
+    ]
+  ],
+  "https://vdp.cuzk.gov.cz/vdp/ruian/castiobce/": [
+    200,
+    "text/html",
+    [
+      "template.html"
+    ]
+  ]
+}

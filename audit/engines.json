@@ -1,0 +1,50 @@
+[
+  {
+    "engine": "chromium",
+    "version": "143.0.7499.0",
+    "width": 320,
+    "lang": "de",
+    "domContentLoadedMs": 171,
+    "errors": []
+  },
+  {
+    "engine": "chromium",
+    "version": "143.0.7499.0",
+    "width": 1280,
+    "lang": "cs",
+    "domContentLoadedMs": 98,
+    "errors": []
+  },
+  {
+    "engine": "firefox",
+    "version": "153.0",
+    "width": 320,
+    "lang": "de",
+    "domContentLoadedMs": 202,
+    "errors": []
+  },
+  {
+    "engine": "firefox",
+    "version": "153.0",
+    "width": 1280,
+    "lang": "cs",
+    "domContentLoadedMs": 142,
+    "errors": []
+  },
+  {
+    "engine": "webkit",
+    "version": "26.5",
+    "width": 320,
+    "lang": "de",
+    "domContentLoadedMs": 288,
+    "errors": []
+  },
+  {
+    "engine": "webkit",
+    "version": "26.5",
+    "width": 1280,
+    "lang": "cs",
+    "domContentLoadedMs": 289,
+    "errors": []
+  }
+]
