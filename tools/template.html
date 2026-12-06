@@ -81,26 +81,12 @@ jump.className='mapjump';
 jump.textContent=mapT[lang].show;
 jump.onclick=()=>openStreetMap(r.id);
 detail.append(story,jump);
-function paragraph(text){
-  const line=document.createElement('p');
-  line.textContent=text;
-  detail.append(line);
-  return line;
-}
-function source(url,label){
-  const link=document.createElement('a');
-  link.href=url;
-  link.textContent=label;
-  paragraph('').append(link);
-}
-if(r.history){
-  paragraph(r.history.de_1945+' → '+r.history.cs_1945+' (1945)');
-  paragraph(historyRef(r.history));
-  paragraph(t.streetnote);
-  source('https://www.mestosluknov.cz/gallery/clanky12013/sn0820.pdf#page=4',cs?'Šluknovské noviny · srpen 2020, s. 4':'Šluknovské noviny · August 2020, S. 4');
-}else if(!earlier){paragraph(t.unknown)}
-if(r.guide.url)source(r.guide.url,cs?'Pramen k příběhu':'Quelle zur Geschichte');
-source('https://vdp.cuzk.gov.cz/vdp/ruian/ulice/'+r.id,t.register+' '+r.id);
+const source=document.createElement('a');
+source.href=r.guide.url || (r.history?'https://www.mestosluknov.cz/gallery/clanky12013/sn0820.pdf#page=4':'https://vdp.cuzk.gov.cz/vdp/ruian/ulice/'+r.id);
+source.textContent=cs?'Prameny':'Quellen';
+const citation=document.createElement('p');
+citation.append(source);
+detail.append(citation);
 entry.append(summary,detail);
 el('streetlist').append(entry);
 }}
