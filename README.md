@@ -1,3 +1,7 @@
+**Veřejný atlas / Öffentlicher Stadtatlas:** [Šluknov pod lupou](https://sluknovpodlupou.pages.dev/) · [Schluckenau unter der Lupe](https://sluknovpodlupou.pages.dev/?lang=de)
+
+Produkce běží na Cloudflare Pages jako statické HTML a WebP. Soukromý staging používá samostatnou adresu.
+
 **Veřejný zdrojový projekt.** Platné provozní podmínky jsou v [PROVOZ.md](PROVOZ.md) a [RESOURCE_BUDGET.md](RESOURCE_BUDGET.md). Podmínky užití dat a fotografií jsou evidovány u jednotlivých zdrojů v AUDIT.md a data/. Dvě reprodukce CC BY-SA 4.0 jsou převody do WebP se zachovanou licencí. Zveřejněním repozitáře se neuděluje jednotná otevřená licence ke všem souborům.
 
 # Šluknov pod lupou / Schluckenau unter der Lupe · 1.0-RC
