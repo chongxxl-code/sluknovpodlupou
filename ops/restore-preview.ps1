@@ -11,9 +11,18 @@ foreach ($f in $files) {
 }
 if (!(Test-Path "$path/_worker.js") -or !(Test-Path "$path/_routes.json")) {throw 'Missing private preview gate'}
 $env:CLOUDFLARE_ACCOUNT_ID = '1ab4beb6048a196c22bbe9f4efe1bf06'
-$env:XDG_CONFIG_HOME = Join-Path $env:APPDATA 'xdg.config'
+# Use the same signed-in Windows profile even when the working directory changes.
+$previousToken = $env:CLOUDFLARE_API_TOKEN
+$profile = Join-Path $env:APPDATA 'xdg.config/.wrangler/config/default.toml'
+if (!$previousToken -and (Test-Path $profile)) {
+    $credential = [regex]::Match((Get-Content -Raw $profile), '(?m)^oauth_token\s*=\s*"([^"]+)"')
+    if ($credential.Success) {$env:CLOUDFLARE_API_TOKEN = $credential.Groups[1].Value}
+}
 Push-Location $root
 try {
     npx.cmd --yes wrangler@4.171.0 pages deploy $path --no-bundle --project-name sluknovpodlupou --branch staging --commit-hash $Commit
     if ($LASTEXITCODE) {throw 'Private preview restore failed'}
-} finally {Pop-Location}
+ } finally {
+    Pop-Location
+    $env:CLOUDFLARE_API_TOKEN = $previousToken
+}
