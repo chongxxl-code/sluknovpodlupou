@@ -1,0 +1,23 @@
+# Neveřejný provoz atlasu · 1.0-RC
+
+## Otevření na pracovním počítači
+
+Na připojeném počítači Windows spusťte v PowerShellu soubor `& "$env:LOCALAPPDATA\SluknovAtlas\open-preview.ps1"`. Prohlížeč otevře [staging](https://staging.sluknovpodlupou.pages.dev). Uživatelské jméno je **atlas**, heslo je ve schránce. Po přihlášení schránku vymažte. Pokud místní politika blokuje skripty, lze jednotlivé příkazy z ops/open-preview.ps1 spustit přímo v PowerShellu. Přístupový údaj je uložen pod aktuálním uživatelem Windows s ochranou DPAPI. Pro přístup na dalším zařízení použijte soukromé sdílení prostřednictvím správce hesel.
+
+[Repozitář](https://github.com/chongxxl-code/sluknovpodlupou) je soukromý. Tag audited-1.0-RC označuje přesný zdroj původního auditu. Nasazený commit 2d73e7c7925577ebc060fc75655a0155f1e2eac2 přidává ochranu náhledu. [První neměnný náhled](https://c12a4f1f.sluknovpodlupou.pages.dev) zůstává chráněný. V Pages je rezervovaná produkční větev production. Používáme Direct Upload pouze do staging. Push na GitHub atlas nezveřejňuje.
+
+## Obsah a obnova dat
+
+Atlas checks po push, pull requestu nebo ručním vyvolání kontroluje sestavení, shodu sledovaných dat a celé testovací sady. Prepare data update stahuje data v oddělené kopii, sestaví atlas, spustí regrese a teprve poté uloží sedmidenní artefakt. Oba workflow mají oprávnění contents: read. Neúspěšný pokus nemůže změnit poslední Git commit ani Pages deployment. Ani úspěšný kandidát se nepřebírá automaticky. Stáhněte artefakt konkrétního běhu, rozbalte jej v nové větvi, zkontrolujte rozdíly, zdrojový ročník a výsledky CI a přijměte jej přes PR.
+
+Plán ovládá proměnná repozitáře ATLAS_REFRESH (1 = aktivní). Měsíční běh připravuje ČÚZK a ekonomiku pátý den ve 04:17 UTC; v červenci přibývá klima, demografie a přeshraniční srovnání. Ruční běh umožňuje vybrat jeden modul. Pro zastavení plánované obnovy změňte hodnotu na 0. Náklady závisí na sdílených kvótách GitHub Actions a Workers. Toto nasazení nepotřebuje databázi ani vlastní doménu. Každý požadavek na soukromý náhled vyvolá Pages Function. Při větším provozu zkontrolujte obě kvóty.
+
+## Soukromé nasazení
+
+Sestavte vydání příkazem `python tools/build_pages.py`. Pro staging vytvořte šifrovaný balík příkazem `node ops/build-preview.mjs dist NOVA_SLOZKA`. Proměnnou ATLAS_PREVIEW_PASSWORD načtěte ze správce hesel nebo z lokálního DPAPI souboru postupem v ops/open-preview.ps1 (pro sestavení nastavte proměnnou prostředí namísto schránky). Vyžaduje 64 malých hexadecimálních znaků vygenerovaných kryptograficky bezpečným generátorem. Build odmítá existující cílovou složku. Na Pages nahrajte **pouze šifrovanou složku**, s příznaky `--branch staging --project-name sluknovpodlupou --no-bundle --commit-hash SHA`. Nikdy pro staging nenahrávejte samotný dist. Na serveru jsou jednotlivé soubory chráněny AES-256-GCM. Funkce ověří přístupový údaj přes HTTPS a vydá dešifrovaný obsah s private, no-store. Kontrolní otisk v kódu neumožňuje dešifrování bez hesla.
+
+Před přepnutím používané větve ověřte nový build na oddělené privátní preview větvi. Očekávejte 401 pro anonymní požadavek na HTML i WebP. S heslem musí fungovat obě jazykové verze, obrázky, grafy a živá i záložní mapa. Hostitelská zkouška je v ops/host-test.cjs (Node, playwright-core 1.58.2, Edge, ATLAS_PREVIEW_URL, ATLAS_PREVIEW_PASSWORD, volitelně ATLAS_DIST). Při výměně hesla zkontrolujte a odstraňte staré deploymenty používající starý údaj. Každá neměnná URL žije samostatně.
+
+## Návrat
+
+Pro okamžitou kontrolu otevřete neměnný odkaz na poslední funkční deployment. Pro obnovu stabilní adresy staging spusťte na pracovním počítači `& "$env:LOCALAPPDATA\SluknovAtlas\restore-preview.ps1" -Commit 2d73e7c7925577ebc060fc75655a0155f1e2eac2` s přihlášeným Wranglerem. Skript ověří SHA-256 a úplnost souborů zálohy, poté znovu nasadí tentýž šifrovaný obsah pouze do staging. Po obnově zopakujte anonymní a přihlášený test. U dalších schválených vydání uložte celý šifrovaný adresář do %LOCALAPPDATA%/SluknovAtlas/releases/COMMIT/encrypted spolu s novým sha256.json podle existující zálohy. Pokud počítač není dostupný, obnovte projekt z Git tagu a sestavte vlastní nově chráněný náhled. Pro návrat sledovaných dat v gitu použijte samostatný revert commit přes PR.
