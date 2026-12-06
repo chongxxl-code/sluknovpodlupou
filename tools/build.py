@@ -20,6 +20,7 @@ evidence = read('evidence/csu.json')
 d = derive(evidence)
 geo = read('ruian.json')
 history = read('evidence/history.json')
+stories = read('evidence/street-guide.json')
 a = {'schema_version':2,'place_code':'562858','retrieved':geo['retrieved']}
 for kind in LAYERS:
     validate(kind,geo[kind])
@@ -33,6 +34,10 @@ for kind in LAYERS:
             h=history.get(code)
             if h and (h['review_name']!=item['name'] or h['source'] not in catalog):
                 raise ValueError(f'Historical assignment requires review: {code}')
+            story=stories[code]
+            if story['name'] != item['name'] or len(story['text']) != 2:
+                raise ValueError(f'Street guide needs review: {code}')
+            item['guide']=story
             item['history']=h
         rows.append(item)
     a[kind]=sorted(rows,key=lambda r:unicodedata.normalize('NFKD',r['name'].lower()).encode('ascii','ignore'))

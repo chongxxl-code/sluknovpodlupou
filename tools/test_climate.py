@@ -67,7 +67,7 @@ with sync_playwright() as pw:
             assert page.locator('#streetlist .streetrow').count() == 83
             assert page.locator('#partlist div').count() == 8
             page.locator('#histonly').check()
-            assert page.locator('#streetlist .streetrow').count() == 39
+            assert page.locator('#streetlist .streetrow').count() == 51
             page.locator('#histonly').uncheck()
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
         assert not errors, errors

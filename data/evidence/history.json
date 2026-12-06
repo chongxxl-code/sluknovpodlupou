@@ -377,5 +377,116 @@
     "review_name": "Židovská",
     "panel": "upper",
     "row": 34
+  },
+  "94480": {
+    "de_1945": "Goldberggasse / untere u. obere /",
+    "cs_1945": "Dvořákova",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "Dvořákova",
+    "panel": "upper",
+    "row": 26
+  },
+  "94544": {
+    "de_1945": "Pfenniggasse",
+    "cs_1945": "Haléřova",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "Haléřova",
+    "panel": "lower",
+    "row": 6
+  },
+  "94561": {
+    "de_1945": "Windmühlberg",
+    "cs_1945": "Horská",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "Horská",
+    "panel": "lower",
+    "row": 35
+  },
+  "94641": {
+    "de_1945": "Karltalweg",
+    "cs_1945": "Karlova",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "Karlova",
+    "panel": "upper",
+    "row": 36,
+    "note": [
+      "Také Rosengasse, dolní ř. 8.",
+      "Auch Rosengasse, unten Z. 8."
+    ]
+  },
+  "94731": {
+    "de_1945": "J. K. Kindermanngasse",
+    "cs_1945": "Libušina",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "Libušina",
+    "panel": "upper",
+    "row": 31
+  },
+  "94919": {
+    "de_1945": "Wallgrabengasse",
+    "cs_1945": "Příční",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "Příční",
+    "panel": "lower",
+    "row": 29
+  },
+  "94897": {
+    "de_1945": "Schützengraben",
+    "cs_1945": "Průchod",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "Průchod",
+    "panel": "lower",
+    "row": 15
+  },
+  "94927": {
+    "de_1945": "P. Roseggergasse",
+    "cs_1945": "Raisova",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "Raisova",
+    "panel": "lower",
+    "row": 7
+  },
+  "94986": {
+    "de_1945": "Sonnenweg",
+    "cs_1945": "Sluneční",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "Sluneční",
+    "panel": "lower",
+    "row": 18,
+    "note": [
+      "Také Windmühlgasse – Sonnenweg, dolní ř. 37.",
+      "Auch Windmühlgasse – Sonnenweg, unten Z. 37."
+    ]
+  },
+  "95095": {
+    "de_1945": "Karltalweg ..... Jahnstrasse",
+    "cs_1945": "Šrámkova",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "Šrámkova",
+    "panel": "upper",
+    "row": 37
+  },
+  "95079": {
+    "de_1945": "Scheungartengasse",
+    "cs_1945": "Sýpka",
+    "source": "archive1945",
+    "relation": "name_match_not_geometry",
+    "review_name": "Sýpka",
+    "panel": "lower",
+    "row": 10,
+    "note": [
+      "Také Walkhausgasse, dolní ř. 28.",
+      "Auch Walkhausgasse, unten Z. 28."
+    ]
   }
 }
