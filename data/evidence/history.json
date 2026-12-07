@@ -443,7 +443,7 @@
     "relation": "name_match_not_geometry",
     "review_name": "Průchod",
     "panel": "lower",
-    "row": 15
+    "row": 14
   },
   "94927": {
     "de_1945": "P. Roseggergasse",
@@ -461,7 +461,7 @@
     "relation": "name_match_not_geometry",
     "review_name": "Sluneční",
     "panel": "lower",
-    "row": 18,
+    "row": 17,
     "note": [
       "Také Windmühlgasse – Sonnenweg, dolní ř. 37.",
       "Auch Windmühlgasse – Sonnenweg, unten Z. 37."

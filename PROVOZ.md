@@ -25,3 +25,11 @@ Pro okamžitou kontrolu otevřete neměnný odkaz na poslední funkční deploym
 ### Statické jazykové verze
 
 Produkční sestavení `python tools/build_pages.py` vytváří české HTML v kořeni, německé v `/de/`, sitemap.xml a robots.txt. Při sestavení používá stejné datové soubory a vykreslovací funkce jako interaktivní atlas. Vyžaduje Chromium pro Playwright z requirements-test.txt (stávající testovací prostředí), případně jeho cestu v CHROMIUM_PATH. Prohlížeč během této fáze nepřistupuje na síť. Obě stránky sdílejí obrázky a mapový podklad. Test tools/test_release.py kontroluje také text, navigaci mezi jazyky, zdroje a rejstřík při vypnutém JavaScriptu.
+
+## Kandidát hospodaření – předání vydání
+
+Plánovaný publikační postup je připravený v kandidátovi. Před nasazením musí být schválen, sloučen a musí existovat výslovná časově omezená rezervace sdílených prostředků. Viz PROJECT_STATE.md. Nevkládat přihlašovací údaje do repozitáře. Na GitHubu jsou potřebné secret ATLAS_PAGES_TOKEN a proměnné ATLAS_PAGES_ACCOUNT a ATLAS_BUDGET_UNTIL. Ověřit volné prostředky portfolia a bezplatný tarif před vyplněním data.
+
+Workflow před uploadem uloží ověřený commit do atlas-pending. Po uploadu porovná bajty české a německé stránky s kandidátem, pak posune main běžným fast-forward a odstraní pending s kontrolou očekávaného SHA. Probíhá-li obnova, další plánovaný běh vezme stejný commit před importem. Pokud web už odpovídá, není nový upload potřeba. Pokud se mezitím změnil main, postup se zastaví. Při výpadku mezi dvěma službami může krátce ukazovat main na předchozí verzi; kandidát zůstává dosažitelný v GitHubu. Před ručním zásahem porovnat main, atlas-pending a skutečné obě stránky. Nikdy nepřepisovat hlavní větev silou. Při neznámém stavu či vyčerpané rezervě neprovádět další upload. Úplná zkouška autentizované publikace náleží až ke schválenému vydání.
+
+Kontrola dokumentů: python tools/city_documents.py. Jeden GET první stránky úřední desky; výstup obsahuje nové nebo přejmenované odkazy vzhledem k redakčnímu vzorku. Záznam může patřit i jinému subjektu. Odstranění z desky ani změna PDF se stejnou adresou a titulkem nejsou spolehlivě detekovány. Kontrola neaktualizuje vzorek sama.

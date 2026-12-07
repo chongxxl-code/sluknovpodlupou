@@ -199,3 +199,7 @@ Live response (390px): Načtené ulice: 83 / 83. Živá data ČÚZK.
 PASS: complete offline geometry, refresh, failed and partial service responses, history, zoom, reset, layer toggle, search, CZ/DE at 390 and 1280 px; live ČÚZK in Chromium
 PASS: thresholds, leap year, missing days, extrema, offline desktop/mobile CZ/DE, climate, demography and street registry
 ```
+
+## Kandidát 7. 12. 2026
+
+Lokálně prošly test_border, test_climate, test_data, test_economy, test_import_coverage, test_map, test_memory a test_release. Test citací odhalil kromě Sluneční také duplicitní řádek Průchodu; opakovaný test po opravě prošel. V test_release kontrola přesunu po stisku Enter nyní čeká na skutečnou změnu URL; opakovaný test prošel. Dodatečný test_map --live získal 83/83 ulic při 1280 i 390 px. Ve statickém HTML bez JavaScriptu ověřeny oba jazyky, 16 ročníků financí, 83 ulic, příběh Pivovarské a šířka 320 px. Detektor desky: 40 položek ve výchozím porovnání, žádné nové při opakovaném čtení; lokální přidaný relevantní odkaz rozpoznán. Ověřena syntaxe shellových kroků monitoru. Ostré nasazení ani zotavení mezi produkčními službami neproběhlo.

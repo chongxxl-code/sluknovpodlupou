@@ -548,13 +548,14 @@
   "94871": {
     "name": "Pivovarská",
     "text": [
-      "Dříve městský mlýn, dnes pivovar: obě jména téže ulice připomínají jiné řemeslo.",
-      "Stadtmühlgasse und Pivovarská erinnern an zwei verschiedene Gewerbe: ans Mahlen und ans Bierbrauen."
+      "V seznamu z roku 1945 stojí vedle sebe Stadtmühlgasse a Pivovarská. Starší název připomíná městský mlýn. Ve Šluknově vařily pivo měšťanský i zámecký pivovar. Který z nich měli při přejmenování na mysli, seznam neříká.",
+      "Im Verzeichnis von 1945 stehen Stadtmühlgasse und Pivovarská nebeneinander. Der ältere Name erinnert an die Stadtmühle. In Schluckenau brauten sowohl die Bürgerbrauerei als auch die Schlossbrauerei Bier. Welche bei der Umbenennung gemeint war, geht aus der Liste nicht hervor."
     ],
     "short": [
       "Pivovar, ve starším názvu městský mlýn",
       "Brauerei, im älteren Namen Stadtmühle"
-    ]
+    ],
+    "url": "https://www.sluknov.cz/mesto/sluknovske-pivovary"
   },
   "94889": {
     "name": "Potoční",

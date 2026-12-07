@@ -59,7 +59,7 @@ def main():
                     page.goto(url+'?lang=de')
                     assert page.locator('html').get_attribute('lang')=='de'
                     page.keyboard.press('Tab');assert page.locator('#skip').evaluate('e=>e===document.activeElement')
-                    page.keyboard.press('Enter');assert page.url.endswith('#chapters')
+                    page.keyboard.press('Enter');page.wait_for_url('**#chapters')
                     for lang in ['de','cs']:
                         page.click('#'+lang)
                         if hosted:assert page.url.split('#')[0]==url+('de/' if lang=='de' else '')
