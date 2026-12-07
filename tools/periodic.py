@@ -32,6 +32,10 @@ def main(month):
     if geometry(old) == geometry(new):
         path.write_bytes(original)
 
+    if month in (6,9,12):
+        from city_finance import refresh
+        refresh()
+
     if month in (3,6,9,12):
         proof = demography.EVIDENCE
         previous = proof.read_bytes()

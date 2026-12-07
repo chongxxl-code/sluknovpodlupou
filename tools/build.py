@@ -69,5 +69,7 @@ for marker, payload in [('__BORDER_DATA__',read('evidence/border.json')),('__ECO
     html = html.replace(marker, json.dumps(payload, ensure_ascii=False).replace('</', '<\\/'))
 for name, payload in [('demography.json',d),('streets.json',a)]:
     write(p/'data'/name,json.dumps(payload,ensure_ascii=False,indent=2))
+from finance_article import article
+html=html.replace('__CITY_FINANCE__',article(d))
 write(p/'public/index.html',html)
 print('Validated and built public/index.html')
