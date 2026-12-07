@@ -13,6 +13,12 @@ subprocess.run([sys.executable,str(root/'tools/build.py')],check=True)
 out=root/'dist'
 assets=out/'media'
 assets.mkdir(parents=True,exist_ok=True)
+# Preserve the Search Console proof byte-for-byte on every Pages build.
+proof = root/'public/google3ae851d89d2bfddf.html'
+proof_bytes = proof.read_bytes()
+if hashlib.sha256(proof_bytes).hexdigest() != '552b932548880d745db20228f240a5d45e0532ae02fa803424c319dae1832d87':
+    raise ValueError('Search Console verification file changed')
+(out/proof.name).write_bytes(proof_bytes)
 html=(root/'public/index.html').read_text(encoding='utf-8')
 from map_art import sheet,uri
 art,_=sheet(root)
