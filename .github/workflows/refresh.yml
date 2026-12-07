@@ -1,5 +1,7 @@
 name: Prepare data update
 on:
+  schedule:
+    - cron: '17 6 9 * *'
   workflow_dispatch:
     inputs:
       module:
@@ -53,3 +55,52 @@ jobs:
           path: ${{ runner.temp }}/atlas-candidate.tar.gz
           retention-days: 1
           if-no-files-found: error
+
+  monitor:
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    permissions:
+      contents: write
+      issues: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compare official data in isolated checkout
+        id: compare
+        run: |
+          pip install openpyxl==3.1.5
+          python tools/periodic.py
+          if ! git diff --quiet -- data; then echo 'changed=true' >> "$GITHUB_OUTPUT"; fi
+      - name: Validate release and publish changed snapshot
+        if: steps.compare.outputs.changed == 'true'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.ATLAS_PAGES_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.ATLAS_PAGES_ACCOUNT }}
+          BUDGET_UNTIL: ${{ vars.ATLAS_BUDGET_UNTIL }}
+        run: |
+          set -eu
+          test -n "$CLOUDFLARE_API_TOKEN" && test -n "$CLOUDFLARE_ACCOUNT_ID" || { echo 'Missing Pages deployment credentials'; exit 1; }
+          [[ "$BUDGET_UNTIL" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ && "$BUDGET_UNTIL" > "$(date -u +%F)" ]] || { echo 'No current shared budget reservation'; exit 1; }
+          pip install -r requirements-test.txt
+          python -m playwright install --with-deps chromium
+          python tools/build_pages.py
+          for test in tools/test_*.py; do python "$test"; done
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$GITHUB_SHA"
+          git config user.name 'Atlas data updates'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add data public/index.html
+          git commit -m 'Update verified official observations [skip ci]'
+          npx --yes wrangler@4.165.0 pages deploy dist --project-name sluknovpodlupou --branch production --commit-hash "$(git rev-parse HEAD)"
+          git push origin HEAD:main
+      - name: Report consecutive failures
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          previous=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/refresh.yml/runs?event=schedule&status=completed&per_page=5" --jq "[.workflow_runs[] | select(.id != $GITHUB_RUN_ID)][0].conclusion")
+          if [ "$previous" = failure ]; then
+            title='Opakované selhání aktualizace atlasu'
+            existing=$(gh issue list --state open --search "$title in:title" --json title --jq '.[].title')
+            if ! grep -Fxq "$title" <<< "$existing"; then gh issue create --title "$title" --body "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"; fi
+          fi
