@@ -45,4 +45,6 @@ def refresh():
     if str(year-1) not in rows:raise ValueError('Missing prior year')
     rows[str(year)]=new
     validate(rows)
+    from spending import refresh as refresh_spending
+    refresh_spending(year,new)
     FILE.write_text(json.dumps(rows,sort_keys=True,indent=2)+'\n')
