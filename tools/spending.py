@@ -70,6 +70,10 @@ def panel(language,finance,pop):
     history={}
     parts=['<section class="spend"><h3>'+t('Kam jdou peníze města?','Wofür gibt die Stadt ihr Geld aus?')+'</h3>',
            '<p>'+t('Vyberte rok. Paragrafy třídí výdaje podle účelu, položky podle druhu platby. Oba pohledy rozepisují stejný celkový výdaj po konsolidaci. Podíl se počítá z výdajů celého města.','Wählen Sie ein Jahr. Die erste Gliederung zeigt den Zweck, die zweite die Art der Zahlung. Beide beschreiben dieselben konsolidierten Gesamtausgaben. Prozentangaben beziehen sich auf alle Ausgaben der Stadt. Amtliche Detailbezeichnungen stehen im tschechischen Original.')+'</p>']
+    def summary(label, amount, share, per_person=''):
+        return (f'<summary><span class="spend-line"><span>{escape(label)}</span> '
+                f'<strong>{money(amount)} {unit}</strong> '
+                f'<small>{share} %</small> {per_person}</span></summary>')
     def detail(rows):
         return '<dl>'+''.join(f'<div><dt><span lang="cs">{escape(k)} · {escape(label)}</span></dt><dd>{money(amount)} {unit}</dd></div>' for k,(label,amount) in rows)+'</dl>'
     for year in sorted(data,reverse=True):
@@ -84,12 +88,12 @@ def panel(language,finance,pop):
         for area,rows in sorted(groups.items(),key=lambda g:-sum(v for _,(_,v) in g[1])):
             amount=sum(v for _,(_,v) in rows);history.setdefault(area,{})[year]=amount
             share=number(100*amount/total,1)
-            pp=(f' · {number(amount/100/pop[year])} '+t('Kč/obyv.','CZK je Einwohner')) if year in pop else ''
-            parts.append(f'<details class="spend-area"><summary>{area} <small>{money(amount)} {unit} · {share} %{pp}</small></summary>'+detail(rows)+'</details>')
+            pp=(f'<small>{number(amount/100/pop[year])} '+t('Kč/obyv.','CZK je Einwohner')+'</small>') if year in pop else ''
+            parts.append('<details class="spend-area">'+summary(area,amount,share,pp)+detail(rows)+'</details>')
         for prefix,amount,label in [('5',total-capital,t('Běžné výdaje','Laufende Ausgaben')),('6',capital,t('Kapitálové výdaje','Investitionsausgaben'))]:
             rows=[(k,v) for k,v in year_data[VIEWS[1]].items() if k.startswith(prefix)]
             if sum(v for _,(_,v) in rows)!=amount:raise ValueError('Build class mismatch')
-            parts.append(f'<details><summary>{label} · {money(amount)} {unit} · {number(100*amount/total,1)} %</summary>'+detail(rows)+'</details>')
+            parts.append('<details class="spend-area">'+summary(label,amount,number(100*amount/total,1))+detail(rows)+'</details>')
         parts.append(f'<p>MONITOR MF · <a href="https://monitor.statnipokladna.gov.cz/ucetni-jednotka/00261688/prehled?obdobi={year[2:]}12">'+t('Přehled města','Stadtprofil')+'</a> · '+ ' / '.join(f'<a href="{escape(url(int(year),view))}">{label} JSON</a>' for view,label in zip(VIEWS,[t('Paragrafy','Aufgaben'),t('Položky','Zahlungsarten')]))+'</p></details>')
     parts.append('<h4>'+t('Vývoj podle oblasti','Entwicklung nach Aufgabenbereich')+'</h4>')
     for area,series in sorted(history.items()):
