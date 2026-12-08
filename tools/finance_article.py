@@ -20,8 +20,8 @@ def spread(lang,records,pop,debt):
     peak=max(max(r['income'][2],r['expenses'][2]) for r in records.values())
     for y,r in records.items():
         parts.append(f'<div class="fin-bars"><strong>{y}</strong><div>')
-        for key in ['income','expenses']:
-            v=r[key][2];parts.append(f'<div><i style="width:{70*v/peak:.2f}%"></i> {n(v/1e8)}</div>')
+        for key,label in zip(['income','expenses'],names):
+            v=r[key][2];parts.append(f'<div><i style="width:{70*v/peak:.2f}%"></i> {label} {n(v/1e8)} {t("mil. Kč","Mio. CZK")}</div>')
         parts.append('</div></div>')
     parts.append('<details><summary>'+t('Rozpočet a skutečnost po letech · Kč','Haushaltsplan und Ergebnis nach Jahren · CZK')+'</summary>')
     for y,r in reversed(list(records.items())):
