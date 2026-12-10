@@ -1,5 +1,13 @@
 # Neveřejný provoz atlasu · 1.0-RC
 
+## Přístup ke GitHubu a Cloudflare Pages · ověřeno 10. 12. 2026
+
+1. Pro práci s repozitářem použijte existující připojení GitHub. Čtením identity a oprávnění cílového repozitáře lze ověřit účet a možnost zápisu bez testovacího commitu. Dne 10. 12. připojení vrátilo účet chongxxl-code a oprávnění push. Místní příkaz gh auth status v linuxovém prostředí Work současně hlásil nepřihlášený stav. Každá z těchto cest používá vlastní autorizaci.
+2. Pro ruční Direct Upload použijte stejnou pracovní stanici Windows a stejný profil Wrangleru jako při posledním úspěšném vydání. Nejprve ověřte dostupnost připojení ke stanici. Pak v původním profilu spusťte pouze čtecí kontroly wrangler whoami a wrangler pages project list. Ověřte správný účet, projekt sluknovpodlupou a rozpočtovou rezervu. Přístupové údaje ponechte v původním úložišti.
+3. Pokud spojení se stanicí selže ještě před spuštěním příkazu, zaznamenejte návratový kód a stav zařízení. Dne 10. 12. spojení používané při minulém vydání vrátilo HTTP 429 při navazování spojení. Nezávislý Remote Desktop Commander hlásil zařízení CHONY-WORK offline. Platnost autorizace Wrangleru proto zůstala neověřená. Nové ověření identity řešte až podle odpovědi samotného poskytovatele v původním profilu. Před případným přechodem na přihlášení v jiném prohlížeči vysvětlete uživateli důvod a vyčkejte na volbu tohoto postupu.
+4. Automatické vydání používá vlastní přístup a rozpočtové podmínky zaznamenané v PROJECT_STATE.md. Při diagnostice nezapínejte workflow a nevydávejte zkušební nasazení. Při návratu ke schválenému vydání přečtěte aktuální hlavní větev, zachovejte následné dokumentační commity a porovnejte produkci s kandidátem ještě před zápisem, aby nevzniklo druhé nasazení.
+
+
 ## Otevření na pracovním počítači
 
 Na připojeném počítači Windows spusťte v PowerShellu soubor `& "$env:LOCALAPPDATA\SluknovAtlas\open-preview.ps1"`. Prohlížeč otevře [staging](https://staging.sluknovpodlupou.pages.dev). Uživatelské jméno je **atlas**, heslo je ve schránce. Po přihlášení schránku vymažte. Pokud místní politika blokuje skripty, lze jednotlivé příkazy z ops/open-preview.ps1 spustit přímo v PowerShellu. Přístupový údaj je uložen pod aktuálním uživatelem Windows s ochranou DPAPI. Pro přístup na dalším zařízení použijte soukromé sdílení prostřednictvím správce hesel.
