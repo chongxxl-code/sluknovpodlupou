@@ -18,3 +18,7 @@ V existujícím měsíčním workflow jsou připraveny kontroly RÚIAN, čtvrtle
 
 Archivní revize: s. 4, dolní výřez, číslování od Neubaugasse jako řádku 1. Ř. 14 Schützengraben – Průchod, 15 Silberberggasse – Stříbrohorská, 17 Sonnenweg – Sluneční, 18 Stadtmühlgasse – Pivovarská, 37 Windmühlgasse – Sonnenweg / Sluneční. PDF SHA-256 d30433d08c57fe63dd3d59872c87fc1067bdbef7ef6b184a7c8ef9655c41a083.
 
+
+## 10. prosince · kandidát nezávislého vydávání
+
+[Vydávání a autorizace](VYDANI.md). Provozní změna připravená na základu 848ff6c, odděleně od obsahu 4db6eb5. Testováno bez zápisu do Pages. Veřejné čtení GitHubu při přípravě ukázalo pouze prostředí staging, nechráněnou main bez aktivních pravidel a úspěšný měsíční běh 48403699575. Ten neprokazuje funkčnost nového vydavatele. Zbývá konfigurace dvou prostředí, ověření sdílené rezervy a první řízené vydání. Tato změna sama žádnou produkční verzi nevydala.

@@ -84,7 +84,7 @@ with sync_playwright() as pw:
         assert 'unterer Ausschnitt' in p.inner_text('#mapdetail')
         assert p.locator('#mapselect').input_value()==street['name']
         p.locator('#mapparts').uncheck()
-        assert not p.locator('#map-part-layer').is_visible()
+        assert p.locator('#map-part-layer').evaluate("e=>getComputedStyle(e).display==='none'")
         p.fill('#streetsearch','Stadtmuhlgasse')
         assert p.locator('.streetrow').count()==1
         p.locator('.streetrow summary').click()
