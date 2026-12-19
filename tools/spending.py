@@ -70,6 +70,13 @@ def panel(language,finance,pop):
     history={}
     parts=['<section class="spend"><h3>'+t('Kam jdou peníze města?','Wofür gibt die Stadt ihr Geld aus?')+'</h3>',
            '<p>'+t('Vyberte rok. Paragrafy třídí výdaje podle účelu, položky podle druhu platby. Oba pohledy rozepisují stejný celkový výdaj po konsolidaci. Podíl se počítá z výdajů celého města.','Wählen Sie ein Jahr. Die erste Gliederung zeigt den Zweck, die zweite die Art der Zahlung. Beide beschreiben dieselben konsolidierten Gesamtausgaben. Prozentangaben beziehen sich auf alle Ausgaben der Stadt. Amtliche Detailbezeichnungen stehen im tschechischen Original.')+'</p>']
+    parts.append('<p><a href="https://www.hlidacstatu.cz/hledatSmlouvy?q=ico%3A00261688">'
+                 + t('Prohlédnout smlouvy města na Hlídači státu',
+                     'Verträge der Stadt auf Hlídač státu ansehen')
+                 + '</a> · ' + t(
+                     'Šluknov patří mezi obce bez rozšířené působnosti. Pro jejich smlouvy platí zákonná výjimka z povinného zveřejňování, takže registr zachycuje jen část smluv města.',
+                     'Šluknov gehört zu den Gemeinden ohne erweiterten Zuständigkeitsbereich. Für ihre Verträge gilt eine gesetzliche Ausnahme von der Veröffentlichungspflicht. Das Register enthält daher nur einen Teil der Verträge der Stadt.')
+                 + '</p>')
     def summary(label, amount, share, per_person=''):
         return (f'<summary><span class="spend-line"><span>{escape(label)}</span> '
                 f'<strong>{money(amount)} {unit}</strong> '
